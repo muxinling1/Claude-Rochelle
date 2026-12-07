@@ -1,6 +1,6 @@
 # Claude 替换 Rochelle
 
-已确认的第三人称存档为 `dist/Claude_Rochelle_neck_tweak.vpk`。它保留 Claude 原模的静止体态，并调整游戏动作中的颈部前倾。第一人称手臂与选人、HUD、倒地头像在后续阶段验收。
+已确认的第三人称存档为 `dist/Claude_Rochelle_hand_fix.vpk`。它包含 Claude 的比例适配、颈部姿势及持械手指修正。第一人称手臂与选人、HUD、倒地头像在后续阶段验收。
 
 ## 本地试装与卸载
 
@@ -27,3 +27,7 @@
 ## 颈部微调存档重建
 
 用 Crowbar 将本机的 `models/survivors/anim_producer.mdl`（同目录需要 `anim_producer.ani`）反编译到 `work/reference-animations`，将 `models/survivors/anim_gestures.mdl` 反编译到 `work/proportion-repair/gesture-reference`。准备上节的 PMX 导入文件、材质和 Rochelle 原版模型参考后，在 Blender 后台运行 `work/proportion-repair/prototype.py`，再运行 `work/neck-adjustment/build_neck.py`。后者输出包含颈部微调的 VPK。存档 VPK 和用于原模对照的 Blender 工程另存于 `snapshots/neck-approved`。
+
+## 持械手指修复存档重建
+
+完成颈部微调版后，在 Blender 后台运行 `work/hand-repair/build_hands.py`。脚本以游戏持械动作的指节位移为参考，并验证原有模型几何及比例修正。已确认的 VPK 和抽样结果另存于 `snapshots/hand-approved`。
