@@ -26,7 +26,12 @@ def remove_compiler_provenance(model):
         model.write_bytes(data)
 
 
-def valve_compile(qc, game):
+def valve_compile(
+    qc, game, *, model="survivors/survivor_producer",
+    companions=(".mdl", ".dx90.vtx", ".vvd", ".phy"), source_dir=None, staging_dir=None,
+):
+    source_dir = COMPILE if source_dir is None else source_dir
+    staging_dir = STAGING if staging_dir is None else staging_dir
     compiler = game / "bin" / "studiomdl.exe"
     if not compiler.is_file():
         raise FileNotFoundError(f"Install L4D2 Authoring Tools to use {compiler}")
@@ -34,7 +39,7 @@ def valve_compile(qc, game):
         sandbox = Path(directory)
         source = sandbox / "src"
         source.mkdir()
-        for entry in COMPILE.iterdir():
+        for entry in source_dir.iterdir():
             if entry.is_dir():
                 shutil.copytree(entry, source / entry.name)
             elif entry.suffix in {".qc", ".smd", ".vrd"}:
@@ -57,13 +62,13 @@ def valve_compile(qc, game):
             errors="replace",
         )
         log = result.stdout + result.stderr
-        (COMPILE / "compile.log").write_text(log, encoding="utf-8")
+        (source_dir / "compile.log").write_text(log, encoding="utf-8")
         result.check_returncode()
-        out = STAGING / "models" / "survivors"
-        out.mkdir(parents=True, exist_ok=True)
-        for extension in (".mdl", ".dx90.vtx", ".vvd", ".phy"):
-            name = f"survivor_producer{extension}"
-            shutil.copyfile(game_content / "models" / "survivors" / name, out / name)
+        out = staging_dir / "models"
+        (out / model).parent.mkdir(parents=True, exist_ok=True)
+        for extension in companions:
+            name = f"{model}{extension}"
+            shutil.copyfile(game_content / "models" / name, out / name)
 
 
 def sourceio_compile(qc):

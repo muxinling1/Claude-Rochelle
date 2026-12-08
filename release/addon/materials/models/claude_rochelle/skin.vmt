@@ -1,0 +1,6 @@
+"VertexLitGeneric"
+{
+    "$nodecal" "1"
+    "$basetexture" "models/claude_rochelle/skin"
+    "$halflambert" "1"
+}

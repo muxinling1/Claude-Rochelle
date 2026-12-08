@@ -1,0 +1,9 @@
+"AddonInfo"
+{
+    "addonTitle" "Claude replaces Rochelle (Proportion repair preview)"
+    "addonVersion" "0.2"
+    "addonSteamAppID" "550"
+    "addonAuthor" "ZipZipPipe, SheepyLord and contributors"
+    "addonDescription" "Third-person Claude model for Rochelle. For non-commercial use."
+    "addonContent_Survivor" "1"
+}

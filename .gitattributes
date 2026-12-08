@@ -1,0 +1,2 @@
+release/compiler/** -text whitespace=cr-at-eol
+release/addon/** -text whitespace=cr-at-eol

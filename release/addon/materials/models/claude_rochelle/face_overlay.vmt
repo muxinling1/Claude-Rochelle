@@ -1,0 +1,10 @@
+"VertexLitGeneric"
+{
+    "$nodecal" "1"
+    "$basetexture" "models/claude_rochelle/face"
+    "$halflambert" "1"
+    "$alphatest" "1"
+    "$alphatestreference" "0.38"
+    "$nocull" "1"
+    "$bumpmap" "models/claude_rochelle/face_normal"
+}

@@ -1,0 +1,7 @@
+"VertexLitGeneric"
+{
+    "$nodecal" "1"
+    "$basetexture" "models/claude_rochelle/face"
+    "$halflambert" "1"
+    "$bumpmap" "models/claude_rochelle/face_normal"
+}
