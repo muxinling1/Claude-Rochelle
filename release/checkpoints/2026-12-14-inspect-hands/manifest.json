@@ -1,0 +1,4086 @@
+{
+  "checkpoint": "2026-12-14-inspect-hands",
+  "package": "Claude_Rochelle_Inspect.vpk",
+  "files": [
+    {
+      "path": "all-gear/before-custom/trial-electric_guitar-extend.jpg",
+      "bytes": 196861,
+      "sha256": "48203803FEBBFF1E68B2C54814EDD5B8B29D9959289268BEEB3E8586C2418F6B"
+    },
+    {
+      "path": "all-gear/before-custom/trial-electric_guitar-hold.jpg",
+      "bytes": 200000,
+      "sha256": "318310A02F784450BFE230ABC05B0953551FC8905DB1100CA5F37BEEC5BA3380"
+    },
+    {
+      "path": "all-gear/before-custom/trial-electric_guitar-loop.jpg",
+      "bytes": 153265,
+      "sha256": "7F99E1C124C0EFCE640F77F61FCB8790A73F9B5DBF49E4A431DF1AD9065DF260"
+    },
+    {
+      "path": "all-gear/before-custom/trial-electric_guitar-middle.jpg",
+      "bytes": 133429,
+      "sha256": "B839215611863CEDBC9D45E38A3387D53FF81D743EFBF6EEB4A751966B2A0C10"
+    },
+    {
+      "path": "all-gear/before-custom/trial-electric_guitar-move.jpg",
+      "bytes": 176545,
+      "sha256": "61DA3C1782821E8146E303F998CA78EE18FDD160B11D493B0D5E62B251C4A733"
+    },
+    {
+      "path": "all-gear/before-custom/trial-electric_guitar-return.jpg",
+      "bytes": 164163,
+      "sha256": "F3A4B887255E92869D069A53961ACC9ADDE64463B4263C6D290AAFEB7B268102"
+    },
+    {
+      "path": "all-gear/before-custom/trial-fireaxe-extend.jpg",
+      "bytes": 156964,
+      "sha256": "32DBCB2D6C5806DF2DEC18F7D1A2675ABF9066FCE8F22BC269A1184CCCF491CF"
+    },
+    {
+      "path": "all-gear/before-custom/trial-fireaxe-hold.jpg",
+      "bytes": 157027,
+      "sha256": "E47B49D4D53DFF0D41349A748DC64FB67C2AFC290702C95C58007AE0DD26C770"
+    },
+    {
+      "path": "all-gear/before-custom/trial-fireaxe-loop.jpg",
+      "bytes": 156986,
+      "sha256": "50500B238CF0DFC98424D679A16F7C99AE492704E3EEBD3D284737CED47D3473"
+    },
+    {
+      "path": "all-gear/before-custom/trial-fireaxe-middle.jpg",
+      "bytes": 157035,
+      "sha256": "F8033E8C82A9274D2462D404118A5539638CFC09D09BABB6E2F206DAEBFB1CA8"
+    },
+    {
+      "path": "all-gear/before-custom/trial-fireaxe-move.jpg",
+      "bytes": 154042,
+      "sha256": "07CA13A1FA55CE6ED891BD5489F393CB7A96C4ECCCCAF75B73E2FC3CA454C873"
+    },
+    {
+      "path": "all-gear/before-custom/trial-fireaxe-return.jpg",
+      "bytes": 157025,
+      "sha256": "8E43BB62DD75BA4C7CFFFB77986C914B7DF7D23A6C03D062CEE0866105B8DC05"
+    },
+    {
+      "path": "all-gear/before-custom/trial-pistol_magnum-extend.jpg",
+      "bytes": 140749,
+      "sha256": "A2B0825201C0BD59922AC2C4D05E35508F165FF756C38815A0E955F29D324259"
+    },
+    {
+      "path": "all-gear/before-custom/trial-pistol_magnum-hold.jpg",
+      "bytes": 140998,
+      "sha256": "9E1D543DB9C01E4002D13A60F3ABB3058D2A9CD35EB470A1103B31638D94C926"
+    },
+    {
+      "path": "all-gear/before-custom/trial-pistol_magnum-loop.jpg",
+      "bytes": 153128,
+      "sha256": "2476DD10D61778BE40ACDD341AB5EC2D7E37F949F462B44149E3B0DB517EFF9D"
+    },
+    {
+      "path": "all-gear/before-custom/trial-pistol_magnum-middle.jpg",
+      "bytes": 166014,
+      "sha256": "2CC624ED57054A128BD3B7804518B28C22E00364144395DB375874B421353FDB"
+    },
+    {
+      "path": "all-gear/before-custom/trial-pistol_magnum-move.jpg",
+      "bytes": 163766,
+      "sha256": "55C0F48E36DAD1AA5611F714CE740EC274FC2ACBD4CB09C9A66A2391C482435B"
+    },
+    {
+      "path": "all-gear/before-custom/trial-pistol_magnum-return.jpg",
+      "bytes": 166250,
+      "sha256": "41B10558F14B2452F78416D7EA953A04F3A6B4CD807196F9407878067A55174F"
+    },
+    {
+      "path": "all-gear/before-custom/trial-rifle-extend.jpg",
+      "bytes": 157068,
+      "sha256": "16D76181B94442534673B9337F836D07847C179214308D1B7CF53DFE75FEDC08"
+    },
+    {
+      "path": "all-gear/before-custom/trial-rifle-hold.jpg",
+      "bytes": 156791,
+      "sha256": "B0CF8B6D1478979F41B23DC909CE22B4D23DAA716D4E63AD36F0375F9E69F5C2"
+    },
+    {
+      "path": "all-gear/before-custom/trial-rifle-loop.jpg",
+      "bytes": 157788,
+      "sha256": "56531D45FE2FA7A6325F43A0A5572B76B96C7802EE27A4D7EB98AD0B5E48CFA3"
+    },
+    {
+      "path": "all-gear/before-custom/trial-rifle-middle.jpg",
+      "bytes": 183379,
+      "sha256": "691F0C283463E465A0D283C81C8509B201F5F7CCF292C1DF013356DAD397CAB5"
+    },
+    {
+      "path": "all-gear/before-custom/trial-rifle-move.jpg",
+      "bytes": 184469,
+      "sha256": "E5E3EEB6D0D98EE0299B896D21F4DF3D9DB279250202E3F8A226F04FDACF8E6E"
+    },
+    {
+      "path": "all-gear/before-custom/trial-rifle-return.jpg",
+      "bytes": 186437,
+      "sha256": "1C85C9D8522D3B6C96D43DDCD92E2F5405FDB2844DD810BE72B1A25F5DCE7966"
+    },
+    {
+      "path": "all-gear/before-custom/trial-smg-extend.jpg",
+      "bytes": 146046,
+      "sha256": "A1C5B7DD42DC40E6C664F4D6CBE49975AE64C4F7846E685B1BED0B5BCDEF7296"
+    },
+    {
+      "path": "all-gear/before-custom/trial-smg-hold.jpg",
+      "bytes": 142872,
+      "sha256": "C5D8FA32FDBF10295C6403E6F741F54488FBE1DB995D35D42DF3565D29DCB450"
+    },
+    {
+      "path": "all-gear/before-custom/trial-smg-loop.jpg",
+      "bytes": 156809,
+      "sha256": "4494E97DA87CA92006E1318281B211D14D31BB369553B65B52E4FC899446B2CB"
+    },
+    {
+      "path": "all-gear/before-custom/trial-smg-middle.jpg",
+      "bytes": 156364,
+      "sha256": "6FE8182209BDF11536437A6F7F324701FB91D5F8E9B57E82B11234E8D1B65847"
+    },
+    {
+      "path": "all-gear/before-custom/trial-smg-move.jpg",
+      "bytes": 148195,
+      "sha256": "215AB73309704763703013E6306D8537BECD9092327F16A14C056ACB83156EB1"
+    },
+    {
+      "path": "all-gear/before-custom/trial-smg-return.jpg",
+      "bytes": 151524,
+      "sha256": "25B3BD8AE3CBAC5D41D838FD8304C636D96FE6BAC1693C7BCEB86304C46815A5"
+    },
+    {
+      "path": "all-gear/rochelle-custom/trial-electric_guitar-extend.jpg",
+      "bytes": 199562,
+      "sha256": "1AF38FDF6AEE706B5C587F99F271B33548553DEBEAB9DE6672DA50014AAFA56A"
+    },
+    {
+      "path": "all-gear/rochelle-custom/trial-electric_guitar-hold.jpg",
+      "bytes": 199525,
+      "sha256": "89F76F16C062AE035F171D74F6C091E0939F4BF382C090CF3CA0C91CAB3DD6FA"
+    },
+    {
+      "path": "all-gear/rochelle-custom/trial-electric_guitar-loop.jpg",
+      "bytes": 196397,
+      "sha256": "68321950AC78EFE016A10217480CF6632461FF636633F145A67730D5676B0910"
+    },
+    {
+      "path": "all-gear/rochelle-custom/trial-electric_guitar-middle.jpg",
+      "bytes": 200937,
+      "sha256": "AF45A20E03437E6BA10DAEC50577BEA41E41C2C249B95D7005FFECF47D91D8D0"
+    },
+    {
+      "path": "all-gear/rochelle-custom/trial-electric_guitar-move.jpg",
+      "bytes": 127826,
+      "sha256": "E89CB22A110109717E08DCFD807F5286EEE93ECFB6FB655D5C3CA11B08DE3978"
+    },
+    {
+      "path": "all-gear/rochelle-custom/trial-electric_guitar-return.jpg",
+      "bytes": 135421,
+      "sha256": "96572869AF5005E5D3F95189CD916C30E14BD90B811BC8AFEA3630EEAB3116E8"
+    },
+    {
+      "path": "all-gear/rochelle-custom/trial-fireaxe-extend.jpg",
+      "bytes": 150165,
+      "sha256": "82013CA76F38D364E15879AA3DFACC17EDD56C17F732628C9DD18069D7842A91"
+    },
+    {
+      "path": "all-gear/rochelle-custom/trial-fireaxe-hold.jpg",
+      "bytes": 150126,
+      "sha256": "82C628768DC7BFF29646D74024242FD5C08F5BD6646178C714AFE672EFD0FFAD"
+    },
+    {
+      "path": "all-gear/rochelle-custom/trial-fireaxe-loop.jpg",
+      "bytes": 150096,
+      "sha256": "05FD98041C0E4DEF8CC0EC01B8E6B888410158936D72AAB07FFCB88C2E27E3F2"
+    },
+    {
+      "path": "all-gear/rochelle-custom/trial-fireaxe-middle.jpg",
+      "bytes": 150049,
+      "sha256": "BA1DD0634203D62A60864A86F9C10172A1FEC5B4605DE7A8C1B47B3975C39D1B"
+    },
+    {
+      "path": "all-gear/rochelle-custom/trial-fireaxe-move.jpg",
+      "bytes": 149992,
+      "sha256": "5F35EC3C384F96A08369021BB159324850F9129C450C65CF57DB18F834C8F7ED"
+    },
+    {
+      "path": "all-gear/rochelle-custom/trial-fireaxe-return.jpg",
+      "bytes": 150096,
+      "sha256": "BD0F9CB4988C37B45BE3B0441AA14E2C9EC317505FB1E9896117672019401A8C"
+    },
+    {
+      "path": "all-gear/rochelle-custom/trial-pistol_magnum-extend.jpg",
+      "bytes": 133571,
+      "sha256": "B4D0F9DA885E0B8BBF160228CBD9DDD54937EF1F281EFD2D7E51A516D74220B0"
+    },
+    {
+      "path": "all-gear/rochelle-custom/trial-pistol_magnum-hold.jpg",
+      "bytes": 134210,
+      "sha256": "7331B8621121775AC7EBFF64A525AE27C485FE721C209B3A11784E032B62E741"
+    },
+    {
+      "path": "all-gear/rochelle-custom/trial-pistol_magnum-loop.jpg",
+      "bytes": 141339,
+      "sha256": "85CCD5F8A5CD6F52A283F669AF69688879E28435D6634DC6FE33C64EC911C95B"
+    },
+    {
+      "path": "all-gear/rochelle-custom/trial-pistol_magnum-middle.jpg",
+      "bytes": 159335,
+      "sha256": "E8C83EC77D0757FD9471389F4DA553097D0822C4219F15D84F07B46DB681C422"
+    },
+    {
+      "path": "all-gear/rochelle-custom/trial-pistol_magnum-move.jpg",
+      "bytes": 157091,
+      "sha256": "4C5E047DAC1EB87975FD4B9F86AD174E25BFDF6ADF97C3C680A404696233DB80"
+    },
+    {
+      "path": "all-gear/rochelle-custom/trial-pistol_magnum-return.jpg",
+      "bytes": 159612,
+      "sha256": "40162BBE9873051331E08985952715475626E912FA9700AE27B82B43A6056025"
+    },
+    {
+      "path": "all-gear/rochelle-custom/trial-rifle-extend.jpg",
+      "bytes": 156097,
+      "sha256": "27754890C45C9B0FDDD995CA60FE07D57C04AF7B22A2B841A07C21F56C336B4E"
+    },
+    {
+      "path": "all-gear/rochelle-custom/trial-rifle-hold.jpg",
+      "bytes": 156597,
+      "sha256": "3E064E234D2E97A3F5FE3B90A1C77AEBA74B54865ABE660F3B886EAA65CC8C4B"
+    },
+    {
+      "path": "all-gear/rochelle-custom/trial-rifle-loop.jpg",
+      "bytes": 153586,
+      "sha256": "7598E6F3485DDD531C9757B6DDAEF32EEABF9AE6384ADEFCF4030CB61AE65D77"
+    },
+    {
+      "path": "all-gear/rochelle-custom/trial-rifle-middle.jpg",
+      "bytes": 188347,
+      "sha256": "66E9B353513066CDA76CF52BB91BC63525AF3F16449106E8DBFACCDF174E2256"
+    },
+    {
+      "path": "all-gear/rochelle-custom/trial-rifle-move.jpg",
+      "bytes": 187878,
+      "sha256": "D88021CEE4A9406770EB4522E47DE37BAB9A342EE02654396CF8483B14F4C7D5"
+    },
+    {
+      "path": "all-gear/rochelle-custom/trial-rifle-return.jpg",
+      "bytes": 191532,
+      "sha256": "9D555C01C314F13CDDCF681F31B3FE11F0523B40960265407EF7F59F7CD51460"
+    },
+    {
+      "path": "all-gear/rochelle-custom/trial-smg-extend.jpg",
+      "bytes": 143557,
+      "sha256": "1DAA9C05E13A570A6C825CB18A71F1E5C6F715D3166F96AC8296D830F2FB622C"
+    },
+    {
+      "path": "all-gear/rochelle-custom/trial-smg-hold.jpg",
+      "bytes": 138632,
+      "sha256": "FAE2653818356EC2515BCA6E6E15851C582020ACCB24AAEE478DD0099E5FD429"
+    },
+    {
+      "path": "all-gear/rochelle-custom/trial-smg-loop.jpg",
+      "bytes": 145445,
+      "sha256": "0142ABFBA858DA318E99F3C5386F6FE0D1695F1700937C790EA2EF60C4FE3C95"
+    },
+    {
+      "path": "all-gear/rochelle-custom/trial-smg-middle.jpg",
+      "bytes": 141499,
+      "sha256": "A4E2BC9514EE3AC1B961DB1FA9C36E929B2AA70707274799971DDCE9D647846E"
+    },
+    {
+      "path": "all-gear/rochelle-custom/trial-smg-move.jpg",
+      "bytes": 141831,
+      "sha256": "65CDA0CB7E4EA28F25B23A417742BBA0DB2758F9E79E8F1B3BB269B3A9150445"
+    },
+    {
+      "path": "all-gear/rochelle-custom/trial-smg-return.jpg",
+      "bytes": 144906,
+      "sha256": "AB32EEEE37F9AE1E44E4F1245436345AC6F4FB1B3A26D304AC4E43DEBB7E3D54"
+    },
+    {
+      "path": "all-gear/verified-custom/trial-adrenaline-extend.jpg",
+      "bytes": 156706,
+      "sha256": "99C7C262524FA841E19B48AB1C3026565851639AC0A87AF103EAC98315A1A17C"
+    },
+    {
+      "path": "all-gear/verified-custom/trial-adrenaline-hold.jpg",
+      "bytes": 156727,
+      "sha256": "4D6D63A47A0BF386BFEB7A0E618F67834732B2E817E4D0F40992105BDB89B942"
+    },
+    {
+      "path": "all-gear/verified-custom/trial-adrenaline-loop.jpg",
+      "bytes": 157023,
+      "sha256": "23E0EAEFA0FF98133F13727C8073A1F5A64821F3697D610AEB14066FA0588C27"
+    },
+    {
+      "path": "all-gear/verified-custom/trial-adrenaline-middle.jpg",
+      "bytes": 157280,
+      "sha256": "318AB914E89C86799FDF7622FB75663F6A8FB005CC5D4B8C2EAF103811CAFDC1"
+    },
+    {
+      "path": "all-gear/verified-custom/trial-adrenaline-move.jpg",
+      "bytes": 149958,
+      "sha256": "EADFBE48811B5D87D22910464E49E76C81C94B7B3DA753AB52A036F7046F83FB"
+    },
+    {
+      "path": "all-gear/verified-custom/trial-adrenaline-return.jpg",
+      "bytes": 145294,
+      "sha256": "A3AEAEEA998B855264077331941A9E82428C259181EE44CEACAC624094EB1F62"
+    },
+    {
+      "path": "all-gear/verified-custom/trial-adrenaline-walkinspect.jpg",
+      "bytes": 147091,
+      "sha256": "749373785EE8D0F057C062D4125FAA21120BF2C3075A5F1447F2BBC869735B72"
+    },
+    {
+      "path": "all-gear/verified-custom/trial-autoshotgun-extend.jpg",
+      "bytes": 157172,
+      "sha256": "E92FEB748CC385D7EE6E580E027304A9790D95A569D0E1F5BA4698CE1B276C2C"
+    },
+    {
+      "path": "all-gear/verified-custom/trial-autoshotgun-hold.jpg",
+      "bytes": 154556,
+      "sha256": "6E3BEA4E6AFB5990C36369D2342E0A7DBD4697E358C7D574FD7C0CEB9B33ED1A"
+    },
+    {
+      "path": "all-gear/verified-custom/trial-autoshotgun-loop.jpg",
+      "bytes": 165530,
+      "sha256": "4C2CF23796A828B1F38E8120182871540E3BB1C0C57DC20DADF85A6052888201"
+    },
+    {
+      "path": "all-gear/verified-custom/trial-autoshotgun-middle.jpg",
+      "bytes": 163830,
+      "sha256": "E565021F2799CF7A75AADA6A74D8AF462FFC63D8A615DB75505827DACF6E501B"
+    },
+    {
+      "path": "all-gear/verified-custom/trial-autoshotgun-move.jpg",
+      "bytes": 158748,
+      "sha256": "AC7836753F0B8410B2ACABA0B1959E8B3A95099A54E780762BEFC911F3BAB62F"
+    },
+    {
+      "path": "all-gear/verified-custom/trial-autoshotgun-return.jpg",
+      "bytes": 157008,
+      "sha256": "3C580F96D0B94D0A9251C597E931062FD016E15BAD21FD1BB5E15761B17782C4"
+    },
+    {
+      "path": "all-gear/verified-custom/trial-autoshotgun-walkinspect.jpg",
+      "bytes": 158065,
+      "sha256": "837D165FE67A556044DCF07862B996F2E43D532CCFC3DB2442E2BA2DA3725080"
+    },
+    {
+      "path": "all-gear/verified-custom/trial-baseball_bat-extend.jpg",
+      "bytes": 162014,
+      "sha256": "8703C249306F172C8C450276224BA251ACD8747F3549292E450D457EB397A8C2"
+    },
+    {
+      "path": "all-gear/verified-custom/trial-baseball_bat-hold.jpg",
+      "bytes": 162755,
+      "sha256": "7BCE3D9342DF7EE2FF25A02342DEF0E1446491DEDBF180BB6A8AED936DAB278F"
+    },
+    {
+      "path": "all-gear/verified-custom/trial-baseball_bat-loop.jpg",
+      "bytes": 161276,
+      "sha256": "79DF263BC4B21666978F10A0B53FA1EE3379BF045C4BBA71BBAA4B09CF5ED230"
+    },
+    {
+      "path": "all-gear/verified-custom/trial-baseball_bat-middle.jpg",
+      "bytes": 162834,
+      "sha256": "1F05C3AD275626E93CABF518C121560C3736D686A072B6009DB27229D3C4D84C"
+    },
+    {
+      "path": "all-gear/verified-custom/trial-baseball_bat-move.jpg",
+      "bytes": 143103,
+      "sha256": "502CBE24389594C0CBBDFEFEE19B9094889B003968C9B990505B339BE3EE8A7E"
+    },
+    {
+      "path": "all-gear/verified-custom/trial-baseball_bat-return.jpg",
+      "bytes": 146576,
+      "sha256": "C60298C346B7FF88694DA2D70FB08C062096CEADD7591FB5E2B766A41B45473F"
+    },
+    {
+      "path": "all-gear/verified-custom/trial-baseball_bat-walkinspect.jpg",
+      "bytes": 162599,
+      "sha256": "5B6F3F59A56C4A2850FB35924805B85653D7270244E262BF94613E2018CACBCF"
+    },
+    {
+      "path": "all-gear/verified-custom/trial-chainsaw-extend.jpg",
+      "bytes": 187837,
+      "sha256": "F8F438E8C3233BC15664EEF2AE18CDE8530ECE8A108A63E2AB3A33DF50EA8EB0"
+    },
+    {
+      "path": "all-gear/verified-custom/trial-chainsaw-hold.jpg",
+      "bytes": 188418,
+      "sha256": "61CAD7BE29B9F0954DA654BA42258A50B2F19ED8847E8B083A4900F0A3A0919E"
+    },
+    {
+      "path": "all-gear/verified-custom/trial-chainsaw-loop.jpg",
+      "bytes": 164990,
+      "sha256": "F1FA8DEFFA61195931EB6C69CE7F458356EACA27EC612734E74A1EDD776234C5"
+    },
+    {
+      "path": "all-gear/verified-custom/trial-chainsaw-middle.jpg",
+      "bytes": 168806,
+      "sha256": "3AD9662EB5ED2666BCC702A5D29DDD611E6419F199939879D51FE94711D01EEE"
+    },
+    {
+      "path": "all-gear/verified-custom/trial-chainsaw-move.jpg",
+      "bytes": 183839,
+      "sha256": "555B1B77087CD10A71056C1AE0C7BB7A60D68CBE61C1FF8FB3A87F44285CC0AC"
+    },
+    {
+      "path": "all-gear/verified-custom/trial-chainsaw-return.jpg",
+      "bytes": 162272,
+      "sha256": "EC510D85FF003FC47CE8CA349CB8A55EE1AFD79D64DB70C1B2138F2161EDF9F8"
+    },
+    {
+      "path": "all-gear/verified-custom/trial-chainsaw-walkinspect.jpg",
+      "bytes": 159174,
+      "sha256": "D806F56136933FD00E92D483655EA3EFE2490689586EA45E2AD28745986F2750"
+    },
+    {
+      "path": "all-gear/verified-custom/trial-cola_bottles-extend.jpg",
+      "bytes": 148765,
+      "sha256": "1D31A175F2B0D321EA9D62469EFD3649A8E1417626D4C3BA2944DEF8FD3C5027"
+    },
+    {
+      "path": "all-gear/verified-custom/trial-cola_bottles-hold.jpg",
+      "bytes": 148871,
+      "sha256": "8F255B9DE8E9BBC421EFB7ABC547D0528D739B2432F6192121A0B6408165CFF4"
+    },
+    {
+      "path": "all-gear/verified-custom/trial-cola_bottles-loop.jpg",
+      "bytes": 148826,
+      "sha256": "11B85AB145CD43DCC3702D2EF218F607FE1087E37ECE71873871DA88B94861CB"
+    },
+    {
+      "path": "all-gear/verified-custom/trial-cola_bottles-middle.jpg",
+      "bytes": 148665,
+      "sha256": "BF55E71CE88EB367629BDAF41EBF6FF4320C22A8A6C65123454EB0916F47FEFD"
+    },
+    {
+      "path": "all-gear/verified-custom/trial-cola_bottles-move.jpg",
+      "bytes": 142238,
+      "sha256": "BD9B27D39E5E6F7F74CE9BDB16451F35B19779567BD187E8BCAE35B9CA874BE5"
+    },
+    {
+      "path": "all-gear/verified-custom/trial-cola_bottles-return.jpg",
+      "bytes": 141879,
+      "sha256": "66EB2F7B8608CA3FF7B47D838BAF6E01C8462CE90693BD140A131A85708809E8"
+    },
+    {
+      "path": "all-gear/verified-custom/trial-cola_bottles-walkinspect.jpg",
+      "bytes": 142895,
+      "sha256": "39BC90A009C3FBBC57B0556BAD17820E7565C7801603E2582A9C996B2CF6243C"
+    },
+    {
+      "path": "all-gear/verified-custom/trial-cricket_bat-extend.jpg",
+      "bytes": 158636,
+      "sha256": "23D0696A84DB46BBB617894665E84FFB25E4B8B0EC1CACE5F5E71D80881A014C"
+    },
+    {
+      "path": "all-gear/verified-custom/trial-cricket_bat-hold.jpg",
+      "bytes": 158164,
+      "sha256": "1B13F7CCA46FF463BCA86B5066FA63A753E4539F68FFFDE52C0CF569836B603F"
+    },
+    {
+      "path": "all-gear/verified-custom/trial-cricket_bat-loop.jpg",
+      "bytes": 158097,
+      "sha256": "F11DCA728A7B0F9F43F07DBDEDC52F3029FC046D13A7542B662D4D0E5552DE2E"
+    },
+    {
+      "path": "all-gear/verified-custom/trial-cricket_bat-middle.jpg",
+      "bytes": 157156,
+      "sha256": "C0827E767ECCAC04C70A150F4DD45118B9E2BDF5378F493C52C29321B6F11AF7"
+    },
+    {
+      "path": "all-gear/verified-custom/trial-cricket_bat-move.jpg",
+      "bytes": 147187,
+      "sha256": "3EFEB464F0359B8222ACF077ECF7C881865C708DE73FE1998986305180845C6F"
+    },
+    {
+      "path": "all-gear/verified-custom/trial-cricket_bat-return.jpg",
+      "bytes": 145132,
+      "sha256": "6B32FF35BD690BF7E0E72ED9C06AF51CBCC5639AF693D9ACBDFDD55A77C8B2AF"
+    },
+    {
+      "path": "all-gear/verified-custom/trial-cricket_bat-walkinspect.jpg",
+      "bytes": 143843,
+      "sha256": "57690F24EADF426FC2A1CCCCC3CD9BE3AB267F0664294389B0F01DBA3C01AAD0"
+    },
+    {
+      "path": "all-gear/verified-custom/trial-crowbar-extend.jpg",
+      "bytes": 175125,
+      "sha256": "0B390A580DCC266C648629992EDBBE53C7C7CF63A45DCE764F77C9FF40D66893"
+    },
+    {
+      "path": "all-gear/verified-custom/trial-crowbar-hold.jpg",
+      "bytes": 174175,
+      "sha256": "A9420A5B29347F1EBB92E4B86F3411ED1CAFDF7BD4EBC2406EAE63A7CF1C56D5"
+    },
+    {
+      "path": "all-gear/verified-custom/trial-crowbar-loop.jpg",
+      "bytes": 175260,
+      "sha256": "1F7ECF69A030B0BD15E5E2FAE933564A71B443A63F02B4F82BFE6B888F7567E3"
+    },
+    {
+      "path": "all-gear/verified-custom/trial-crowbar-middle.jpg",
+      "bytes": 175243,
+      "sha256": "A328AF8BCB615EE31F38E56A2CFF579A0B85C74F839D5F29F3056C6448F4D42E"
+    },
+    {
+      "path": "all-gear/verified-custom/trial-crowbar-move.jpg",
+      "bytes": 159993,
+      "sha256": "67B8D89B55504981A17A802DD6697E2C3728A157134085C4687D6B135889708E"
+    },
+    {
+      "path": "all-gear/verified-custom/trial-crowbar-return.jpg",
+      "bytes": 154235,
+      "sha256": "05BB289C64B281E7848D7359259AF2F7D808A6350EE893FD1C76A4E66ABEB6A2"
+    },
+    {
+      "path": "all-gear/verified-custom/trial-crowbar-walkinspect.jpg",
+      "bytes": 156419,
+      "sha256": "3D6784E2C4E03975476BE8D7B75FA0DF761668B35527DF6D8CF195CB6C4E1619"
+    },
+    {
+      "path": "all-gear/verified-custom/trial-defibrillator-extend.jpg",
+      "bytes": 158067,
+      "sha256": "FDBE1B361F3E560AE3596C6BE6DE98BBC7529D69F4ED98E6FF3550607FF4C300"
+    },
+    {
+      "path": "all-gear/verified-custom/trial-defibrillator-hold.jpg",
+      "bytes": 158150,
+      "sha256": "DDC84B5A347C30A70CADFC99BAFB47BA1D16823EF4EE4E94089572BCC153EBCE"
+    },
+    {
+      "path": "all-gear/verified-custom/trial-defibrillator-loop.jpg",
+      "bytes": 157985,
+      "sha256": "3F5CF2A95E83ACB43EDB1FC1B0889C3092F6E0495BDC40E369319249B14F5800"
+    },
+    {
+      "path": "all-gear/verified-custom/trial-defibrillator-middle.jpg",
+      "bytes": 157989,
+      "sha256": "95C4FF30E961771588AADF851C39CD89FD2A69232B5F6EFDDD23D0A3DC6CF1DA"
+    },
+    {
+      "path": "all-gear/verified-custom/trial-defibrillator-move.jpg",
+      "bytes": 148920,
+      "sha256": "645C322AED4BB9CC602510F6DEC723E8A19AF2514F1E34257257EDA6DCE5543E"
+    },
+    {
+      "path": "all-gear/verified-custom/trial-defibrillator-return.jpg",
+      "bytes": 143028,
+      "sha256": "181E219CAA1B73FE04C39C9D9F745CD726AFB455828D3424C06BE301ACD26129"
+    },
+    {
+      "path": "all-gear/verified-custom/trial-defibrillator-walkinspect.jpg",
+      "bytes": 147060,
+      "sha256": "3E305FFB143A429CD1684C8936FD4591A66CC6E525518E4CE6366C7A2A728F73"
+    },
+    {
+      "path": "all-gear/verified-custom/trial-dual_pistol-extend.jpg",
+      "bytes": 141932,
+      "sha256": "4A1DEC4AF3C590C5C804FB56D251FC95CC18CDE232160B58595460C15D55EA4F"
+    },
+    {
+      "path": "all-gear/verified-custom/trial-dual_pistol-hold.jpg",
+      "bytes": 142028,
+      "sha256": "D4148AF2C71F315BED4F9082E12E3CD36E2594A265040FFE60B428C0E426B599"
+    },
+    {
+      "path": "all-gear/verified-custom/trial-dual_pistol-loop.jpg",
+      "bytes": 141872,
+      "sha256": "C0849B4FF388BE0300D3E95EFC5EA14EE15E4AF2C2C2427AB12E488FC7E76989"
+    },
+    {
+      "path": "all-gear/verified-custom/trial-dual_pistol-middle.jpg",
+      "bytes": 141952,
+      "sha256": "7947DE0A3E1FC6E3ECDCC54AFB94FE0D105AC5D62DC3011346FE88E3AD1B1D97"
+    },
+    {
+      "path": "all-gear/verified-custom/trial-dual_pistol-move.jpg",
+      "bytes": 145044,
+      "sha256": "1C27C5C48075C125A106111A7BA8017B9E00F3F795F67A1CC47AC149F3233463"
+    },
+    {
+      "path": "all-gear/verified-custom/trial-dual_pistol-return.jpg",
+      "bytes": 138899,
+      "sha256": "8B338678A92E9C41AE6F51DA0355B67E8BC22DBA864AB0C5E870A3C151F55E2F"
+    },
+    {
+      "path": "all-gear/verified-custom/trial-dual_pistol-walkinspect.jpg",
+      "bytes": 139053,
+      "sha256": "0B4AFFB7C8725175283E57B30E5D174A06CF51B580F1471D52AC3EBC016E6C2B"
+    },
+    {
+      "path": "all-gear/verified-custom/trial-electric_guitar-double.jpg",
+      "bytes": 123922,
+      "sha256": "44C4BE4BF0471065F4C1E53DB36C1CB9337D04375E76A70821AD62ED60D397E4"
+    },
+    {
+      "path": "all-gear/verified-custom/trial-electric_guitar-doublehold.jpg",
+      "bytes": 160512,
+      "sha256": "31C5C2FFAF09DBD0D6E476575E9B910107CA6B4F784B48A7203F8D39C296DBDE"
+    },
+    {
+      "path": "all-gear/verified-custom/trial-electric_guitar-extend.jpg",
+      "bytes": 202714,
+      "sha256": "781E4F6283B65CEA984CF9A27078C00314D77BF22AA56173771DA5C71629988A"
+    },
+    {
+      "path": "all-gear/verified-custom/trial-electric_guitar-hold.jpg",
+      "bytes": 201303,
+      "sha256": "7A22D93F6414C9DC42AB3B795F37826DA6A0D22F8BA71593188BCA34CE83F1F7"
+    },
+    {
+      "path": "all-gear/verified-custom/trial-electric_guitar-loop.jpg",
+      "bytes": 194615,
+      "sha256": "897060A5D8E14AF2900BDCBC05763CCFE20B12452A35B40CE7CD61A797DA2870"
+    },
+    {
+      "path": "all-gear/verified-custom/trial-electric_guitar-middle.jpg",
+      "bytes": 176671,
+      "sha256": "FDF0DCBA6ED1FBDBF268D6357CF4F14C5916ECE2D057B3816CD62CFDAD9F70FE"
+    },
+    {
+      "path": "all-gear/verified-custom/trial-electric_guitar-move.jpg",
+      "bytes": 169057,
+      "sha256": "32724D4B239D811AC8D35AABD28B8550BFC4DF9FAB28F814EBA72AE527ADA0C4"
+    },
+    {
+      "path": "all-gear/verified-custom/trial-electric_guitar-return.jpg",
+      "bytes": 157588,
+      "sha256": "BF8EAF9F74C922442A80690E831696805A29B9B573A5AAB28FBE40897D7CFDBC"
+    },
+    {
+      "path": "all-gear/verified-custom/trial-electric_guitar-tap.jpg",
+      "bytes": 187461,
+      "sha256": "6B42A7AC56D156333BCC5C87A82E3122819BEBDB15B0A1DEE24DF5F071B00689"
+    },
+    {
+      "path": "all-gear/verified-custom/trial-electric_guitar-walkinspect.jpg",
+      "bytes": 125978,
+      "sha256": "D125185250F0AA1A6E318D7000B853CBACD20A34FED2846FFBD25B8AAB68A3BA"
+    },
+    {
+      "path": "all-gear/verified-custom/trial-fireaxe-double.jpg",
+      "bytes": 152945,
+      "sha256": "E34B954521D3B31D5D85704C2EB61B485972A5772FAF85D749CC8EE4F172D39A"
+    },
+    {
+      "path": "all-gear/verified-custom/trial-fireaxe-doublehold.jpg",
+      "bytes": 152944,
+      "sha256": "EC633B17A8FF1596BE3DBF1E76A3F582721DF783D4471D05375137FDCEA4F25E"
+    },
+    {
+      "path": "all-gear/verified-custom/trial-fireaxe-extend.jpg",
+      "bytes": 170086,
+      "sha256": "E84219377AF53ACC3834DF03A8F054951D9AB440EDD2250706A7B50CA265E993"
+    },
+    {
+      "path": "all-gear/verified-custom/trial-fireaxe-hold.jpg",
+      "bytes": 169932,
+      "sha256": "8BED7864799BA049ED25122B122B0B0FA331F18A8938F05D32DD4D169A8D834D"
+    },
+    {
+      "path": "all-gear/verified-custom/trial-fireaxe-loop.jpg",
+      "bytes": 170131,
+      "sha256": "0E461833A951E00D7C23AC9D800377B729B3E48E890FD3F0E3C3DF02E413572E"
+    },
+    {
+      "path": "all-gear/verified-custom/trial-fireaxe-middle.jpg",
+      "bytes": 170094,
+      "sha256": "DE39EDE645965724D91D7E864E0DF6032A5BD0B171DE055CA6F6D410814ADD0F"
+    },
+    {
+      "path": "all-gear/verified-custom/trial-fireaxe-move.jpg",
+      "bytes": 157787,
+      "sha256": "3FE3E9B8244992527B6DB0BB2E9245EC9D8B9DC289B087D6A2757FEB9F7E098A"
+    },
+    {
+      "path": "all-gear/verified-custom/trial-fireaxe-return.jpg",
+      "bytes": 152890,
+      "sha256": "130B7271CEDED5A01B94FF5F20E6FB1F8418EC0EC50021663D7070A1E7A97FA9"
+    },
+    {
+      "path": "all-gear/verified-custom/trial-fireaxe-tap.jpg",
+      "bytes": 152941,
+      "sha256": "5333C0E85D536BBE379F8A5A83B0D904EF2247762EA41E0100BA1E60964835B6"
+    },
+    {
+      "path": "all-gear/verified-custom/trial-fireaxe-walkinspect.jpg",
+      "bytes": 155255,
+      "sha256": "FEA2A49B23166854F4B1E1A51E5ABDA4E38263EDD5797F8EC224832FB3C174AA"
+    },
+    {
+      "path": "all-gear/verified-custom/trial-fireworkcrate-extend.jpg",
+      "bytes": 152010,
+      "sha256": "532D6C1C519F26BF3624E4C04FCE87E0D1CBC226E214E1C5464D4D19C9203A46"
+    },
+    {
+      "path": "all-gear/verified-custom/trial-fireworkcrate-hold.jpg",
+      "bytes": 151877,
+      "sha256": "6648F04781FE8C8C3EEC97CC4EB8D29E677B2F41C5B1338091208F75BC46E6F2"
+    },
+    {
+      "path": "all-gear/verified-custom/trial-fireworkcrate-loop.jpg",
+      "bytes": 151942,
+      "sha256": "B3165CC8A27D5241D1C90E05ACCA88EA0035A6448320C2A0EA0223BB9DE12A8B"
+    },
+    {
+      "path": "all-gear/verified-custom/trial-fireworkcrate-middle.jpg",
+      "bytes": 151975,
+      "sha256": "C6EBDB62FAEEDA97F8E1391C22AF51F030F89AE160D3AE8546F210437F3AD5D4"
+    },
+    {
+      "path": "all-gear/verified-custom/trial-fireworkcrate-move.jpg",
+      "bytes": 143027,
+      "sha256": "9D1094BED5FC1A81557FE8EE31FE7E39C6227C59A0FB68539EA65743A6361895"
+    },
+    {
+      "path": "all-gear/verified-custom/trial-fireworkcrate-return.jpg",
+      "bytes": 145381,
+      "sha256": "57EBCDF7F865BA32809991F7CE5FDBE1BC61CE0B4E228A27FCA78D973C37E377"
+    },
+    {
+      "path": "all-gear/verified-custom/trial-fireworkcrate-walkinspect.jpg",
+      "bytes": 148681,
+      "sha256": "243D73EA9C36546AB627E35471506B916ACE9256CE691DBBF5466FD11DD5E815"
+    },
+    {
+      "path": "all-gear/verified-custom/trial-first_aid_kit-extend.jpg",
+      "bytes": 156778,
+      "sha256": "AD873F5F0E767FF1E9DE009BF3F800832615D83B60089B4252B5B96A6B996E3C"
+    },
+    {
+      "path": "all-gear/verified-custom/trial-first_aid_kit-hold.jpg",
+      "bytes": 157005,
+      "sha256": "ABCBF60092232FF4FE9BA456728260FF4BB63BD512ABAEC0B79BEE189175817B"
+    },
+    {
+      "path": "all-gear/verified-custom/trial-first_aid_kit-loop.jpg",
+      "bytes": 157103,
+      "sha256": "A95F7FF5C36C3FBA216199D7F1F1C5B55A0467BA37C5182BC96A1D07F24746FE"
+    },
+    {
+      "path": "all-gear/verified-custom/trial-first_aid_kit-middle.jpg",
+      "bytes": 157193,
+      "sha256": "FF0119AE199E92324295BCA020DD7DC7237525B862FCD23C8BE947FBB7CB49A8"
+    },
+    {
+      "path": "all-gear/verified-custom/trial-first_aid_kit-move.jpg",
+      "bytes": 146482,
+      "sha256": "D216EFA205291C9BAA0E5D81B8E3EFA6CBED91F7895C7636C75DA170AC52B135"
+    },
+    {
+      "path": "all-gear/verified-custom/trial-first_aid_kit-return.jpg",
+      "bytes": 145195,
+      "sha256": "EF097DFB0C4F78C8655B08C9E9A5F0AB0D6DE7531D52738868B14090BA12595E"
+    },
+    {
+      "path": "all-gear/verified-custom/trial-first_aid_kit-walkinspect.jpg",
+      "bytes": 147042,
+      "sha256": "84950069D72D87FFF51ACD7850921FF937AB503E4EDB50A634ED459E0FC80CBF"
+    },
+    {
+      "path": "all-gear/verified-custom/trial-frying_pan-extend.jpg",
+      "bytes": 161909,
+      "sha256": "2C79D47E8E1A093E08DF5DD0E5ACF2CD0ABB42226FC416C4F045EBF7FFDBCCEE"
+    },
+    {
+      "path": "all-gear/verified-custom/trial-frying_pan-hold.jpg",
+      "bytes": 161560,
+      "sha256": "43857363622AEBF91F182E6B7782AAB914E75393DE18FC7A25FBDB9BE10A574E"
+    },
+    {
+      "path": "all-gear/verified-custom/trial-frying_pan-loop.jpg",
+      "bytes": 166741,
+      "sha256": "49F0A930A0595FBA216C0CC1E487F527A3156EF9B20EDF1C35D49ADF5429B2CD"
+    },
+    {
+      "path": "all-gear/verified-custom/trial-frying_pan-middle.jpg",
+      "bytes": 165752,
+      "sha256": "E514577C3ED5C28268929FD86EF03B8B45A97547B911AEC67C44532F5F692F50"
+    },
+    {
+      "path": "all-gear/verified-custom/trial-frying_pan-move.jpg",
+      "bytes": 144256,
+      "sha256": "FF78714BD1441E97E9D5E5A1D8ECECA5413F4D090E60E037F5DA4CD93F527B3C"
+    },
+    {
+      "path": "all-gear/verified-custom/trial-frying_pan-return.jpg",
+      "bytes": 140109,
+      "sha256": "251A30D1FD6905FA7BA9FFE4790DF7C296A0D1C71D09CB2F29BFDAAD191BA017"
+    },
+    {
+      "path": "all-gear/verified-custom/trial-frying_pan-walkinspect.jpg",
+      "bytes": 153278,
+      "sha256": "C2F9A35E06402448FBD32954DECD5B9D49DC0DCAA55D11A31F811505426DDB38"
+    },
+    {
+      "path": "all-gear/verified-custom/trial-gascan-extend.jpg",
+      "bytes": 143911,
+      "sha256": "306C5024C25275DEBF2F9FE179F9BD3E3A8ED8827702C0C6DCD3924D7DE1C3DE"
+    },
+    {
+      "path": "all-gear/verified-custom/trial-gascan-hold.jpg",
+      "bytes": 143900,
+      "sha256": "C03F9ED628E88F7D6F63BECFF5F159766786CA1FFC7A2F278CB81185D4AC0227"
+    },
+    {
+      "path": "all-gear/verified-custom/trial-gascan-loop.jpg",
+      "bytes": 143779,
+      "sha256": "99392D6176EBAA2E07A8D31F7D28DE7B1E12BF932874E44F245D61E787E2D842"
+    },
+    {
+      "path": "all-gear/verified-custom/trial-gascan-middle.jpg",
+      "bytes": 143852,
+      "sha256": "6CC9864885A22E033E8A4075E4CD28EF4F995DA666AAFA35DFA52A2227F86EF3"
+    },
+    {
+      "path": "all-gear/verified-custom/trial-gascan-move.jpg",
+      "bytes": 127856,
+      "sha256": "2FE9E7E1D4C8113B4CC71B232C0B334241BF0C25BFEFEFD38ABF310939989272"
+    },
+    {
+      "path": "all-gear/verified-custom/trial-gascan-return.jpg",
+      "bytes": 125195,
+      "sha256": "64F56822D4B94B2F28734F6E96374256983AD3D13764070ACFFEA2B4072ED6E3"
+    },
+    {
+      "path": "all-gear/verified-custom/trial-gascan-walkinspect.jpg",
+      "bytes": 129003,
+      "sha256": "B03DAEB22D019CEB898291145442D73ACA6D515849EC11E965164A48EAEB4861"
+    },
+    {
+      "path": "all-gear/verified-custom/trial-gnome-extend.jpg",
+      "bytes": 143132,
+      "sha256": "D4A6967B8AE60C8B9B15D6501E55C48DEBFE4AFCE0BB25C56EC42C765F7C1C35"
+    },
+    {
+      "path": "all-gear/verified-custom/trial-gnome-hold.jpg",
+      "bytes": 143275,
+      "sha256": "2F9755449E93C3E8E8B629FF3A34AC3A7D6EB26AC8C9C832E7A6C974A4FD592B"
+    },
+    {
+      "path": "all-gear/verified-custom/trial-gnome-loop.jpg",
+      "bytes": 142962,
+      "sha256": "681403AF0C407CD757A455DEF4160C2D1793AD1AD572F54090E447A53E69C744"
+    },
+    {
+      "path": "all-gear/verified-custom/trial-gnome-middle.jpg",
+      "bytes": 142649,
+      "sha256": "11647A248346A20174DE6DEB996F441BD5F690C335FC588A2E14FF3AF063C2F4"
+    },
+    {
+      "path": "all-gear/verified-custom/trial-gnome-move.jpg",
+      "bytes": 135071,
+      "sha256": "649B1BFC9ECED0B07C8BA81A38CC3CF97F71128DAB14A2F5F6EBAF100F61DCC8"
+    },
+    {
+      "path": "all-gear/verified-custom/trial-gnome-return.jpg",
+      "bytes": 136123,
+      "sha256": "E5D4AAE180CB384139423F4DBA26013132E5D62493F5FC22EFC328C4A1193F20"
+    },
+    {
+      "path": "all-gear/verified-custom/trial-gnome-walkinspect.jpg",
+      "bytes": 140105,
+      "sha256": "0A01369F4944619674F163A59E1956A8552B92DCC32418CCE4F53A50DD2D96AD"
+    },
+    {
+      "path": "all-gear/verified-custom/trial-golfclub-extend.jpg",
+      "bytes": 166098,
+      "sha256": "FD3995F196DF4A3D186BE093C585232AC51CAC13ACFDC6603B6AC13F4D40EB42"
+    },
+    {
+      "path": "all-gear/verified-custom/trial-golfclub-hold.jpg",
+      "bytes": 171083,
+      "sha256": "7E84557E56FA06587D56382913704F850C13CA61642F97E139EFB20F2347DACE"
+    },
+    {
+      "path": "all-gear/verified-custom/trial-golfclub-loop.jpg",
+      "bytes": 173397,
+      "sha256": "6601F33F4FBB554BDDB2A34AB54EF0AD2A9FA425ADF39597B99B8DF7C1F22E9C"
+    },
+    {
+      "path": "all-gear/verified-custom/trial-golfclub-middle.jpg",
+      "bytes": 171755,
+      "sha256": "89BDD667985246F0AB67472993A6F2D498FD7B8B2D26AC3E562B9497DE2ABD0F"
+    },
+    {
+      "path": "all-gear/verified-custom/trial-golfclub-move.jpg",
+      "bytes": 158078,
+      "sha256": "B92C7D36975C61A850D83E02A3462CC5581EE729030B6AB3E85625DCD0D9D9FF"
+    },
+    {
+      "path": "all-gear/verified-custom/trial-golfclub-return.jpg",
+      "bytes": 150831,
+      "sha256": "27132B61116A3C94A99524112679DE50262DC2E6145E8E4FFFD2E929510619B8"
+    },
+    {
+      "path": "all-gear/verified-custom/trial-golfclub-walkinspect.jpg",
+      "bytes": 161658,
+      "sha256": "45D8D2E50C79095826A39C84C6EF362765CD8E08BA3BC2165AACF2F7CCA94C16"
+    },
+    {
+      "path": "all-gear/verified-custom/trial-grenade_launcher-extend.jpg",
+      "bytes": 189615,
+      "sha256": "6785196FCDA0959F5CBBD84C6732B618D6AD0C6869FEC73A299E8727661EEC78"
+    },
+    {
+      "path": "all-gear/verified-custom/trial-grenade_launcher-hold.jpg",
+      "bytes": 190074,
+      "sha256": "52CFCBC7E4DAFEC88942999E7632EF0224E1A7E024C359706F59D12582466012"
+    },
+    {
+      "path": "all-gear/verified-custom/trial-grenade_launcher-loop.jpg",
+      "bytes": 189296,
+      "sha256": "26D36A271B620FA31165A9227B1C8BC236BC57A929937126C65F3C6159984DCA"
+    },
+    {
+      "path": "all-gear/verified-custom/trial-grenade_launcher-middle.jpg",
+      "bytes": 209409,
+      "sha256": "D6614E0181C700D5324574EC4A88A9BFAB14BFD016CAA9B9350E9FDF99DBA1A2"
+    },
+    {
+      "path": "all-gear/verified-custom/trial-grenade_launcher-move.jpg",
+      "bytes": 179951,
+      "sha256": "F26D6CC76D4692E812E546B1CDEF9F3B03F356D115DBF72C6DA7CDF64F942CD1"
+    },
+    {
+      "path": "all-gear/verified-custom/trial-grenade_launcher-return.jpg",
+      "bytes": 186190,
+      "sha256": "7FF63983B57CEF23306032C6D2B144A007E7B9DF3D04A9D17BF913E8C288E6E1"
+    },
+    {
+      "path": "all-gear/verified-custom/trial-grenade_launcher-walkinspect.jpg",
+      "bytes": 198762,
+      "sha256": "12383BAAF64CBFB7ADC3A77E0843FBFA6322685D51FB9E11ED91475F585835FB"
+    },
+    {
+      "path": "all-gear/verified-custom/trial-handinspector-extend.jpg",
+      "bytes": 176820,
+      "sha256": "B72927A72D5B14E49900F863908B8129F36771D215F30C9E99D875B6C99092B2"
+    },
+    {
+      "path": "all-gear/verified-custom/trial-handinspector-hold.jpg",
+      "bytes": 181073,
+      "sha256": "88C37ED5A7A53865F5FDCA9DE5E600AD922D29A811C7397C758EFE771B61AFF6"
+    },
+    {
+      "path": "all-gear/verified-custom/trial-handinspector-loop.jpg",
+      "bytes": 166890,
+      "sha256": "B48EBE774262C2CD722BE195ABD2108BC31173481D6FCA4C34CD0FB47965B2F4"
+    },
+    {
+      "path": "all-gear/verified-custom/trial-handinspector-middle.jpg",
+      "bytes": 185156,
+      "sha256": "6A85D87253EDE0077D07534B87CCE2796EE44E9D5CDAB1E242CDDEE4E35D49DF"
+    },
+    {
+      "path": "all-gear/verified-custom/trial-handinspector-move.jpg",
+      "bytes": 156716,
+      "sha256": "D7562B5DFEF0519D01B9948023155F50D271852C6456B6B1EAA6A5EFCC441BFE"
+    },
+    {
+      "path": "all-gear/verified-custom/trial-handinspector-return.jpg",
+      "bytes": 149113,
+      "sha256": "A177B59F11276BCA41D8D1C8159220444099400E07B9085FAA0DBDC8AEDE64F6"
+    },
+    {
+      "path": "all-gear/verified-custom/trial-handinspector-walkinspect.jpg",
+      "bytes": 169023,
+      "sha256": "62243B4BAF7EBF5800D5E8271F05664D78356E33190B90489737351B394E7883"
+    },
+    {
+      "path": "all-gear/verified-custom/trial-hunting_rifle-extend.jpg",
+      "bytes": 161738,
+      "sha256": "14943999846F2B32C657A1AA21C55A080C0F833CCAD2194A5BF69405005FEB34"
+    },
+    {
+      "path": "all-gear/verified-custom/trial-hunting_rifle-hold.jpg",
+      "bytes": 154361,
+      "sha256": "8D5F7BF1E4F50C87CACBFEA2792921718E5C3703A38E047B70627D22ACBF8FDB"
+    },
+    {
+      "path": "all-gear/verified-custom/trial-hunting_rifle-loop.jpg",
+      "bytes": 161770,
+      "sha256": "E63D73D408C80B8BE6D2B66D3AA07DF2376B78A072B55B9A635638449390404F"
+    },
+    {
+      "path": "all-gear/verified-custom/trial-hunting_rifle-middle.jpg",
+      "bytes": 162846,
+      "sha256": "7EF37140940A039CF6C1BCBFFCB81116522ABAAD41BCAA17D50F7E6AF3ECD154"
+    },
+    {
+      "path": "all-gear/verified-custom/trial-hunting_rifle-move.jpg",
+      "bytes": 142271,
+      "sha256": "E75E14F60C276FCFF968625FB026378F32FE518EDE0FED0CEA8FF56FCF2E888D"
+    },
+    {
+      "path": "all-gear/verified-custom/trial-hunting_rifle-return.jpg",
+      "bytes": 138529,
+      "sha256": "94C1BBAAE6A29E2A5EE954EF82D3109B986CDBCA386153DD180B951BFFD533ED"
+    },
+    {
+      "path": "all-gear/verified-custom/trial-hunting_rifle-walkinspect.jpg",
+      "bytes": 152108,
+      "sha256": "3BC0D5A602C7FF320FAC69FA16417DEAEB48B130CC0B2C04C18A4C306E3FE33F"
+    },
+    {
+      "path": "all-gear/verified-custom/trial-katana-extend.jpg",
+      "bytes": 156485,
+      "sha256": "73EB11EA9C96B5B1BFACA1EE535AB81F6FEA7D1562CED591D96285001E4DAAC2"
+    },
+    {
+      "path": "all-gear/verified-custom/trial-katana-hold.jpg",
+      "bytes": 166728,
+      "sha256": "9271BCDD440E98635D5BB05C2C4F6910775048EAA9698A5F37C7B01658883C09"
+    },
+    {
+      "path": "all-gear/verified-custom/trial-katana-loop.jpg",
+      "bytes": 173240,
+      "sha256": "BDDA40DDEC7586E0780843ACC88B8552A5E00DD229D1BBA432F2A32DAADE18D8"
+    },
+    {
+      "path": "all-gear/verified-custom/trial-katana-middle.jpg",
+      "bytes": 172263,
+      "sha256": "39707E8E7E6F7479AE3D343CE4277C57C6354659C03D9DC7E46B1BFD966339A0"
+    },
+    {
+      "path": "all-gear/verified-custom/trial-katana-move.jpg",
+      "bytes": 135364,
+      "sha256": "3738A09A5A6BF47AC4A22B154654D07EADAE9ED7FAB02DF202F00C3EEAE04641"
+    },
+    {
+      "path": "all-gear/verified-custom/trial-katana-return.jpg",
+      "bytes": 134119,
+      "sha256": "427ED4D9234925349BD25CFA9B50252EDD944D3149F5B6EB5284FE8E122EB771"
+    },
+    {
+      "path": "all-gear/verified-custom/trial-katana-walkinspect.jpg",
+      "bytes": 148092,
+      "sha256": "B3D2F40C5AC1E2C119CFBE79DB1DBECCCB0E41F0F4EF86A010FCFDE82C715FB3"
+    },
+    {
+      "path": "all-gear/verified-custom/trial-knife-extend.jpg",
+      "bytes": 170209,
+      "sha256": "F83D4FA4180310C639803205BB35B732773075B8620F932AC7A176AC58903091"
+    },
+    {
+      "path": "all-gear/verified-custom/trial-knife-hold.jpg",
+      "bytes": 170198,
+      "sha256": "1018A43EF0B37259AF0DB7AD1C7CA3769C29BE219B77C353662FED0BDA36E741"
+    },
+    {
+      "path": "all-gear/verified-custom/trial-knife-loop.jpg",
+      "bytes": 170404,
+      "sha256": "12640DA7255291105C34CB38F51338D4452FE61B3E7780A8C702D4900C2F282E"
+    },
+    {
+      "path": "all-gear/verified-custom/trial-knife-middle.jpg",
+      "bytes": 170038,
+      "sha256": "F14D02D7B66D1FF5018B21620134C9126409759AE98C6BEC21DCC3FBC961986A"
+    },
+    {
+      "path": "all-gear/verified-custom/trial-knife-move.jpg",
+      "bytes": 152025,
+      "sha256": "64BC4B5DA66DBA09EB5904FE7BED2569CC4A01F51DC9DEE0605612E264622B6E"
+    },
+    {
+      "path": "all-gear/verified-custom/trial-knife-return.jpg",
+      "bytes": 146195,
+      "sha256": "1C7CFDAC4B0B8BE28AE7B9FD406506D42F02345529BCFB4B40BD1E220A5B154D"
+    },
+    {
+      "path": "all-gear/verified-custom/trial-knife-walkinspect.jpg",
+      "bytes": 148493,
+      "sha256": "4DEDD899230CCC8E03069249CDA94DDEB180B05E3881DCADBF97D789B1B4A5D2"
+    },
+    {
+      "path": "all-gear/verified-custom/trial-machete-extend.jpg",
+      "bytes": 158120,
+      "sha256": "D8C5C96283D49CAA251C01105601155E990E642DA8917E8C769F2EFAB4A1EA4C"
+    },
+    {
+      "path": "all-gear/verified-custom/trial-machete-hold.jpg",
+      "bytes": 177311,
+      "sha256": "67BFEBD9C31ED957B4C586B7DA9C192953100BD95AE64D61B18E27D536EBCB04"
+    },
+    {
+      "path": "all-gear/verified-custom/trial-machete-loop.jpg",
+      "bytes": 182249,
+      "sha256": "141ECADBD47DEDEB9A0188C0E35BC48D5DCD8E593A44EC22A3C3431AF0274CA4"
+    },
+    {
+      "path": "all-gear/verified-custom/trial-machete-middle.jpg",
+      "bytes": 179848,
+      "sha256": "E4CD8182AF06F8C6FA45029601D06D1C0F11AA7742843A91D9ADE0D511D13C3A"
+    },
+    {
+      "path": "all-gear/verified-custom/trial-machete-move.jpg",
+      "bytes": 153370,
+      "sha256": "2B14C301324C087AFF1A5F0875D5168BE139FCDE2389E46675F4BF1E9F9E132E"
+    },
+    {
+      "path": "all-gear/verified-custom/trial-machete-return.jpg",
+      "bytes": 151373,
+      "sha256": "C545819F3F4F6AE77BA0116B29B90489B1BA0C7BFBD3FE0765DF0B7046B71AD6"
+    },
+    {
+      "path": "all-gear/verified-custom/trial-machete-walkinspect.jpg",
+      "bytes": 150444,
+      "sha256": "9572E2CDEA9341799B2436D32AA536A0C17D3B1F0A2AD82A4049C26BE277137F"
+    },
+    {
+      "path": "all-gear/verified-custom/trial-molotov-extend.jpg",
+      "bytes": 176407,
+      "sha256": "DD6B571136D57559A2A44C5ECE44DCAA3D4305DC1B2D8492C19C12794E1722EB"
+    },
+    {
+      "path": "all-gear/verified-custom/trial-molotov-hold.jpg",
+      "bytes": 159779,
+      "sha256": "40D4A504DBCDE334CBD6BDD81BFAED4284DC93E227D21B376BEE957716A37D38"
+    },
+    {
+      "path": "all-gear/verified-custom/trial-molotov-loop.jpg",
+      "bytes": 173443,
+      "sha256": "77AAE77103BED9688EC894C73FF811EE439B8B1263D4A4BB9B918E1ACD68D6D2"
+    },
+    {
+      "path": "all-gear/verified-custom/trial-molotov-middle.jpg",
+      "bytes": 177175,
+      "sha256": "2A5C350A86A9F76165BA893E4C49AFFC1D23BA2C9A34C1C25A10DF6DF9497BC5"
+    },
+    {
+      "path": "all-gear/verified-custom/trial-molotov-move.jpg",
+      "bytes": 149928,
+      "sha256": "647A0B337E6120D673B891B488A7A3CDB94B889B5B7B5485881442DE0AE0ACAB"
+    },
+    {
+      "path": "all-gear/verified-custom/trial-molotov-return.jpg",
+      "bytes": 152499,
+      "sha256": "76F065F7D336C239679504A27BC440AC470DD73F463864933855523233BA95C5"
+    },
+    {
+      "path": "all-gear/verified-custom/trial-molotov-walkinspect.jpg",
+      "bytes": 159922,
+      "sha256": "6CBC0962F4618BFA3D5B3D946BE851F8D231F8134A3B9CE2FA678696440BF4E0"
+    },
+    {
+      "path": "all-gear/verified-custom/trial-oxygentank-extend.jpg",
+      "bytes": 146606,
+      "sha256": "333E7B688632E31F6798DBAB1FBEC8B01486F224B5AFE1E55F531053713AA050"
+    },
+    {
+      "path": "all-gear/verified-custom/trial-oxygentank-hold.jpg",
+      "bytes": 146624,
+      "sha256": "3494EA9D7D7339C338850A59AA5649E11B487C5F207484EFC29910980504D31E"
+    },
+    {
+      "path": "all-gear/verified-custom/trial-oxygentank-loop.jpg",
+      "bytes": 146724,
+      "sha256": "EED115C021D60DB8DDF6DC593479E6657F501E7F83360DEEF3D2DA0EC23AF07D"
+    },
+    {
+      "path": "all-gear/verified-custom/trial-oxygentank-middle.jpg",
+      "bytes": 146792,
+      "sha256": "025E32A3FF04BC1714059A367CE512B90CC874565F0FCDFC6B0283F1A81CB9B1"
+    },
+    {
+      "path": "all-gear/verified-custom/trial-oxygentank-move.jpg",
+      "bytes": 135845,
+      "sha256": "5E120B18AA5ACC94A229B305FA4D55F4BC15B98A101B6B7099BA7FFA6C73CF10"
+    },
+    {
+      "path": "all-gear/verified-custom/trial-oxygentank-return.jpg",
+      "bytes": 135662,
+      "sha256": "D8D7D9677287E7CC42F10A797023DFDB2FA03992ACF3D2D234B11506530B3009"
+    },
+    {
+      "path": "all-gear/verified-custom/trial-oxygentank-walkinspect.jpg",
+      "bytes": 136790,
+      "sha256": "520AAC20BBC5610A9194109F389CCCED77CC4ABFF50BF794EB5CA30EA8890372"
+    },
+    {
+      "path": "all-gear/verified-custom/trial-pain_pills-extend.jpg",
+      "bytes": 158222,
+      "sha256": "E894A59F862E9C54B91FFB027DF79126AD59070BC8F40339A3BF2D59F4AA4362"
+    },
+    {
+      "path": "all-gear/verified-custom/trial-pain_pills-hold.jpg",
+      "bytes": 158258,
+      "sha256": "BB0C35A065976F0610829FCD5744F934EF615E21658BD2D04BB9E1B103B13B43"
+    },
+    {
+      "path": "all-gear/verified-custom/trial-pain_pills-loop.jpg",
+      "bytes": 158023,
+      "sha256": "540E18A1F1358DE9BC7F1A3FF9E7A8C244EE2BF549ED737AFF24365A37A50AB0"
+    },
+    {
+      "path": "all-gear/verified-custom/trial-pain_pills-middle.jpg",
+      "bytes": 157934,
+      "sha256": "01573C84FB85CF383E67666848A72CD9C51F491DE9C5063F4192B19C629B0CA0"
+    },
+    {
+      "path": "all-gear/verified-custom/trial-pain_pills-move.jpg",
+      "bytes": 142718,
+      "sha256": "00AF3E91D60B06BD3A32A844BF068ED7A34FB9CD98A452367F92E78ACA017282"
+    },
+    {
+      "path": "all-gear/verified-custom/trial-pain_pills-return.jpg",
+      "bytes": 138516,
+      "sha256": "80566655779616B768FF82EB7F0BC5C5B0AD1DFD1A117DC726E2B52A5C11C5B4"
+    },
+    {
+      "path": "all-gear/verified-custom/trial-pain_pills-walkinspect.jpg",
+      "bytes": 139919,
+      "sha256": "A93EB5DFAFD17DF98395EE8BA4432FCBE5156C8B7DF3DE98FE456F9526D1D1BD"
+    },
+    {
+      "path": "all-gear/verified-custom/trial-pipe_bomb-extend.jpg",
+      "bytes": 161714,
+      "sha256": "6CA9AEB580302FEA4A18E5C73BCE73AA1D7DE1463027F7F7CA2644CD13D1D276"
+    },
+    {
+      "path": "all-gear/verified-custom/trial-pipe_bomb-hold.jpg",
+      "bytes": 152395,
+      "sha256": "A084E7A6A594EFE457B813F4D7F86E3CF3499A9A191234444468B500564C9870"
+    },
+    {
+      "path": "all-gear/verified-custom/trial-pipe_bomb-loop.jpg",
+      "bytes": 170183,
+      "sha256": "061509DAF0839C1BA2E74CB9E466C4DE3C4D2A4E79986876B132562B8768C616"
+    },
+    {
+      "path": "all-gear/verified-custom/trial-pipe_bomb-middle.jpg",
+      "bytes": 170479,
+      "sha256": "D49E8EA34FBD11982DD9C80AF5D97F9B6719B16B4B7A49F31C0E3FF1E0FBF845"
+    },
+    {
+      "path": "all-gear/verified-custom/trial-pipe_bomb-move.jpg",
+      "bytes": 159666,
+      "sha256": "53D33273C1C7F6C25548E6331E2E839533CD3F790180D51B1AFA503C4754C69A"
+    },
+    {
+      "path": "all-gear/verified-custom/trial-pipe_bomb-return.jpg",
+      "bytes": 152815,
+      "sha256": "8623690C7874150CFB73C835F8A8BA7C71F0BA467276D0AD4B26A9A71346893D"
+    },
+    {
+      "path": "all-gear/verified-custom/trial-pipe_bomb-walkinspect.jpg",
+      "bytes": 151697,
+      "sha256": "3CC5814D251C1541C0B90F4E68688C1FFEF0B87BBF2BECE6D5726D7C28AC1084"
+    },
+    {
+      "path": "all-gear/verified-custom/trial-pistol_magnum-double.jpg",
+      "bytes": 162841,
+      "sha256": "1D68A41C27099CE83DB7C043A2759D403FE9F805C36FF4376BB9198AE2EBFD6F"
+    },
+    {
+      "path": "all-gear/verified-custom/trial-pistol_magnum-doublehold.jpg",
+      "bytes": 162942,
+      "sha256": "2EFD01931DC55ED85B6F056D0E2C777EA7B80B1D4A4C64BED95D7C3472E78EC1"
+    },
+    {
+      "path": "all-gear/verified-custom/trial-pistol_magnum-extend.jpg",
+      "bytes": 139842,
+      "sha256": "8E3D61CDD95A5E8E5E7565A4568DB867AC386A8FD994C98AADAC93E8D50AD0F8"
+    },
+    {
+      "path": "all-gear/verified-custom/trial-pistol_magnum-hold.jpg",
+      "bytes": 140171,
+      "sha256": "0C01F4BFC0C9AFB0B0DF7DCF9B1493733A7C119F22C98113C55F774518CAADE8"
+    },
+    {
+      "path": "all-gear/verified-custom/trial-pistol_magnum-loop.jpg",
+      "bytes": 155955,
+      "sha256": "80F719AF0EC17A6DEEF4876D01151189D2E6D103C09DD942DC785A66E136A215"
+    },
+    {
+      "path": "all-gear/verified-custom/trial-pistol_magnum-middle.jpg",
+      "bytes": 166631,
+      "sha256": "8D03544BD01B91D1FCEDA7E85572331B297B1516D4A026435FEDC2AC449490DF"
+    },
+    {
+      "path": "all-gear/verified-custom/trial-pistol_magnum-move.jpg",
+      "bytes": 168293,
+      "sha256": "80D83D1EAFC4F1CC62322B55CB27E158A096227D476A4B783B550A83C9AFBC42"
+    },
+    {
+      "path": "all-gear/verified-custom/trial-pistol_magnum-return.jpg",
+      "bytes": 162792,
+      "sha256": "105DB5EB3029BE1E359D1CAABD22186B103DA91B7D685C13D8E4ECC4105C47FC"
+    },
+    {
+      "path": "all-gear/verified-custom/trial-pistol_magnum-tap.jpg",
+      "bytes": 150906,
+      "sha256": "BD5379CF464DA7F16F65BE11DBC91DADD7525964364B957E78A2E91E80CD8336"
+    },
+    {
+      "path": "all-gear/verified-custom/trial-pistol_magnum-walkinspect.jpg",
+      "bytes": 162625,
+      "sha256": "FD803E30C1A8D4D97D6D54CABE9F056D140D398C198D3731B53AD0DCCAD8CD80"
+    },
+    {
+      "path": "all-gear/verified-custom/trial-pistol-extend.jpg",
+      "bytes": 136293,
+      "sha256": "6E4A039E215F6D4E9102F43F094584B8F7715CE8678AC0D95A36A83AC1170C45"
+    },
+    {
+      "path": "all-gear/verified-custom/trial-pistol-hold.jpg",
+      "bytes": 136516,
+      "sha256": "9F2624EC17E38DF20943DB39EC8AB63F6AD1DE937F42A2A4D713A573A723452C"
+    },
+    {
+      "path": "all-gear/verified-custom/trial-pistol-loop.jpg",
+      "bytes": 136368,
+      "sha256": "C9AD20A5594AC58064347B9F6C8956210F376BFADA011666CFA1D50D1AF7C20D"
+    },
+    {
+      "path": "all-gear/verified-custom/trial-pistol-middle.jpg",
+      "bytes": 136616,
+      "sha256": "D391B150C7A9F9E55865EE25476AB807B5D4149EE728D7534113788E536CC6C5"
+    },
+    {
+      "path": "all-gear/verified-custom/trial-pistol-move.jpg",
+      "bytes": 131969,
+      "sha256": "0FB78E669982ED1F12808E6D3FB6D89388E6A9DCE6D970BAEBB63BD5A3A756C6"
+    },
+    {
+      "path": "all-gear/verified-custom/trial-pistol-return.jpg",
+      "bytes": 133204,
+      "sha256": "081BAAB37C4F6EC854070E5AC70BC8604D7A67BDFD30A0B19092FCD4CA075308"
+    },
+    {
+      "path": "all-gear/verified-custom/trial-pistol-walkinspect.jpg",
+      "bytes": 135555,
+      "sha256": "16AF6F5B6DC5EED5BDB8C67B3E4E5C597CE6E1F31D82B0C6DDC501CE2D1E3ACB"
+    },
+    {
+      "path": "all-gear/verified-custom/trial-pitchfork-extend.jpg",
+      "bytes": 149532,
+      "sha256": "E1CB4770A8E1F41EBABD3A9E5FBF7B8067CAC60080E9828023852167DF58557F"
+    },
+    {
+      "path": "all-gear/verified-custom/trial-pitchfork-hold.jpg",
+      "bytes": 149430,
+      "sha256": "DA3BE74E59C2A8781C414C4C377DC7113BB67BD0F0A9F158B3E9D401C1D7D8EF"
+    },
+    {
+      "path": "all-gear/verified-custom/trial-pitchfork-loop.jpg",
+      "bytes": 149243,
+      "sha256": "FD4D0B2D6CBA72F042D01BC2C46C14CED3F1DD6AE54D2C14E145CDA5F3D567FC"
+    },
+    {
+      "path": "all-gear/verified-custom/trial-pitchfork-middle.jpg",
+      "bytes": 149265,
+      "sha256": "52B090360F3A8721EE5A05BCCBFF3F1CB63A8066928139CBB7391223B0BCD430"
+    },
+    {
+      "path": "all-gear/verified-custom/trial-pitchfork-move.jpg",
+      "bytes": 141457,
+      "sha256": "94916B868B5063C636EB33A545E1A44FE993B480D92E11AC1A0CBB78CC2A5850"
+    },
+    {
+      "path": "all-gear/verified-custom/trial-pitchfork-return.jpg",
+      "bytes": 137676,
+      "sha256": "BBD5915B0A86C73AC5C4DE9302121BC63330D29C9BBE22807CA7621389972FD5"
+    },
+    {
+      "path": "all-gear/verified-custom/trial-pitchfork-walkinspect.jpg",
+      "bytes": 138669,
+      "sha256": "769006F0D64EC541BF2211E58215063A0C33DADFF6018ED6AFA3C204666C4EE2"
+    },
+    {
+      "path": "all-gear/verified-custom/trial-propanetank-extend.jpg",
+      "bytes": 145184,
+      "sha256": "ABD22AD449E21D2033FFE6D2547B3955DF3B0C9B26FDE4D98DAFB258E4BC743E"
+    },
+    {
+      "path": "all-gear/verified-custom/trial-propanetank-hold.jpg",
+      "bytes": 145089,
+      "sha256": "2197046F5DBE3F8268C8B27201BC14C5CE08B6050F5E6FED70F4F51213DC18F8"
+    },
+    {
+      "path": "all-gear/verified-custom/trial-propanetank-loop.jpg",
+      "bytes": 145120,
+      "sha256": "1D6777BDA54A370932CEB57A10571C92F797E72E268F3191A0B8426134486125"
+    },
+    {
+      "path": "all-gear/verified-custom/trial-propanetank-middle.jpg",
+      "bytes": 145180,
+      "sha256": "01EA34E66CAEB1791D54535C357DB1F898EF4B1C5578F31C9390141343FF86C6"
+    },
+    {
+      "path": "all-gear/verified-custom/trial-propanetank-move.jpg",
+      "bytes": 131930,
+      "sha256": "67A30DA1D7678DC356FF44D4BB1563594C1E1A1DA9D9FBB5F245AD5E448A9857"
+    },
+    {
+      "path": "all-gear/verified-custom/trial-propanetank-return.jpg",
+      "bytes": 134902,
+      "sha256": "44BF301C72D7C8B490FB6CAE8DD7E0369412ED6C9D13FEEA78282E0F0B25D356"
+    },
+    {
+      "path": "all-gear/verified-custom/trial-propanetank-walkinspect.jpg",
+      "bytes": 133438,
+      "sha256": "B91F3AE7A9E4427DA1578BCC237E5547D250A683E527A6ABE153297B1E922F2E"
+    },
+    {
+      "path": "all-gear/verified-custom/trial-pumpshotgun-extend.jpg",
+      "bytes": 138929,
+      "sha256": "B42D754E482D898B1504CCB8031ED169B2C305901A35B4711FD5868952D78D95"
+    },
+    {
+      "path": "all-gear/verified-custom/trial-pumpshotgun-hold.jpg",
+      "bytes": 140534,
+      "sha256": "8CF43333B89F50789589C100EBFA15D7B2B88982C398B68406504BB3C6318D83"
+    },
+    {
+      "path": "all-gear/verified-custom/trial-pumpshotgun-loop.jpg",
+      "bytes": 148541,
+      "sha256": "AD7F150A33F020983D38E888D65FEAE7DFA9242D6DDFD640699B1595D28E18BE"
+    },
+    {
+      "path": "all-gear/verified-custom/trial-pumpshotgun-middle.jpg",
+      "bytes": 147141,
+      "sha256": "40456617D33C1561867C51E8506ED570DA4DA9B700565A616E5DB4802E739354"
+    },
+    {
+      "path": "all-gear/verified-custom/trial-pumpshotgun-move.jpg",
+      "bytes": 137825,
+      "sha256": "5C1B014E8DB4E0DA918C0234E3EA9C4956ED923A8D5EF847AF23EF3DF147F793"
+    },
+    {
+      "path": "all-gear/verified-custom/trial-pumpshotgun-return.jpg",
+      "bytes": 134674,
+      "sha256": "56BA681753EF1C263A7C0D5097D73A709E2026A3A0914B5B827AFDBF67C5CF87"
+    },
+    {
+      "path": "all-gear/verified-custom/trial-pumpshotgun-walkinspect.jpg",
+      "bytes": 137469,
+      "sha256": "FC0D22ADEE113C5DE78516AAEE953F4D598AE5FDD72919125406FFD8CAAA83FB"
+    },
+    {
+      "path": "all-gear/verified-custom/trial-rifle_ak47-extend.jpg",
+      "bytes": 170536,
+      "sha256": "01421DACA5FAEC0CBA2319B91C246F34EC4160CF58F61265D9D61540079B6C82"
+    },
+    {
+      "path": "all-gear/verified-custom/trial-rifle_ak47-hold.jpg",
+      "bytes": 170131,
+      "sha256": "2BA2938AAACD988421A11FC76F5AC991DB5BEAF42440C19DBA9629EE24176044"
+    },
+    {
+      "path": "all-gear/verified-custom/trial-rifle_ak47-loop.jpg",
+      "bytes": 170618,
+      "sha256": "FFB153102DB6CD790A2AE66D9BEBA649E3FB154687531697AB56F00487899AA8"
+    },
+    {
+      "path": "all-gear/verified-custom/trial-rifle_ak47-middle.jpg",
+      "bytes": 170003,
+      "sha256": "3AB7EF4F8D5C4EBB8CA9348F77F649FB904CF508DF7E4C4A8E99EBCF01215C30"
+    },
+    {
+      "path": "all-gear/verified-custom/trial-rifle_ak47-move.jpg",
+      "bytes": 160465,
+      "sha256": "F841CBAC79D02F11C08E260644096F4851872FA88878DE71E92F183A8A5E1DC2"
+    },
+    {
+      "path": "all-gear/verified-custom/trial-rifle_ak47-return.jpg",
+      "bytes": 174501,
+      "sha256": "71C96E0F2FB8E8DC254FD881B75D4A4D8E26AC93F31572BD8140A263EF0051BE"
+    },
+    {
+      "path": "all-gear/verified-custom/trial-rifle_ak47-walkinspect.jpg",
+      "bytes": 165812,
+      "sha256": "47DBE457B5F1D0AAF013ADAEADAEFDE010FF0B0B3DE177614CB9E4043FA7D9B2"
+    },
+    {
+      "path": "all-gear/verified-custom/trial-rifle_desert-extend.jpg",
+      "bytes": 153017,
+      "sha256": "A474DF3BF5EB700B26080B9A94B8FDA45726436C8AA5C6DC6EFC3E1DD730C021"
+    },
+    {
+      "path": "all-gear/verified-custom/trial-rifle_desert-hold.jpg",
+      "bytes": 154039,
+      "sha256": "4F7001E59DF1AD98C0C140DB38F925855C4DBC4D33450AC0DC8472DFCABBABE9"
+    },
+    {
+      "path": "all-gear/verified-custom/trial-rifle_desert-loop.jpg",
+      "bytes": 148245,
+      "sha256": "D8E55C3B6A7FAEEDC113275B7C4EBA288E731E56F8F0CCC23106B2B93ECE4CD0"
+    },
+    {
+      "path": "all-gear/verified-custom/trial-rifle_desert-middle.jpg",
+      "bytes": 146758,
+      "sha256": "69B0C6300DF9DA5911F8400BFE6010A8A1506A03187EF58B8F96F79FC3684D17"
+    },
+    {
+      "path": "all-gear/verified-custom/trial-rifle_desert-move.jpg",
+      "bytes": 154185,
+      "sha256": "624E4AF769CB078A07A998C1A342568092588FFAA2EBF6533F622AEA28B46AAA"
+    },
+    {
+      "path": "all-gear/verified-custom/trial-rifle_desert-return.jpg",
+      "bytes": 147064,
+      "sha256": "642DFB4973C1E232A743E9427942E5C3782700E73DFC35A8974D449067CB3738"
+    },
+    {
+      "path": "all-gear/verified-custom/trial-rifle_desert-walkinspect.jpg",
+      "bytes": 143642,
+      "sha256": "31D2E3DE24753B84E3A1CA654AC61B866F8B989343018576F290DEE4BB1C504E"
+    },
+    {
+      "path": "all-gear/verified-custom/trial-rifle_m60-extend.jpg",
+      "bytes": 176370,
+      "sha256": "A9755246BF378CA799229220B48E34464FEB9EA78D82CBF8A48319C7474B98FA"
+    },
+    {
+      "path": "all-gear/verified-custom/trial-rifle_m60-hold.jpg",
+      "bytes": 169623,
+      "sha256": "464E1B4F6B8287E61AF274D0D0ECE82D8DB3CFE9B36CF7B7EE4A3C63DA092D44"
+    },
+    {
+      "path": "all-gear/verified-custom/trial-rifle_m60-loop.jpg",
+      "bytes": 196465,
+      "sha256": "28A85E604A6EBFA5DB79FF60BE1EAFB1E65999914C81DDE515BD1534EDE37F23"
+    },
+    {
+      "path": "all-gear/verified-custom/trial-rifle_m60-middle.jpg",
+      "bytes": 196813,
+      "sha256": "C02753CAFE7AE52C2BC644A7D119382C6294CA616DF907068E2F914B2DD173C8"
+    },
+    {
+      "path": "all-gear/verified-custom/trial-rifle_m60-move.jpg",
+      "bytes": 159699,
+      "sha256": "A7CA22C02BB9E104823CDF2E4D475DB05EA37EE9F2B16E17FD403D2B3C257DEE"
+    },
+    {
+      "path": "all-gear/verified-custom/trial-rifle_m60-return.jpg",
+      "bytes": 150424,
+      "sha256": "7D602E90E73249F41B87A6D4D3B1CA027A847FD148B46673B9A3A407AC34471A"
+    },
+    {
+      "path": "all-gear/verified-custom/trial-rifle_m60-walkinspect.jpg",
+      "bytes": 184238,
+      "sha256": "586E45C2BA0FE963ACD719ED65401D195F12F47EAA7488FBB876B01FAB1C57F2"
+    },
+    {
+      "path": "all-gear/verified-custom/trial-rifle_sg552-extend.jpg",
+      "bytes": 152879,
+      "sha256": "F1B71966F8BAE02AFB0D2D9982200659C40DDD589E2E49AB44DBDDB9AC1335FD"
+    },
+    {
+      "path": "all-gear/verified-custom/trial-rifle_sg552-hold.jpg",
+      "bytes": 153254,
+      "sha256": "C4AB8FD166BE2EF2AF5BB2D1E38E025F48939D995DBB909C0D50FC331D53FA0C"
+    },
+    {
+      "path": "all-gear/verified-custom/trial-rifle_sg552-loop.jpg",
+      "bytes": 152808,
+      "sha256": "885902DB4FAA07B37AA79F189DBE831AC276D9BB17FF87ADC97EFE0A3AC0AF1C"
+    },
+    {
+      "path": "all-gear/verified-custom/trial-rifle_sg552-middle.jpg",
+      "bytes": 167493,
+      "sha256": "4C4F13E947896BC44831F7CC290BA5FE6AA7ABC7E5E563387D8749E7BF507B85"
+    },
+    {
+      "path": "all-gear/verified-custom/trial-rifle_sg552-move.jpg",
+      "bytes": 146814,
+      "sha256": "D0FA3C31CA87881C44F2EACDC33B1AFA0E0DFC5A2637C15FF69BBC2D2820D372"
+    },
+    {
+      "path": "all-gear/verified-custom/trial-rifle_sg552-return.jpg",
+      "bytes": 165615,
+      "sha256": "113284C5120073BACF26F5EEC846182C97F99CD8BE3C193DDCC37409BC6CFCC9"
+    },
+    {
+      "path": "all-gear/verified-custom/trial-rifle_sg552-walkinspect.jpg",
+      "bytes": 165463,
+      "sha256": "92ADB5E6F0D2D4AE6609B2B0D506AD0F43FF6384391ECEFE17F5A2748ECA706E"
+    },
+    {
+      "path": "all-gear/verified-custom/trial-rifle-double.jpg",
+      "bytes": 180606,
+      "sha256": "C61CC9197E4906F28BCEE5744C5E50B8C453B4A5174A08AB533F6C8F79B20FF3"
+    },
+    {
+      "path": "all-gear/verified-custom/trial-rifle-doublehold.jpg",
+      "bytes": 180560,
+      "sha256": "3B5B4024FA4FDA1DC274DF9E5D8AE56D94AB55FA5A8CCCFACB9A3D20470140E9"
+    },
+    {
+      "path": "all-gear/verified-custom/trial-rifle-extend.jpg",
+      "bytes": 159203,
+      "sha256": "B4D31F510339758B4FD867C45261076F0B1222CAB3C53EAADEC0B377F1BB4138"
+    },
+    {
+      "path": "all-gear/verified-custom/trial-rifle-hold.jpg",
+      "bytes": 159740,
+      "sha256": "7DCCBDEB17F3B7D3F14867D9889FEDBEB502385C7B0516B9702D49AB2A82EC29"
+    },
+    {
+      "path": "all-gear/verified-custom/trial-rifle-loop.jpg",
+      "bytes": 155476,
+      "sha256": "F70800E736F643D899F51AC564C184598E1CCA9396F9C5F9D3435A8B5E2BDFA3"
+    },
+    {
+      "path": "all-gear/verified-custom/trial-rifle-middle.jpg",
+      "bytes": 184695,
+      "sha256": "8ECE5AC9EA9B20287E573DC00950F1F7292AE700BC6F8F3D6CE57C1A86F56808"
+    },
+    {
+      "path": "all-gear/verified-custom/trial-rifle-move.jpg",
+      "bytes": 177978,
+      "sha256": "27B40A40E00BCDE2BF69936F6AFB0B6591847DA7074DD30A3E756F5A2A1F2FD8"
+    },
+    {
+      "path": "all-gear/verified-custom/trial-rifle-return.jpg",
+      "bytes": 184753,
+      "sha256": "44C980936397FFFB909D6F004DD17E09270F1A46AF93899E3F361D126AD67E26"
+    },
+    {
+      "path": "all-gear/verified-custom/trial-rifle-tap.jpg",
+      "bytes": 154386,
+      "sha256": "30EC5F126B381E6546B7383F88F58EAD2AFC6C26B91E6DE379BEEFFB07C3FC0A"
+    },
+    {
+      "path": "all-gear/verified-custom/trial-rifle-walkinspect.jpg",
+      "bytes": 181217,
+      "sha256": "1FDF0EAF6C691EC5DC59B4011F2BEB10A66947B419CC0E3114D1378C713D298E"
+    },
+    {
+      "path": "all-gear/verified-custom/trial-shotgun_chrome-extend.jpg",
+      "bytes": 142920,
+      "sha256": "5827D2BBD8234100A52F030060B798ADCF8341B86298A3770F97E1E4E89885E1"
+    },
+    {
+      "path": "all-gear/verified-custom/trial-shotgun_chrome-hold.jpg",
+      "bytes": 145499,
+      "sha256": "DC969B5F695007BE59247F221540113ABB1280E59B90733972DB4788DC71E8F1"
+    },
+    {
+      "path": "all-gear/verified-custom/trial-shotgun_chrome-loop.jpg",
+      "bytes": 157522,
+      "sha256": "28883EFCDE1E4775B52129E20084ED4A31B994CED5F2F3C58F47AAEB69DC5DC4"
+    },
+    {
+      "path": "all-gear/verified-custom/trial-shotgun_chrome-middle.jpg",
+      "bytes": 160587,
+      "sha256": "C79211EEB544DB3F4F728D0C1C58707FD904B44F553AA1B68CA33EEE40965AE5"
+    },
+    {
+      "path": "all-gear/verified-custom/trial-shotgun_chrome-move.jpg",
+      "bytes": 136602,
+      "sha256": "4D7EF12DE086998C7CF3BE98FE45C7CA333281D2FA00F8EDE84BB827FD18C333"
+    },
+    {
+      "path": "all-gear/verified-custom/trial-shotgun_chrome-return.jpg",
+      "bytes": 136238,
+      "sha256": "38FC842BA7ECA01C491165C071AB11160E78CA196CC7D04751C1D052FC6AD68F"
+    },
+    {
+      "path": "all-gear/verified-custom/trial-shotgun_chrome-walkinspect.jpg",
+      "bytes": 150444,
+      "sha256": "1540F481F63E098FE652D9622A2185A1AED6C16A6DDEC51C82E933EBDA1DB258"
+    },
+    {
+      "path": "all-gear/verified-custom/trial-shotgun_spas-extend.jpg",
+      "bytes": 173113,
+      "sha256": "8DFC3B0EE4D5D0C7BC539C48630F659A15A964D10F0BDACD5033577EB353A909"
+    },
+    {
+      "path": "all-gear/verified-custom/trial-shotgun_spas-hold.jpg",
+      "bytes": 147514,
+      "sha256": "7211857E92AEA7E645B33B1AD23E2893F9C43926F0AF9AE0CD472D3FAE2E7D8F"
+    },
+    {
+      "path": "all-gear/verified-custom/trial-shotgun_spas-loop.jpg",
+      "bytes": 159722,
+      "sha256": "7EA46D5E399FEA015CC370447A95405212109AA08B7AC6467B8BD5AF797DBF2A"
+    },
+    {
+      "path": "all-gear/verified-custom/trial-shotgun_spas-middle.jpg",
+      "bytes": 156648,
+      "sha256": "E7321088A5AAD2626DDB3B7842C5670A501376A7F629173CA50327E3286A58ED"
+    },
+    {
+      "path": "all-gear/verified-custom/trial-shotgun_spas-move.jpg",
+      "bytes": 145574,
+      "sha256": "F224204FACF5D28E2A410F77152B5A18ECE302C89B027B020E3080835ADE7FEE"
+    },
+    {
+      "path": "all-gear/verified-custom/trial-shotgun_spas-return.jpg",
+      "bytes": 140071,
+      "sha256": "2E0AD2811899A8C44CED0E98387B059586A42AD40A936BD1F63196C2ED5FBBDE"
+    },
+    {
+      "path": "all-gear/verified-custom/trial-shotgun_spas-walkinspect.jpg",
+      "bytes": 147250,
+      "sha256": "48E6FAAF40D36AF2E95C93F2942BF380D34293471AE724D71DBD955CE3A58316"
+    },
+    {
+      "path": "all-gear/verified-custom/trial-shovel-extend.jpg",
+      "bytes": 163592,
+      "sha256": "21BB14224EC095B90E138E29BA1425FA1DF9684AAF6399A8B20FA90513D75AD9"
+    },
+    {
+      "path": "all-gear/verified-custom/trial-shovel-hold.jpg",
+      "bytes": 162878,
+      "sha256": "4DCA438AAC840E9CDB1E4275E01E0E7C050452A516B5C82483B7C8AD399A43AD"
+    },
+    {
+      "path": "all-gear/verified-custom/trial-shovel-loop.jpg",
+      "bytes": 149177,
+      "sha256": "87409D088C639A51184BC0248DD594324F1BE8623A16D8B49D5C787DFB636750"
+    },
+    {
+      "path": "all-gear/verified-custom/trial-shovel-middle.jpg",
+      "bytes": 170789,
+      "sha256": "5A517D6F909D56D1B2F9FC50CE5CA8467BCB9B1C99B90052CBDE2870140231F8"
+    },
+    {
+      "path": "all-gear/verified-custom/trial-shovel-move.jpg",
+      "bytes": 152898,
+      "sha256": "E0E5CF737FAC0D65DC5ACAB056B1656F02A469B9C3DC14070130793C9BEA8630"
+    },
+    {
+      "path": "all-gear/verified-custom/trial-shovel-return.jpg",
+      "bytes": 145453,
+      "sha256": "0DDC80E91CD90B4972C7284D2ACBE1E60947B73295E5B47CD3060BC7C4E717C2"
+    },
+    {
+      "path": "all-gear/verified-custom/trial-shovel-walkinspect.jpg",
+      "bytes": 143858,
+      "sha256": "90A8F3EEDCCD5AB81C2D5DFB9EFB53623709236B3C4D56E97435F4B962C3B354"
+    },
+    {
+      "path": "all-gear/verified-custom/trial-smg_mp5-extend.jpg",
+      "bytes": 195184,
+      "sha256": "8F84AC8C400742C3C6135AA3E31EF25B3CE7971AA2577BE1A1C7EB614530317E"
+    },
+    {
+      "path": "all-gear/verified-custom/trial-smg_mp5-hold.jpg",
+      "bytes": 167868,
+      "sha256": "4318963D85FC878B9D1EB0F194745D105EAF9BD57AE975EDACEEC25023269E25"
+    },
+    {
+      "path": "all-gear/verified-custom/trial-smg_mp5-loop.jpg",
+      "bytes": 196648,
+      "sha256": "CB70C79750A8A1B77CE0D6725108FD2273D5B928EBD8E55365DDA995FE4E9842"
+    },
+    {
+      "path": "all-gear/verified-custom/trial-smg_mp5-middle.jpg",
+      "bytes": 196086,
+      "sha256": "49F382D5DFD9E5B61DA5482FEAB097149DE3DF88C8572067805790E4E89401E8"
+    },
+    {
+      "path": "all-gear/verified-custom/trial-smg_mp5-move.jpg",
+      "bytes": 193689,
+      "sha256": "4DB227F1AB61B445472C2B836432F3FEA167279D5A43B589A6C7397C2BB79910"
+    },
+    {
+      "path": "all-gear/verified-custom/trial-smg_mp5-return.jpg",
+      "bytes": 194808,
+      "sha256": "F6B4C8123EEE5F3E206ECE0A8FC818E9DE093F9EEB6C42928A3481E791EC9EF6"
+    },
+    {
+      "path": "all-gear/verified-custom/trial-smg_mp5-walkinspect.jpg",
+      "bytes": 199059,
+      "sha256": "524347F370075D6A4549CF0C80D0CAFA5D5CE5A3477D3C558F7ADFD3A729906A"
+    },
+    {
+      "path": "all-gear/verified-custom/trial-smg_silenced-extend.jpg",
+      "bytes": 150425,
+      "sha256": "B35AFB11246381B4B845C014254ABB5728D1994052746FD3930C947A7FEFB7C8"
+    },
+    {
+      "path": "all-gear/verified-custom/trial-smg_silenced-hold.jpg",
+      "bytes": 150654,
+      "sha256": "837588228CE2F668106C279308BDE5B721B924124C2C77BD0062EAE86464A7F6"
+    },
+    {
+      "path": "all-gear/verified-custom/trial-smg_silenced-loop.jpg",
+      "bytes": 152590,
+      "sha256": "275DD8961D50390685164C0FB316D01E52B7851D1C886FF4B91C1241E26CA905"
+    },
+    {
+      "path": "all-gear/verified-custom/trial-smg_silenced-middle.jpg",
+      "bytes": 171557,
+      "sha256": "2ACD38D471B9DE8934232317714B0F2E5E53CE7A8BEF1A4412B208EFCB440E6C"
+    },
+    {
+      "path": "all-gear/verified-custom/trial-smg_silenced-move.jpg",
+      "bytes": 172787,
+      "sha256": "61653DC1DD783FA288AC7408EEE28A2EF34D5787FD91E1B59F40BBE1004EB55F"
+    },
+    {
+      "path": "all-gear/verified-custom/trial-smg_silenced-return.jpg",
+      "bytes": 168890,
+      "sha256": "94D6B66932F5E209358382521BD6E7948EA64D04F65EFF008AC32B4A474FE010"
+    },
+    {
+      "path": "all-gear/verified-custom/trial-smg_silenced-walkinspect.jpg",
+      "bytes": 172753,
+      "sha256": "A3F7F9BB4249E422359B4CA6A44879F3D51F75CC5636F831257F35D987C6C8B5"
+    },
+    {
+      "path": "all-gear/verified-custom/trial-smg-double.jpg",
+      "bytes": 154127,
+      "sha256": "43EA61BD10EFB68C3B4E395A07FA0E4EBF9B05AE75664816DC6BF429025D87CA"
+    },
+    {
+      "path": "all-gear/verified-custom/trial-smg-doublehold.jpg",
+      "bytes": 153925,
+      "sha256": "1CE6D2AD6CDB5F6EEFB86FB7123CD3A0D009B93772AB5C4CD25D11585220CA93"
+    },
+    {
+      "path": "all-gear/verified-custom/trial-smg-extend.jpg",
+      "bytes": 147160,
+      "sha256": "8E13FF43503AF338917C4D267D9DE62FB8AEBA5022434B61CE41106467857E8A"
+    },
+    {
+      "path": "all-gear/verified-custom/trial-smg-hold.jpg",
+      "bytes": 142946,
+      "sha256": "FE3DF0A55E995F1DA04410B7E2825DF82896395A3AAE230577595394E87FC0C9"
+    },
+    {
+      "path": "all-gear/verified-custom/trial-smg-loop.jpg",
+      "bytes": 157141,
+      "sha256": "2AE8D87A84AB03560CF328707E0C38D96F08807D1EDA1A792ACAD6801F44AD68"
+    },
+    {
+      "path": "all-gear/verified-custom/trial-smg-middle.jpg",
+      "bytes": 157512,
+      "sha256": "F9D2CB7B7CB332421DB079ACFCEF4A8FEE79926A5F0FD9C17BA0C469165CFE7C"
+    },
+    {
+      "path": "all-gear/verified-custom/trial-smg-move.jpg",
+      "bytes": 155993,
+      "sha256": "681B246C59B074EF9D8909CE8CEB6F5EA7F3BE1995278CF5547367D34220EF0E"
+    },
+    {
+      "path": "all-gear/verified-custom/trial-smg-return.jpg",
+      "bytes": 146748,
+      "sha256": "235231E5462899F1A8729BD11CC7D78C2A6901A6E06A1BA3F0A43D44143E74A6"
+    },
+    {
+      "path": "all-gear/verified-custom/trial-smg-tap.jpg",
+      "bytes": 153553,
+      "sha256": "A0B994502E8C1BF923C8DABF2E433FC59BE10C36D6808A5E7D3CBDE28BF8C36A"
+    },
+    {
+      "path": "all-gear/verified-custom/trial-smg-walkinspect.jpg",
+      "bytes": 155056,
+      "sha256": "1FF0D0FC82CFF50E62C908613F2AA05DFB0FA65C7FBD282A62E629888DFE1032"
+    },
+    {
+      "path": "all-gear/verified-custom/trial-sniper_awp-extend.jpg",
+      "bytes": 151087,
+      "sha256": "9A1E73649D04B430448DF061B701A5C4322B4E4533F222CBC4B8F015ADFFAF22"
+    },
+    {
+      "path": "all-gear/verified-custom/trial-sniper_awp-hold.jpg",
+      "bytes": 154383,
+      "sha256": "A4A7A03D597D0C077A91901E3445632A07800F03F8BF2950F8710563BCCECA92"
+    },
+    {
+      "path": "all-gear/verified-custom/trial-sniper_awp-loop.jpg",
+      "bytes": 146446,
+      "sha256": "FA76BFD5A2701CE07C16F75C5D0DFD813F80E69D4AFCE669D54373453DB18263"
+    },
+    {
+      "path": "all-gear/verified-custom/trial-sniper_awp-middle.jpg",
+      "bytes": 145972,
+      "sha256": "CEE80BB692F102ED31BCA9ECB1DA46197B761CE37EBFF7445D4DEDE02AA3017E"
+    },
+    {
+      "path": "all-gear/verified-custom/trial-sniper_awp-move.jpg",
+      "bytes": 146500,
+      "sha256": "7DDF71D0B2CF6D6C4BFB4F6D6F3DA69FDDB632095BD169831CA1AB71FAB29EDB"
+    },
+    {
+      "path": "all-gear/verified-custom/trial-sniper_awp-return.jpg",
+      "bytes": 139924,
+      "sha256": "EA26B7354A1C3606D7D3E6210B1D812E7C79DC41EE8A24FDED6AC7BEAE7B748F"
+    },
+    {
+      "path": "all-gear/verified-custom/trial-sniper_awp-walkinspect.jpg",
+      "bytes": 143643,
+      "sha256": "63243E5D857CF54CA65A8B0B96AFB32F3D006F2721E15A0E81394F36CA7928F5"
+    },
+    {
+      "path": "all-gear/verified-custom/trial-sniper_military-extend.jpg",
+      "bytes": 155695,
+      "sha256": "9BD0D1FD9958BCA68AFBA99949887B7628FD4B4C5A4E3DC4F9CB00FB70018226"
+    },
+    {
+      "path": "all-gear/verified-custom/trial-sniper_military-hold.jpg",
+      "bytes": 151281,
+      "sha256": "FF136CBF5328D3A0187F7C5376974F73716A2279DBF0489509C34337FF969D53"
+    },
+    {
+      "path": "all-gear/verified-custom/trial-sniper_military-loop.jpg",
+      "bytes": 160702,
+      "sha256": "EACC216C3E7CDFD3C68EC6D3F3F02C0EA841A12A3B2EC119227F89884F611992"
+    },
+    {
+      "path": "all-gear/verified-custom/trial-sniper_military-middle.jpg",
+      "bytes": 160024,
+      "sha256": "E916E5D390F1B650AFE15F0EBDDA14A4BF279EC4FA33ED4D00BB4975AB5983D6"
+    },
+    {
+      "path": "all-gear/verified-custom/trial-sniper_military-move.jpg",
+      "bytes": 142428,
+      "sha256": "3C32C964E13D64053285B653ACD8F2B2A00F3A723AA63343719E28AC61D9E2F9"
+    },
+    {
+      "path": "all-gear/verified-custom/trial-sniper_military-return.jpg",
+      "bytes": 142601,
+      "sha256": "86FC6246866CF962474D08D8748303E91B7D7394E954088AA97F27FE67D42FF3"
+    },
+    {
+      "path": "all-gear/verified-custom/trial-sniper_military-walkinspect.jpg",
+      "bytes": 136215,
+      "sha256": "F5375F4BABA58BAF1756EF5D2D28298BC57D65DE4AE12763668CFC3B4BC2AAA5"
+    },
+    {
+      "path": "all-gear/verified-custom/trial-sniper_scout-extend.jpg",
+      "bytes": 159967,
+      "sha256": "DA1EB789F713407D54EE615DA392E49CE0AF4E2116CFB3DCD7126A84B3DF4F0C"
+    },
+    {
+      "path": "all-gear/verified-custom/trial-sniper_scout-hold.jpg",
+      "bytes": 159708,
+      "sha256": "8F4DC0CCCE022B9D7D326903DF8490A1EB1E7305098A058E8C942D6BA90BB920"
+    },
+    {
+      "path": "all-gear/verified-custom/trial-sniper_scout-loop.jpg",
+      "bytes": 167975,
+      "sha256": "DA2B7B5D024D1900F575FCE979EC9CC0D6F3A242021CADEF7D687CE12EDE3C5B"
+    },
+    {
+      "path": "all-gear/verified-custom/trial-sniper_scout-middle.jpg",
+      "bytes": 168319,
+      "sha256": "A6D2835C13E93B6D9B74FC3E6C91C22C9E57B1557CC6C4F1DC11BBE790D89458"
+    },
+    {
+      "path": "all-gear/verified-custom/trial-sniper_scout-move.jpg",
+      "bytes": 156290,
+      "sha256": "18F29F6F3D5ABB2F711E71E07C85BC59301F73F4FDD9F65BB722AB2DAE21484D"
+    },
+    {
+      "path": "all-gear/verified-custom/trial-sniper_scout-return.jpg",
+      "bytes": 151867,
+      "sha256": "24A1BF6508FAD256042DDE1E4191CBE09185BA335FAA4ACBECAD919E991A340E"
+    },
+    {
+      "path": "all-gear/verified-custom/trial-sniper_scout-walkinspect.jpg",
+      "bytes": 156191,
+      "sha256": "3B8E872C29DBFB964938B59CC618BAD7EF0BD2D57EF68B8FF338F9CC92FA2C10"
+    },
+    {
+      "path": "all-gear/verified-custom/trial-tonfa-extend.jpg",
+      "bytes": 169562,
+      "sha256": "801410F1FD8E56BC9B0E6E77A8EC129E8FCCAECF98EDB5C2A46E2F18ACFB16BE"
+    },
+    {
+      "path": "all-gear/verified-custom/trial-tonfa-hold.jpg",
+      "bytes": 169351,
+      "sha256": "42106D8E025116D24156147A37A9AD976748BCCB4B647A3322E68ED9F13D6C3F"
+    },
+    {
+      "path": "all-gear/verified-custom/trial-tonfa-loop.jpg",
+      "bytes": 168219,
+      "sha256": "F95991C5AE30068410C9B295A98E32190B88EE61CE3931DFFB06B237B19C0E4B"
+    },
+    {
+      "path": "all-gear/verified-custom/trial-tonfa-middle.jpg",
+      "bytes": 161993,
+      "sha256": "4DF9CE44D9A1E868E03420743BC1589D3D706FAAD519F2F384FD921A3DE1D4CC"
+    },
+    {
+      "path": "all-gear/verified-custom/trial-tonfa-move.jpg",
+      "bytes": 148746,
+      "sha256": "6F186621F59033F7C696F8C315A179B914B46EAC9A1A5965B8B44E6486B83C2A"
+    },
+    {
+      "path": "all-gear/verified-custom/trial-tonfa-return.jpg",
+      "bytes": 139080,
+      "sha256": "A04838B2881BB770040D2ED349ED9358D80EBA7C8030D65F720BED5362EA71D1"
+    },
+    {
+      "path": "all-gear/verified-custom/trial-tonfa-walkinspect.jpg",
+      "bytes": 139614,
+      "sha256": "AC13939CFFC96D37728ABE39C4EC5417E825C048140B482FC9C8F31ACFBAFB7D"
+    },
+    {
+      "path": "all-gear/verified-custom/trial-upgradepack_explosive-extend.jpg",
+      "bytes": 138741,
+      "sha256": "42863FFECB2F20D46AC0724ECA9E66995BC1336A6CD6910415C2646A06523918"
+    },
+    {
+      "path": "all-gear/verified-custom/trial-upgradepack_explosive-hold.jpg",
+      "bytes": 145059,
+      "sha256": "1C6DF22CE42E62E60FE7DF802AF52D3AA3F83499E26B61D4333C4B64B2F4978D"
+    },
+    {
+      "path": "all-gear/verified-custom/trial-upgradepack_explosive-loop.jpg",
+      "bytes": 138961,
+      "sha256": "23057A964927511F336DC2CAC81C626677C6953C8992DB069BF89A8C4B1C7DC5"
+    },
+    {
+      "path": "all-gear/verified-custom/trial-upgradepack_explosive-middle.jpg",
+      "bytes": 138587,
+      "sha256": "B0C661097797BB25DFB98C9D9A3050905065224381566FCD2118E42BC24B16A5"
+    },
+    {
+      "path": "all-gear/verified-custom/trial-upgradepack_explosive-move.jpg",
+      "bytes": 142584,
+      "sha256": "6186D58AC21F9A67C0C77179E274719BE53172DE5353432C4D11C006561095DD"
+    },
+    {
+      "path": "all-gear/verified-custom/trial-upgradepack_explosive-return.jpg",
+      "bytes": 134058,
+      "sha256": "0BB5A1E0AD2317131A61C562F73717DE516C0BB8DFA8E4F5F2E329F8A5345F7B"
+    },
+    {
+      "path": "all-gear/verified-custom/trial-upgradepack_explosive-walkinspect.jpg",
+      "bytes": 135150,
+      "sha256": "B3113E82F71BA9CF1C98805BDEE477DBF7EEEE09B8DB71D692C6875C88E66474"
+    },
+    {
+      "path": "all-gear/verified-custom/trial-upgradepack_incendiary-extend.jpg",
+      "bytes": 139103,
+      "sha256": "4745F32EE5E83C6216D3D4EE8E883C70443B983732914E9E8EBA8B8B891DD334"
+    },
+    {
+      "path": "all-gear/verified-custom/trial-upgradepack_incendiary-hold.jpg",
+      "bytes": 143846,
+      "sha256": "74BD64BA755FFD342F00A520B8A3E0C104F56AAC5F2DF2D1EE46949776639E5A"
+    },
+    {
+      "path": "all-gear/verified-custom/trial-upgradepack_incendiary-loop.jpg",
+      "bytes": 138949,
+      "sha256": "776FB063B9B5DD28FB89F5A1B1F26905E1F2E4601500A420AC3FC8B74409E9A6"
+    },
+    {
+      "path": "all-gear/verified-custom/trial-upgradepack_incendiary-middle.jpg",
+      "bytes": 138393,
+      "sha256": "960DBF77223429AD1819BB5C48C900C50D108F019ADA58EE8ED0FE7363ACE4C2"
+    },
+    {
+      "path": "all-gear/verified-custom/trial-upgradepack_incendiary-move.jpg",
+      "bytes": 139730,
+      "sha256": "5A6CE94228F905D946D086EC300F9784503509624EE699F07E8E497C9C318D8F"
+    },
+    {
+      "path": "all-gear/verified-custom/trial-upgradepack_incendiary-return.jpg",
+      "bytes": 132887,
+      "sha256": "62AD57D95A484A53B2EF8E4E48A1763AB89FEA01D7DE73F6E04A8F590FDEB5B4"
+    },
+    {
+      "path": "all-gear/verified-custom/trial-upgradepack_incendiary-walkinspect.jpg",
+      "bytes": 138991,
+      "sha256": "F38BCB4E9AE2A47CCCE6957F72C92BA654A64AB73A6D8AD231B1C223BD7AFB22"
+    },
+    {
+      "path": "all-gear/verified-custom/trial-vomitjar-extend.jpg",
+      "bytes": 170793,
+      "sha256": "3227964E3CBF589E8AEE8BD2AF1197D26D8339A607F1CC8506DF9F216970A0A7"
+    },
+    {
+      "path": "all-gear/verified-custom/trial-vomitjar-hold.jpg",
+      "bytes": 161065,
+      "sha256": "7980BD77388AC3F1806944051B3CF568DF66BD21D9A87C0FB342A36213003902"
+    },
+    {
+      "path": "all-gear/verified-custom/trial-vomitjar-loop.jpg",
+      "bytes": 171111,
+      "sha256": "60B28F5A61E6926282B23C2D2496F73B9BB4C8A707222F22C4B61CF865D4F987"
+    },
+    {
+      "path": "all-gear/verified-custom/trial-vomitjar-middle.jpg",
+      "bytes": 171157,
+      "sha256": "F1A2B9F059A2A72DF28A5C9FE2A8473BCF9D94B9BA1F9D002F3B3A130B4BDC47"
+    },
+    {
+      "path": "all-gear/verified-custom/trial-vomitjar-move.jpg",
+      "bytes": 162323,
+      "sha256": "93C00084886EB372D9CA6C5965D9E615E45486DE9AE3744DB567C2116F33E116"
+    },
+    {
+      "path": "all-gear/verified-custom/trial-vomitjar-return.jpg",
+      "bytes": 151020,
+      "sha256": "7EDBAD0B9509F18C4194C9CA9350269F66F34CBBDB7FA70F911AD72CE82998A9"
+    },
+    {
+      "path": "all-gear/verified-custom/trial-vomitjar-walkinspect.jpg",
+      "bytes": 151695,
+      "sha256": "CCDEC6DBA089968D29C7C2FC3D46BF2F9141DC64F4B83CCCF61A46149F4318AA"
+    },
+    {
+      "path": "all-gear/verified-stock/trial-adrenaline-extend.jpg",
+      "bytes": 157954,
+      "sha256": "E56309A0189708DA67F3403FA533D1DDE2587ACF8C3D166409CB3331E7E98DE2"
+    },
+    {
+      "path": "all-gear/verified-stock/trial-adrenaline-hold.jpg",
+      "bytes": 159775,
+      "sha256": "66217BB8C2E893EAB60CF6D55BF73181EC94911EA0FB99C47A8CDE7320445081"
+    },
+    {
+      "path": "all-gear/verified-stock/trial-adrenaline-loop.jpg",
+      "bytes": 165175,
+      "sha256": "E4DA687DD65F6CF0CFED338DA24EC2A206A4C3F7391A87C0D9999555135BD097"
+    },
+    {
+      "path": "all-gear/verified-stock/trial-adrenaline-middle.jpg",
+      "bytes": 165514,
+      "sha256": "42C65906F49C98A491E1AD71E4603F3101C36A3DBE82EDD877A79B161C391A77"
+    },
+    {
+      "path": "all-gear/verified-stock/trial-adrenaline-move.jpg",
+      "bytes": 145600,
+      "sha256": "41BA180EB5E64A2880E358F5EBB775BA8628F6973C857C6B2C94363B8A8D9863"
+    },
+    {
+      "path": "all-gear/verified-stock/trial-adrenaline-return.jpg",
+      "bytes": 144234,
+      "sha256": "1182204B03C5767F3D8DD4F9C98B6D7D38CFD6D416ED4398E1D6AF8857C42D0D"
+    },
+    {
+      "path": "all-gear/verified-stock/trial-adrenaline-walkinspect.jpg",
+      "bytes": 150104,
+      "sha256": "BC74162AB7D7C0AE3E95370D093CF5455652C23860B75A5332ABC421E8C5FA5E"
+    },
+    {
+      "path": "all-gear/verified-stock/trial-autoshotgun-extend.jpg",
+      "bytes": 144919,
+      "sha256": "E43175CAEAB27BC3977307811563F5D2F50FD2E7DBAB2F398710BB7E7530D183"
+    },
+    {
+      "path": "all-gear/verified-stock/trial-autoshotgun-hold.jpg",
+      "bytes": 143357,
+      "sha256": "F3EEEDB85EC36802F7ED9419DDFE0A21F40BA7F4AE3492DAF6E5E45743C4741E"
+    },
+    {
+      "path": "all-gear/verified-stock/trial-autoshotgun-loop.jpg",
+      "bytes": 142307,
+      "sha256": "AF69BA2D461856AA20FE5282926B4D0AE9ACE475EE2D4E1D2A4820B4E73A0D86"
+    },
+    {
+      "path": "all-gear/verified-stock/trial-autoshotgun-middle.jpg",
+      "bytes": 142596,
+      "sha256": "48A01F5B4427B26B7047C3D6D900975358D9155D00204953A23DFEC01EE01F66"
+    },
+    {
+      "path": "all-gear/verified-stock/trial-autoshotgun-move.jpg",
+      "bytes": 140633,
+      "sha256": "28F3D75A828C7C94B9E9A2AF94D6AFDFD3CCCA1181F5908D086A059DB6B990C2"
+    },
+    {
+      "path": "all-gear/verified-stock/trial-autoshotgun-return.jpg",
+      "bytes": 138316,
+      "sha256": "69EF7CA8D121DBB4F559180FF6BF5873FF58286AB7F7CD532D27C1E288ABF95F"
+    },
+    {
+      "path": "all-gear/verified-stock/trial-autoshotgun-walkinspect.jpg",
+      "bytes": 138288,
+      "sha256": "33CF970CAA296C958E2B3094E3CD9AB66582FCF132125B3D46C678E7237C448A"
+    },
+    {
+      "path": "all-gear/verified-stock/trial-baseball_bat-extend.jpg",
+      "bytes": 147259,
+      "sha256": "1FC49B5DDE002B5FD99904329A53E6A6D6368BBFAF5D74D27E13D8FF1C34FC4B"
+    },
+    {
+      "path": "all-gear/verified-stock/trial-baseball_bat-hold.jpg",
+      "bytes": 148170,
+      "sha256": "F2A6D868E6D83AAE9E4213F42D6D71E17A2DF3045746BF92AF7A58F7939F8E06"
+    },
+    {
+      "path": "all-gear/verified-stock/trial-baseball_bat-loop.jpg",
+      "bytes": 146371,
+      "sha256": "E937DA88B13D441BD452AEF70B70E7D57CF3B3CCD0C39DAB417DC55023F078B8"
+    },
+    {
+      "path": "all-gear/verified-stock/trial-baseball_bat-middle.jpg",
+      "bytes": 147888,
+      "sha256": "24D7B665ECC5F6407484370D21BA5B9DB788BAA1E81D3BAA586E46784CBB0A40"
+    },
+    {
+      "path": "all-gear/verified-stock/trial-baseball_bat-move.jpg",
+      "bytes": 136698,
+      "sha256": "C401826C942AE35A8250690CE6F316326809CCAA4830174D0E4FCFA6B23329F1"
+    },
+    {
+      "path": "all-gear/verified-stock/trial-baseball_bat-return.jpg",
+      "bytes": 135020,
+      "sha256": "16F05915ACB3C5BCDFFF8D595AEDA04E62BBB29D487F66803D5833CDE4FFB140"
+    },
+    {
+      "path": "all-gear/verified-stock/trial-baseball_bat-walkinspect.jpg",
+      "bytes": 141078,
+      "sha256": "CE180F658FEEAFD7B66BDF4310A36AB9FC9D24BCE52AAF5D1DD19FD07072D747"
+    },
+    {
+      "path": "all-gear/verified-stock/trial-chainsaw-extend.jpg",
+      "bytes": 153272,
+      "sha256": "C28C4CB3F881839870194E42F6EE17B06F36BBBAEBD25342130D3B657570694C"
+    },
+    {
+      "path": "all-gear/verified-stock/trial-chainsaw-hold.jpg",
+      "bytes": 152793,
+      "sha256": "A71C9746CDC3B0821C7693034FF0805A6C25F9FEF2CD6C75046B58068898C7E5"
+    },
+    {
+      "path": "all-gear/verified-stock/trial-chainsaw-loop.jpg",
+      "bytes": 152799,
+      "sha256": "7CF8935E58639F25F2A9A8D4D2E4EE7659C06445C7634CB9B2E6EFA9DEFBD9D9"
+    },
+    {
+      "path": "all-gear/verified-stock/trial-chainsaw-middle.jpg",
+      "bytes": 152473,
+      "sha256": "C420D286FE9F519BFF9501DFD4490F7F9AE315160C6B65CFBBB84F9410A36B57"
+    },
+    {
+      "path": "all-gear/verified-stock/trial-chainsaw-move.jpg",
+      "bytes": 148687,
+      "sha256": "63278B82A37BC08EEBFE1BD60E6D8047A06635019B6960AE0EF671479D8BC23C"
+    },
+    {
+      "path": "all-gear/verified-stock/trial-chainsaw-return.jpg",
+      "bytes": 148595,
+      "sha256": "81F13A6D8896EBB19A77FE1C4A6AE3ECCE2783406CA050E4E2BF3CD2B14D04F2"
+    },
+    {
+      "path": "all-gear/verified-stock/trial-chainsaw-walkinspect.jpg",
+      "bytes": 152461,
+      "sha256": "F1D833EB07841A013C2771D61BA0D88B1E5968006BEAF4487090384622467410"
+    },
+    {
+      "path": "all-gear/verified-stock/trial-cola_bottles-extend.jpg",
+      "bytes": 153905,
+      "sha256": "5695966F0A93898AD485932CCE3877CAECD061C559964DE2C204B5B387A5C7D6"
+    },
+    {
+      "path": "all-gear/verified-stock/trial-cola_bottles-hold.jpg",
+      "bytes": 154251,
+      "sha256": "4331AD8146E916427F63DE5043901635D9D656E978389167FB3C5D7E4172CF71"
+    },
+    {
+      "path": "all-gear/verified-stock/trial-cola_bottles-loop.jpg",
+      "bytes": 154070,
+      "sha256": "16EAB6BFA79A46B22B22A6F7395E5F77212C4D68EB85121846C77A9741A343C4"
+    },
+    {
+      "path": "all-gear/verified-stock/trial-cola_bottles-middle.jpg",
+      "bytes": 154335,
+      "sha256": "70F2F90CCC66A8F27865503B52435144783641BD7B8780BF68FCEC099A4C5CF5"
+    },
+    {
+      "path": "all-gear/verified-stock/trial-cola_bottles-move.jpg",
+      "bytes": 143194,
+      "sha256": "BE92486E866B12118B8D8EEF272EDF1D84AD09DFD15E36ED8D22BFC58A7E6F5D"
+    },
+    {
+      "path": "all-gear/verified-stock/trial-cola_bottles-return.jpg",
+      "bytes": 144455,
+      "sha256": "77F873B5D33E7294119F1BE450513117EE958A96534147273AC2E215668EEE7D"
+    },
+    {
+      "path": "all-gear/verified-stock/trial-cola_bottles-walkinspect.jpg",
+      "bytes": 148412,
+      "sha256": "F6E3AE663C2C69AA21C69E50F76C02FE8451100517A9D43D821ABFB39A6E29BA"
+    },
+    {
+      "path": "all-gear/verified-stock/trial-cricket_bat-extend.jpg",
+      "bytes": 149595,
+      "sha256": "B9ADF8726EB8135794A4ED735E98A34A0DBE36E0F2EB6E609B04ADDE84747CB8"
+    },
+    {
+      "path": "all-gear/verified-stock/trial-cricket_bat-hold.jpg",
+      "bytes": 148665,
+      "sha256": "61B00B83910EC0BBD93074995E9A162BBCCF6FC0BC721037009ABF5DC26F0DFF"
+    },
+    {
+      "path": "all-gear/verified-stock/trial-cricket_bat-loop.jpg",
+      "bytes": 150423,
+      "sha256": "65C15F81B9A476871668DFE211071AD99AD4757B5F350F2B08546E8F0DA9932E"
+    },
+    {
+      "path": "all-gear/verified-stock/trial-cricket_bat-middle.jpg",
+      "bytes": 149679,
+      "sha256": "45C23B6F5ECF6EF87C9362167C971086750E9D4A1A45DBDF9A20F7185CB50658"
+    },
+    {
+      "path": "all-gear/verified-stock/trial-cricket_bat-move.jpg",
+      "bytes": 141699,
+      "sha256": "145C2C003C03A11B0EC41A1C0D42A30F9149D4428706C3A1F7DD700EC5A2C4B2"
+    },
+    {
+      "path": "all-gear/verified-stock/trial-cricket_bat-return.jpg",
+      "bytes": 138185,
+      "sha256": "F373FECEEE7A2FF0F7FD35E1A33389DC48881DC579241B2923EB81E3B329D591"
+    },
+    {
+      "path": "all-gear/verified-stock/trial-cricket_bat-walkinspect.jpg",
+      "bytes": 143675,
+      "sha256": "8DBE2AF990001A09221990379C2D8E82E593A51152EA9FA8E19B4D2BD156ED5E"
+    },
+    {
+      "path": "all-gear/verified-stock/trial-crowbar-extend.jpg",
+      "bytes": 149472,
+      "sha256": "FCDABCC0819CDE73F3195B46A04A9147DF4AED750CEE8874F1C70230232C1980"
+    },
+    {
+      "path": "all-gear/verified-stock/trial-crowbar-hold.jpg",
+      "bytes": 149198,
+      "sha256": "4C5BCB9DB60FA862A70775A07977C04741D67BB8F4375D4107F2C66DF9E2DF31"
+    },
+    {
+      "path": "all-gear/verified-stock/trial-crowbar-loop.jpg",
+      "bytes": 149678,
+      "sha256": "7749700E84801DDCD56A351151D5CDF7D764EB2C38B94EDFD66ED8A7711FE81B"
+    },
+    {
+      "path": "all-gear/verified-stock/trial-crowbar-middle.jpg",
+      "bytes": 149800,
+      "sha256": "1827E014ADE3DBAC1B87E64746AB1BA47D07818153625DE114FBA6F06962360A"
+    },
+    {
+      "path": "all-gear/verified-stock/trial-crowbar-move.jpg",
+      "bytes": 138624,
+      "sha256": "E074E6DEF3A457111C51BBB6FA4A535F5D77D4F9645DF59D0C6104564D63A1C2"
+    },
+    {
+      "path": "all-gear/verified-stock/trial-crowbar-return.jpg",
+      "bytes": 133034,
+      "sha256": "0AB2780AE4795F0092657C5EE3FE60E3D87F80F9054E0295298CA087154A7224"
+    },
+    {
+      "path": "all-gear/verified-stock/trial-crowbar-walkinspect.jpg",
+      "bytes": 139624,
+      "sha256": "7C417F41FC8E1FA65AAC7A1A6A1BDD4A97C8B756EDD1ABADA46027A25987EA0D"
+    },
+    {
+      "path": "all-gear/verified-stock/trial-defibrillator-extend.jpg",
+      "bytes": 158446,
+      "sha256": "600CB6E151A7ADDD0CF33CA3823553F1E999D7EA612562167B93E251DA231812"
+    },
+    {
+      "path": "all-gear/verified-stock/trial-defibrillator-hold.jpg",
+      "bytes": 158482,
+      "sha256": "6DFB7A6AB8155F03026B80934CA901DC157462CDEAC022D7B90AF029D1A1E8A2"
+    },
+    {
+      "path": "all-gear/verified-stock/trial-defibrillator-loop.jpg",
+      "bytes": 158766,
+      "sha256": "58F7A83CFA1D176AB4419A6C73A370B8334ABFD964ADB2EEE19EB9023A3A8717"
+    },
+    {
+      "path": "all-gear/verified-stock/trial-defibrillator-middle.jpg",
+      "bytes": 158741,
+      "sha256": "24FD8C7E603654EEA0A74FD30AEB4173012C74A87A23E901B17B15BA3BFBD20D"
+    },
+    {
+      "path": "all-gear/verified-stock/trial-defibrillator-move.jpg",
+      "bytes": 151880,
+      "sha256": "C37314734193340386596A9C4688F7109264DD4A163DC645DFF98B2A11CCAA9C"
+    },
+    {
+      "path": "all-gear/verified-stock/trial-defibrillator-return.jpg",
+      "bytes": 144518,
+      "sha256": "54804C2DE07D7942809574B40ED7FFFB90CF28807222CEA6E56709E73FA64AFE"
+    },
+    {
+      "path": "all-gear/verified-stock/trial-defibrillator-walkinspect.jpg",
+      "bytes": 150047,
+      "sha256": "F802545B3A5E34438AAE9E25CA1F1E4818815162E03DC9CE92E91AECD61E9393"
+    },
+    {
+      "path": "all-gear/verified-stock/trial-dual_pistol-extend.jpg",
+      "bytes": 139341,
+      "sha256": "976E697074188450E04F7440986C8FD512A69FB97944FF44319AEDB3742F8871"
+    },
+    {
+      "path": "all-gear/verified-stock/trial-dual_pistol-hold.jpg",
+      "bytes": 141311,
+      "sha256": "BCDA06A4AEC9028011CC96135E1E9FD7EF771824B2FD062331909DD4B1997739"
+    },
+    {
+      "path": "all-gear/verified-stock/trial-dual_pistol-loop.jpg",
+      "bytes": 145803,
+      "sha256": "648A8E9184C0F68139F5D48605E1149E73B629B2464D896EBE0C9CB61C008C66"
+    },
+    {
+      "path": "all-gear/verified-stock/trial-dual_pistol-middle.jpg",
+      "bytes": 144517,
+      "sha256": "0B3504D2BC600CC8A8D519499BBAE178C4B2766898FBBFD6771DFDEBC414A9F5"
+    },
+    {
+      "path": "all-gear/verified-stock/trial-dual_pistol-move.jpg",
+      "bytes": 139278,
+      "sha256": "463CF30C89498CC2B69966AF6335B06CCCC4C9FA4DCABF3CF93362AFBBF68F95"
+    },
+    {
+      "path": "all-gear/verified-stock/trial-dual_pistol-return.jpg",
+      "bytes": 139210,
+      "sha256": "93D38110FFED25EEAD66E57070A25DD00C767E16A70AFC2727930F50EE705AA7"
+    },
+    {
+      "path": "all-gear/verified-stock/trial-dual_pistol-walkinspect.jpg",
+      "bytes": 142036,
+      "sha256": "9F2A6E44C5B31401B1E126CD064C93E877E9D669F6E39371BA5F778C3C4CB5B3"
+    },
+    {
+      "path": "all-gear/verified-stock/trial-electric_guitar-double.jpg",
+      "bytes": 143102,
+      "sha256": "1844BAE1E6408022F606D53A14CD65AD1EC64CF7B64BE6D4ADE1608DFBE7A751"
+    },
+    {
+      "path": "all-gear/verified-stock/trial-electric_guitar-doublehold.jpg",
+      "bytes": 142929,
+      "sha256": "5342196B619387A9188C64B97FED45C944FBE2864FB74CED0420A5EA5AA0D49B"
+    },
+    {
+      "path": "all-gear/verified-stock/trial-electric_guitar-extend.jpg",
+      "bytes": 158516,
+      "sha256": "DC6DF32845C203F4076BF3FE0D475CEB9730EF3E764005A787CCFBB287C61EBC"
+    },
+    {
+      "path": "all-gear/verified-stock/trial-electric_guitar-hold.jpg",
+      "bytes": 158439,
+      "sha256": "AD83FDF851A62C9FD5B59FA59D004AE3D55B534098F41522BFFAC53D95594649"
+    },
+    {
+      "path": "all-gear/verified-stock/trial-electric_guitar-loop.jpg",
+      "bytes": 158756,
+      "sha256": "A953BA8491ABA6836FAD3B3D3EF343256990642D94F83E260A5BA78E93691A87"
+    },
+    {
+      "path": "all-gear/verified-stock/trial-electric_guitar-middle.jpg",
+      "bytes": 158436,
+      "sha256": "54ED7386BEFADBC8DB996F2F4EB685D19AA5336B569BFBD95A630F91CE42E637"
+    },
+    {
+      "path": "all-gear/verified-stock/trial-electric_guitar-move.jpg",
+      "bytes": 148256,
+      "sha256": "326527EE7FE8168736C96803A35B3BBB19377BAE34F184DCCB3D10BAE53BA0D1"
+    },
+    {
+      "path": "all-gear/verified-stock/trial-electric_guitar-return.jpg",
+      "bytes": 143548,
+      "sha256": "341137A196441357A6E0DDC679C7A31A134134210E4DB861F97B0BF9F95E3BD9"
+    },
+    {
+      "path": "all-gear/verified-stock/trial-electric_guitar-tap.jpg",
+      "bytes": 143367,
+      "sha256": "6F573743DE7F2D14E74798713ECAE13D383AA0A283E80CC5E4905770C4FA059F"
+    },
+    {
+      "path": "all-gear/verified-stock/trial-electric_guitar-walkinspect.jpg",
+      "bytes": 148017,
+      "sha256": "A2A860281DA22BCA8139477E607123A7E5398B20B1DB4572256CB0392C73A236"
+    },
+    {
+      "path": "all-gear/verified-stock/trial-fireaxe-double.jpg",
+      "bytes": 132450,
+      "sha256": "F9910D7A8A2263870612904F995531616BB6EC51B3685C68CE5CE9B0F5FDB0C6"
+    },
+    {
+      "path": "all-gear/verified-stock/trial-fireaxe-doublehold.jpg",
+      "bytes": 132417,
+      "sha256": "88DCC2DE088E7F9DACE91A27F502A05340065E2E2FA1FEFBAAD3EF6DCBF5E0F3"
+    },
+    {
+      "path": "all-gear/verified-stock/trial-fireaxe-extend.jpg",
+      "bytes": 149052,
+      "sha256": "9C181555E81A146E94BF6E7930C2C3D73AEF51FFC4ECA25E2E7E5675D4337514"
+    },
+    {
+      "path": "all-gear/verified-stock/trial-fireaxe-hold.jpg",
+      "bytes": 149140,
+      "sha256": "BBC40C953978BEA982738CC2036D4781011786A48C282654ACDD71BE01BB93CD"
+    },
+    {
+      "path": "all-gear/verified-stock/trial-fireaxe-loop.jpg",
+      "bytes": 148881,
+      "sha256": "7448887EBD36B9DC4C30840C19B5B4C55B90F940AB8E770E29CC96CCE9D6E952"
+    },
+    {
+      "path": "all-gear/verified-stock/trial-fireaxe-middle.jpg",
+      "bytes": 148851,
+      "sha256": "70CD98C064C8D4C92AC70B92A165416F16B67BC0453897CED4CD40BDA4E4AB73"
+    },
+    {
+      "path": "all-gear/verified-stock/trial-fireaxe-move.jpg",
+      "bytes": 137136,
+      "sha256": "B9C62EE6944E78DE6BA68388F46EBB3EBF43FC0882DEEFFAE6A88A5FC7883B32"
+    },
+    {
+      "path": "all-gear/verified-stock/trial-fireaxe-return.jpg",
+      "bytes": 132419,
+      "sha256": "1AF198DA70634B7F4AE9C61D6F27EA074AB703591449D4F362F2AEFADE93CDFE"
+    },
+    {
+      "path": "all-gear/verified-stock/trial-fireaxe-tap.jpg",
+      "bytes": 132427,
+      "sha256": "8BBB27BA5E3FE789B0B5F785C482D8B35534FCAF9B72E147256470E05F3C2F2F"
+    },
+    {
+      "path": "all-gear/verified-stock/trial-fireaxe-walkinspect.jpg",
+      "bytes": 140678,
+      "sha256": "4A48006D6870AC652C47B7508F8DBB588E5C7047409372FC49AA460532E964E8"
+    },
+    {
+      "path": "all-gear/verified-stock/trial-fireworkcrate-extend.jpg",
+      "bytes": 153882,
+      "sha256": "AB199B6D4703F174DC2B5BB1FA79147DB69803A02FDD2EFE41C7C4061D8DC9D9"
+    },
+    {
+      "path": "all-gear/verified-stock/trial-fireworkcrate-hold.jpg",
+      "bytes": 153852,
+      "sha256": "FCA4C7B07115601CB4BFBEEA0B7813BFC156F1641C7001F5C5DE61CC791A6D86"
+    },
+    {
+      "path": "all-gear/verified-stock/trial-fireworkcrate-loop.jpg",
+      "bytes": 153839,
+      "sha256": "723CC3B7C204CF5F0BD896FFE97E2C3462C6A379D0341D443AC11BBCF4DDD279"
+    },
+    {
+      "path": "all-gear/verified-stock/trial-fireworkcrate-middle.jpg",
+      "bytes": 153885,
+      "sha256": "4AB35233D803865A0FED50CA562F6FAFF9008E204B2B2518FED276B56FD2666C"
+    },
+    {
+      "path": "all-gear/verified-stock/trial-fireworkcrate-move.jpg",
+      "bytes": 142820,
+      "sha256": "0D584D097BF160ED0A92F1BB4B724BDE9A64BB8D3225607F460A92C797195F2D"
+    },
+    {
+      "path": "all-gear/verified-stock/trial-fireworkcrate-return.jpg",
+      "bytes": 145637,
+      "sha256": "0A5F05C2AAF9F9A80488A1FE6E950BB3202F8E7839372A02D0F305A2B86B67ED"
+    },
+    {
+      "path": "all-gear/verified-stock/trial-fireworkcrate-walkinspect.jpg",
+      "bytes": 148575,
+      "sha256": "C05DB3798EACE43F5F476803961133619A40D8B0903A13BA6CC7DADF8DE88F44"
+    },
+    {
+      "path": "all-gear/verified-stock/trial-first_aid_kit-extend.jpg",
+      "bytes": 150237,
+      "sha256": "200A41C0BE569628F938D1F41E054C02A12853F03E2B1A6A10860BC5C4E27436"
+    },
+    {
+      "path": "all-gear/verified-stock/trial-first_aid_kit-hold.jpg",
+      "bytes": 150774,
+      "sha256": "1680C3F6B060CC8ADE8ACAE8DE4E494DE576472BC7AF29026F16501261D96B99"
+    },
+    {
+      "path": "all-gear/verified-stock/trial-first_aid_kit-loop.jpg",
+      "bytes": 157156,
+      "sha256": "89CEBB636F8BC573DE4DE25D16E741248FD823BBDC8C9A1C60A304F208C9D146"
+    },
+    {
+      "path": "all-gear/verified-stock/trial-first_aid_kit-middle.jpg",
+      "bytes": 157219,
+      "sha256": "D13DDB2558249C87A8B30109ABF97739EC1AC0D2FAF5F063EBB402D3D89D4D11"
+    },
+    {
+      "path": "all-gear/verified-stock/trial-first_aid_kit-move.jpg",
+      "bytes": 143295,
+      "sha256": "FBA9DC039577E8DE2818B84D9B2BFE9D2036AC1D9BD0157F4AEABACE0F652522"
+    },
+    {
+      "path": "all-gear/verified-stock/trial-first_aid_kit-return.jpg",
+      "bytes": 148113,
+      "sha256": "1930091C1965C63851903113BC7E77593ACBC7EF2877A05E1ED5BF54F3A3DC1A"
+    },
+    {
+      "path": "all-gear/verified-stock/trial-first_aid_kit-walkinspect.jpg",
+      "bytes": 151815,
+      "sha256": "C13DE71FEF9FE50FADBCF9E6345CC4892984831E47053FD1B4031388A8C7393D"
+    },
+    {
+      "path": "all-gear/verified-stock/trial-frying_pan-extend.jpg",
+      "bytes": 146766,
+      "sha256": "72240A702FF15796B63A943406E25E2B9458EBC1D73E2A530CAF8306E21197E9"
+    },
+    {
+      "path": "all-gear/verified-stock/trial-frying_pan-hold.jpg",
+      "bytes": 146588,
+      "sha256": "B4638680B3786ECF03A24FA808FF4DFFFA6C0E335AF371D778BA47391A7A3B77"
+    },
+    {
+      "path": "all-gear/verified-stock/trial-frying_pan-loop.jpg",
+      "bytes": 151428,
+      "sha256": "8FC092F56708DB7CD3D63E5AA7F7E7CCBB7EB6E5CCD8AD6C4130030BD407CABD"
+    },
+    {
+      "path": "all-gear/verified-stock/trial-frying_pan-middle.jpg",
+      "bytes": 150405,
+      "sha256": "C10E3A9077A30D72638183EC46EA7C6DB0FB795B1403567FE8334476A71CD4E7"
+    },
+    {
+      "path": "all-gear/verified-stock/trial-frying_pan-move.jpg",
+      "bytes": 135837,
+      "sha256": "55E1D922DD20141FC22DCB61D033E34DE7B476E3D1FBB18BF6EA340045141A6E"
+    },
+    {
+      "path": "all-gear/verified-stock/trial-frying_pan-return.jpg",
+      "bytes": 128717,
+      "sha256": "335CBCF3F8BF6FFD7FC0261601769D7889F96C0410BACD8D615470DA19D8E166"
+    },
+    {
+      "path": "all-gear/verified-stock/trial-frying_pan-walkinspect.jpg",
+      "bytes": 138706,
+      "sha256": "6BB914D946733F4AD0380E1E5C7DDFC532937EB3F175FDEF2AAF49B16C485141"
+    },
+    {
+      "path": "all-gear/verified-stock/trial-gascan-extend.jpg",
+      "bytes": 137696,
+      "sha256": "D4299A7C0D6FC801199BF276645C39C67A25150D044168B5484F1B0707650E2C"
+    },
+    {
+      "path": "all-gear/verified-stock/trial-gascan-hold.jpg",
+      "bytes": 137682,
+      "sha256": "D6A6393212588AFDDBECEB06CC1AF823F2B181AD820D6D350A4E914548577FE3"
+    },
+    {
+      "path": "all-gear/verified-stock/trial-gascan-loop.jpg",
+      "bytes": 137688,
+      "sha256": "7570A3C56BC43A3E417CE7A6BBCE0776F2DE50E84FA3760B8A0EA11B1ECF72A2"
+    },
+    {
+      "path": "all-gear/verified-stock/trial-gascan-middle.jpg",
+      "bytes": 137681,
+      "sha256": "9E48EBFD1DAE8EAA88F5B2F7CE47CB906E55C4A3488F6E32AFF0E5A1FFBD822E"
+    },
+    {
+      "path": "all-gear/verified-stock/trial-gascan-move.jpg",
+      "bytes": 127418,
+      "sha256": "07B0F3E087E275DC68FB23098F2C7394719C3A0B85F0613A79BFFE034048CE11"
+    },
+    {
+      "path": "all-gear/verified-stock/trial-gascan-return.jpg",
+      "bytes": 128848,
+      "sha256": "733B672386A07E44FA5D675D4E6A57C9EB3400FED99F909798D069BE116EA61F"
+    },
+    {
+      "path": "all-gear/verified-stock/trial-gascan-walkinspect.jpg",
+      "bytes": 130968,
+      "sha256": "28CA32FF0C5C5826D307F8EB9BFA7F75F7F3BC30D8C3D412029144169CF5A875"
+    },
+    {
+      "path": "all-gear/verified-stock/trial-gnome-extend.jpg",
+      "bytes": 142680,
+      "sha256": "D738C6A121D5E084F6363D6A7DB5E1CA2221AF6322AA1E0F703C40521385A149"
+    },
+    {
+      "path": "all-gear/verified-stock/trial-gnome-hold.jpg",
+      "bytes": 142615,
+      "sha256": "78EEEC33A049C22CC8EFAC0F5BE9C4C109ECD541F2C7CB912E9738D804B3E9FD"
+    },
+    {
+      "path": "all-gear/verified-stock/trial-gnome-loop.jpg",
+      "bytes": 142746,
+      "sha256": "B560F8961058901027DB9B00F9F1237125C23112352D36CD2BD53DCF8E5CBD58"
+    },
+    {
+      "path": "all-gear/verified-stock/trial-gnome-middle.jpg",
+      "bytes": 142677,
+      "sha256": "8D7042C84F5977B146ECB88A6280ABF084AAD6435FBD2444D14CE4BBA3F352D2"
+    },
+    {
+      "path": "all-gear/verified-stock/trial-gnome-move.jpg",
+      "bytes": 136472,
+      "sha256": "1DF6035B0A66C75FFB1E0D6AC55E00F9C09A0129915B551670DCBE9FFDA6AEDC"
+    },
+    {
+      "path": "all-gear/verified-stock/trial-gnome-return.jpg",
+      "bytes": 136531,
+      "sha256": "D05F8762421AEED08876EFCB549737DE948A58A5AF5D9193DC52BE25BDC8A77B"
+    },
+    {
+      "path": "all-gear/verified-stock/trial-gnome-walkinspect.jpg",
+      "bytes": 138824,
+      "sha256": "79ABCC5197AAB38531EBD7C7A5A7280AA0681AEBEC8B1B296DE21291D337D30B"
+    },
+    {
+      "path": "all-gear/verified-stock/trial-golfclub-extend.jpg",
+      "bytes": 148449,
+      "sha256": "A05CC99F3518059E7AF04A25729B53B1BAC64BBF8689EFE75068684DF0EB5690"
+    },
+    {
+      "path": "all-gear/verified-stock/trial-golfclub-hold.jpg",
+      "bytes": 148238,
+      "sha256": "637F1A32BD20BE152E9FB8040C324C5EDD2C7A7FA1EE02AB874DEC1402B1297B"
+    },
+    {
+      "path": "all-gear/verified-stock/trial-golfclub-loop.jpg",
+      "bytes": 148208,
+      "sha256": "A241C52067F975ED437DAEC123AA4CE31313F7F97E58AF8EA657D0156C13D003"
+    },
+    {
+      "path": "all-gear/verified-stock/trial-golfclub-middle.jpg",
+      "bytes": 148228,
+      "sha256": "034EFAF6E01EB59EABA67FFB362914758FD499F88EC5408BD6593E338951E762"
+    },
+    {
+      "path": "all-gear/verified-stock/trial-golfclub-move.jpg",
+      "bytes": 136279,
+      "sha256": "B7A2A93469BC81A1A65BECDCCF2D7FFE1D5792F4727BCD64EA828734D1AE280D"
+    },
+    {
+      "path": "all-gear/verified-stock/trial-golfclub-return.jpg",
+      "bytes": 131028,
+      "sha256": "A112A9F31D87F29B404CD63BD8744FE4B79B20740B72F223CA86B8DFA5737107"
+    },
+    {
+      "path": "all-gear/verified-stock/trial-golfclub-walkinspect.jpg",
+      "bytes": 138003,
+      "sha256": "62188780C51D2CAEE7C8C29FE909C73657595CC7955B985B797FA326D5A763BF"
+    },
+    {
+      "path": "all-gear/verified-stock/trial-grenade_launcher-extend.jpg",
+      "bytes": 153973,
+      "sha256": "6958A126077B5965D510C050E69031E3C884467C5D8754FF048E8DD369C59367"
+    },
+    {
+      "path": "all-gear/verified-stock/trial-grenade_launcher-hold.jpg",
+      "bytes": 153665,
+      "sha256": "542015EDC9256B3D217DAAF5685CB94600022F3FCE76CCDF959A4F6948E80E15"
+    },
+    {
+      "path": "all-gear/verified-stock/trial-grenade_launcher-loop.jpg",
+      "bytes": 154311,
+      "sha256": "F2FF746BC30C65EAE21850CA3E2F2E6321D478A52F862C09568621835786FF2F"
+    },
+    {
+      "path": "all-gear/verified-stock/trial-grenade_launcher-middle.jpg",
+      "bytes": 153800,
+      "sha256": "45DB267C0DE91E1CD8791337991A6B11ABE01F9317E3F7D4120AB0F27E265B8F"
+    },
+    {
+      "path": "all-gear/verified-stock/trial-grenade_launcher-move.jpg",
+      "bytes": 143570,
+      "sha256": "A3AB2A6D88F51381A7459696070C895A5FCB8843081CD5FC7BB7BBD6EFDD2A88"
+    },
+    {
+      "path": "all-gear/verified-stock/trial-grenade_launcher-return.jpg",
+      "bytes": 142313,
+      "sha256": "6273FFE298456A30E846409F7B24295392A05FA78FDDDD42E57DF51D602D6599"
+    },
+    {
+      "path": "all-gear/verified-stock/trial-grenade_launcher-walkinspect.jpg",
+      "bytes": 148918,
+      "sha256": "1C82717716B2B98DAC67578D8FF3C531A4FF57C2FF9C45BA1C94A83985261720"
+    },
+    {
+      "path": "all-gear/verified-stock/trial-handinspector-extend.jpg",
+      "bytes": 152539,
+      "sha256": "F03EA829DFD084258636ED4CD55C03BAFE54618A5460E918A61555AA57AABC69"
+    },
+    {
+      "path": "all-gear/verified-stock/trial-handinspector-hold.jpg",
+      "bytes": 152194,
+      "sha256": "926E6ED44D601B4CC5729051AD8292E7D25E1BAEE85ADA76644C640522828D00"
+    },
+    {
+      "path": "all-gear/verified-stock/trial-handinspector-loop.jpg",
+      "bytes": 152684,
+      "sha256": "DCC0BE71AB1295D9926CAF6C6696E3DF089A70ADFC9A24FBCD6CDD43A0FC48C5"
+    },
+    {
+      "path": "all-gear/verified-stock/trial-handinspector-middle.jpg",
+      "bytes": 152721,
+      "sha256": "5EF228F43DB6AA8A2F9ED66D261892CA72DE591B2DEFF1CA2C27141E9696B6CE"
+    },
+    {
+      "path": "all-gear/verified-stock/trial-handinspector-move.jpg",
+      "bytes": 134603,
+      "sha256": "2626976AACE38413CCE15AD58DB5867C275B19EF909BC26BEFC1930616FDB7C3"
+    },
+    {
+      "path": "all-gear/verified-stock/trial-handinspector-return.jpg",
+      "bytes": 132123,
+      "sha256": "D8DFF4D0DC9A920F1F79873EE434755D18E8DA6B18B83B91F499593E3B68C0FE"
+    },
+    {
+      "path": "all-gear/verified-stock/trial-handinspector-walkinspect.jpg",
+      "bytes": 139709,
+      "sha256": "844445046AE49EEFC5212CE1ADA01BE5E92443D33AE61E1F2AF547665F9C688B"
+    },
+    {
+      "path": "all-gear/verified-stock/trial-hunting_rifle-extend.jpg",
+      "bytes": 152202,
+      "sha256": "B48F7324EE3FF68BE6AEAB15493ADCB48FD180D709A1F19A1D9BF030CD2A0BD5"
+    },
+    {
+      "path": "all-gear/verified-stock/trial-hunting_rifle-hold.jpg",
+      "bytes": 150085,
+      "sha256": "AABAAAD74404AED02F62720E8CFECFEBE9378913373024D125CB9EF946909231"
+    },
+    {
+      "path": "all-gear/verified-stock/trial-hunting_rifle-loop.jpg",
+      "bytes": 150030,
+      "sha256": "31EB300F66EB911BBB8EEABF9E1227085E841060D116AD320A6966DE81EC7EC9"
+    },
+    {
+      "path": "all-gear/verified-stock/trial-hunting_rifle-middle.jpg",
+      "bytes": 149179,
+      "sha256": "A1BCBD14B76213D588015B2E780E8B94ED1CB6A370D0F3289625083EC1055CC7"
+    },
+    {
+      "path": "all-gear/verified-stock/trial-hunting_rifle-move.jpg",
+      "bytes": 143177,
+      "sha256": "0E2B23D662A29B0F22096CA03ADBCD6627BB4250F91A11B9FE165222B5C29906"
+    },
+    {
+      "path": "all-gear/verified-stock/trial-hunting_rifle-return.jpg",
+      "bytes": 143350,
+      "sha256": "595F7F5BDEC6B174EED604B0E7304B688E657785AF4B21B5D8DB8572A9D0167C"
+    },
+    {
+      "path": "all-gear/verified-stock/trial-hunting_rifle-walkinspect.jpg",
+      "bytes": 144646,
+      "sha256": "7B538F2B6C437BB5BA993B09561366C0497AC2E07C805C6B69743546D18D34E9"
+    },
+    {
+      "path": "all-gear/verified-stock/trial-katana-extend.jpg",
+      "bytes": 149143,
+      "sha256": "30CA5FB81AFC9CA29F32FC44A25EB51FA93C81A3621DE56203A827F2337B7A40"
+    },
+    {
+      "path": "all-gear/verified-stock/trial-katana-hold.jpg",
+      "bytes": 149365,
+      "sha256": "B9BD1EA5743DD649E53EF999CC7E79CBA7FA127154325973BB544B3C367FE5E6"
+    },
+    {
+      "path": "all-gear/verified-stock/trial-katana-loop.jpg",
+      "bytes": 149244,
+      "sha256": "2348E217878D1412EE7011021B9E0B844946059FDF117B3EEAD98D15BFA806D1"
+    },
+    {
+      "path": "all-gear/verified-stock/trial-katana-middle.jpg",
+      "bytes": 149235,
+      "sha256": "DF378A5F358C44CCB444B80689020A49BA629A70A1ED8A2E65334D649BA88471"
+    },
+    {
+      "path": "all-gear/verified-stock/trial-katana-move.jpg",
+      "bytes": 139298,
+      "sha256": "E9699D74FD8BDDE2624A49876F1E85C644DBBA49856E0C288A1F7FD9BF9440C6"
+    },
+    {
+      "path": "all-gear/verified-stock/trial-katana-return.jpg",
+      "bytes": 132515,
+      "sha256": "419F88D1D26B59AE6B866AC49AA1C7ED03735479721AC5FDDEE6FF9A5BB6C186"
+    },
+    {
+      "path": "all-gear/verified-stock/trial-katana-walkinspect.jpg",
+      "bytes": 137567,
+      "sha256": "383FDF2B2FACA437C473A12F3B2BA2437B7C0EEF4C86146E17CE1A7D8C3D5F92"
+    },
+    {
+      "path": "all-gear/verified-stock/trial-knife-extend.jpg",
+      "bytes": 160921,
+      "sha256": "38F05C9407EB7C53041CC4B52F5BDFC5F6244525F766722E216BDA9B6430B1D6"
+    },
+    {
+      "path": "all-gear/verified-stock/trial-knife-hold.jpg",
+      "bytes": 160785,
+      "sha256": "D1DF0F3999BA19B05483859125359D3CD0B0C3544A574102385006630B4BA65B"
+    },
+    {
+      "path": "all-gear/verified-stock/trial-knife-loop.jpg",
+      "bytes": 161156,
+      "sha256": "99C79BB18C080559D16EB9FD3A89304857FDB1673F32855C721B7CE5DFF53F95"
+    },
+    {
+      "path": "all-gear/verified-stock/trial-knife-middle.jpg",
+      "bytes": 161023,
+      "sha256": "45DD4D956D6BF667C0CC06613A36FDF460E1A4912184B2CEC2E72C692512D544"
+    },
+    {
+      "path": "all-gear/verified-stock/trial-knife-move.jpg",
+      "bytes": 152562,
+      "sha256": "48DE15739DAD8E816FFF38AB1064D6620780F2468D3CAC17109B433D173A3F6F"
+    },
+    {
+      "path": "all-gear/verified-stock/trial-knife-return.jpg",
+      "bytes": 144662,
+      "sha256": "70B71A5BBF2F9DFE2AC38842D4BF2E4DBBFB95C738371B743B7B97DE9D21F287"
+    },
+    {
+      "path": "all-gear/verified-stock/trial-knife-walkinspect.jpg",
+      "bytes": 152146,
+      "sha256": "07DEACD41A3A20BC7CC51A534DCA570EF01249A4D81CC17DA4912BB7CDD68582"
+    },
+    {
+      "path": "all-gear/verified-stock/trial-machete-extend.jpg",
+      "bytes": 157373,
+      "sha256": "271802D731A9ABE327A029AE092D00B2AC4F1757590655D4B07D2207D2E84221"
+    },
+    {
+      "path": "all-gear/verified-stock/trial-machete-hold.jpg",
+      "bytes": 157443,
+      "sha256": "9F2C3148C8307308EBC5A5E81570549E70FAC815A445F554711AA9A707639993"
+    },
+    {
+      "path": "all-gear/verified-stock/trial-machete-loop.jpg",
+      "bytes": 157481,
+      "sha256": "8CCD3F60ED55F09BDB96080E60AFC3702C3870413C30CED8C93F14642DB0F92F"
+    },
+    {
+      "path": "all-gear/verified-stock/trial-machete-middle.jpg",
+      "bytes": 157601,
+      "sha256": "13EC9F9C75D96065AB3FFD4785665F7EC22E4B3AEE0DD02663A580BB88C6BE24"
+    },
+    {
+      "path": "all-gear/verified-stock/trial-machete-move.jpg",
+      "bytes": 147581,
+      "sha256": "F5A0635F2E1A34C12598660CFC69C9A8254A1829DCFB1D5D55A8B66D2DD29F43"
+    },
+    {
+      "path": "all-gear/verified-stock/trial-machete-return.jpg",
+      "bytes": 141384,
+      "sha256": "EC3B8F936D953CB906C2DB97C1E3A2FF55BD5C6C89B935C3C519916A751CACB2"
+    },
+    {
+      "path": "all-gear/verified-stock/trial-machete-walkinspect.jpg",
+      "bytes": 148031,
+      "sha256": "6413AAEA63022FC37C3D078C13EF868EB3983F826E3B7A29F97F22964081C09B"
+    },
+    {
+      "path": "all-gear/verified-stock/trial-molotov-extend.jpg",
+      "bytes": 164050,
+      "sha256": "120898372D45BCF19FCD96B5688AE6CB506B396685DEB40375F55138C6640EDF"
+    },
+    {
+      "path": "all-gear/verified-stock/trial-molotov-hold.jpg",
+      "bytes": 152854,
+      "sha256": "F18AA56E76106C6B42164095BECC6D1A68AC0A0267CA4EB9AFFFDF5165EF0F85"
+    },
+    {
+      "path": "all-gear/verified-stock/trial-molotov-loop.jpg",
+      "bytes": 153788,
+      "sha256": "EA35EBC993B1FCF0C3AB529D60908BB9E33BECE72177F65A1F74F81D0F91EF6A"
+    },
+    {
+      "path": "all-gear/verified-stock/trial-molotov-middle.jpg",
+      "bytes": 163775,
+      "sha256": "DD28FD6E7D806E1B18ADA19FCB17253391F537C140AC0BDD839148C2C6ACFB1C"
+    },
+    {
+      "path": "all-gear/verified-stock/trial-molotov-move.jpg",
+      "bytes": 142839,
+      "sha256": "2124D6C4079984249ECA1D674BF004AACA1276927E42F3344AF635575ADE5F6B"
+    },
+    {
+      "path": "all-gear/verified-stock/trial-molotov-return.jpg",
+      "bytes": 147536,
+      "sha256": "DC800F0677D0D475BBA1C428F469507CFEBD5CED28AEA8276037DD44CAA857D8"
+    },
+    {
+      "path": "all-gear/verified-stock/trial-molotov-walkinspect.jpg",
+      "bytes": 154639,
+      "sha256": "327CD906637A02B0F32A94C4CAB8E026D2B6A63793046F930AEFAB222B09F581"
+    },
+    {
+      "path": "all-gear/verified-stock/trial-oxygentank-extend.jpg",
+      "bytes": 145927,
+      "sha256": "FF769D77226E3EC2315C859B66EE63CA98363A8BAC6ABD3F6FADABB126A10AB3"
+    },
+    {
+      "path": "all-gear/verified-stock/trial-oxygentank-hold.jpg",
+      "bytes": 145939,
+      "sha256": "FD31EE4848C8EDAC54866DDC6B369E3308613C51CAA2019B40DFC229A17EF410"
+    },
+    {
+      "path": "all-gear/verified-stock/trial-oxygentank-loop.jpg",
+      "bytes": 145959,
+      "sha256": "D422BDDE129B03245F69114EF0964D48E939F6F00B9C8F9C024B8005C2CCC8BC"
+    },
+    {
+      "path": "all-gear/verified-stock/trial-oxygentank-middle.jpg",
+      "bytes": 145910,
+      "sha256": "FDAB264579C10F7B7854A07757424FC8A9DBA82D84DA736E33F18C8576EE390B"
+    },
+    {
+      "path": "all-gear/verified-stock/trial-oxygentank-move.jpg",
+      "bytes": 134884,
+      "sha256": "3B09AFBCFD14A8289666BD0024EEFCAE32EFF77FC9FAA5567B7294FDB0C3C942"
+    },
+    {
+      "path": "all-gear/verified-stock/trial-oxygentank-return.jpg",
+      "bytes": 135462,
+      "sha256": "303D53DE320800CBB0EC4F54AC489AD489C4D33683652DFF51F741BB067801FD"
+    },
+    {
+      "path": "all-gear/verified-stock/trial-oxygentank-walkinspect.jpg",
+      "bytes": 137218,
+      "sha256": "E05728D71AE3111CA2C7D6E34ED36DA9C408AB6A2160379C0DA5A4D23535B49E"
+    },
+    {
+      "path": "all-gear/verified-stock/trial-pain_pills-extend.jpg",
+      "bytes": 166659,
+      "sha256": "31E7E222661684AF771F04953103993B906C879C5FE2E2CEF5115DAA724F60E6"
+    },
+    {
+      "path": "all-gear/verified-stock/trial-pain_pills-hold.jpg",
+      "bytes": 155043,
+      "sha256": "A4039DB2B130ADD6F234D3DD7D78FA1A5BCC2DF853F998A9850250E543F0C3B1"
+    },
+    {
+      "path": "all-gear/verified-stock/trial-pain_pills-loop.jpg",
+      "bytes": 154972,
+      "sha256": "9AE57AD8E6871DE12B518998DEB79274176535508ACA0D2FD436CE387B870546"
+    },
+    {
+      "path": "all-gear/verified-stock/trial-pain_pills-middle.jpg",
+      "bytes": 163332,
+      "sha256": "6E8A4EE40B849D07717E57923ED214E4BC29F30AF64DE8FE81594D37E08FF1E4"
+    },
+    {
+      "path": "all-gear/verified-stock/trial-pain_pills-move.jpg",
+      "bytes": 154002,
+      "sha256": "081C0B7B35AAA87447EE54101B1C7FD0840E337026A926D58308B83014DB1A0B"
+    },
+    {
+      "path": "all-gear/verified-stock/trial-pain_pills-return.jpg",
+      "bytes": 149115,
+      "sha256": "21CDE62A651E88904FE47F328E34A269BCD598933276BB7CD683B028B27246D0"
+    },
+    {
+      "path": "all-gear/verified-stock/trial-pain_pills-walkinspect.jpg",
+      "bytes": 157050,
+      "sha256": "76259F0CA46FF726DA0BA65B10CD1A9AFAFAEB50F5CDA1AB00F59D7A10A0E67A"
+    },
+    {
+      "path": "all-gear/verified-stock/trial-pipe_bomb-extend.jpg",
+      "bytes": 167341,
+      "sha256": "5A0EBF2C25FE608E0463E5CB9266A814ED7F1CD7287BF9173B13F9D3E980AB91"
+    },
+    {
+      "path": "all-gear/verified-stock/trial-pipe_bomb-hold.jpg",
+      "bytes": 157760,
+      "sha256": "8D63303191AB1AB75A1E127A2862A48B9E0E38115F1B1EB460C1EA1D3BA27118"
+    },
+    {
+      "path": "all-gear/verified-stock/trial-pipe_bomb-loop.jpg",
+      "bytes": 157651,
+      "sha256": "E5DB9281CF85056B09F33554317B2CB24F8D9C12A1B34F6BA261124E0D0A661A"
+    },
+    {
+      "path": "all-gear/verified-stock/trial-pipe_bomb-middle.jpg",
+      "bytes": 163242,
+      "sha256": "FBBB886EB4ED9DE580CEC6180B6D0308A66DC3A00B232D21A0EBD5FC9A02CE2A"
+    },
+    {
+      "path": "all-gear/verified-stock/trial-pipe_bomb-move.jpg",
+      "bytes": 146162,
+      "sha256": "04BE67FDAF80348C125D0963EFA2CA324F45C57A2D489EF79ED16C36330CB0F2"
+    },
+    {
+      "path": "all-gear/verified-stock/trial-pipe_bomb-return.jpg",
+      "bytes": 148651,
+      "sha256": "AC0825C94CA8D4AB4C1FB50052F096C9F3C71595AEFB0F129F69FDF99ECB8758"
+    },
+    {
+      "path": "all-gear/verified-stock/trial-pipe_bomb-walkinspect.jpg",
+      "bytes": 154675,
+      "sha256": "534DC1CCD301439D5E9D616428513119B2851284E43087F2B1B7F66FE1EA6E27"
+    },
+    {
+      "path": "all-gear/verified-stock/trial-pistol_magnum-double.jpg",
+      "bytes": 140026,
+      "sha256": "F20E94572A94B3F2B11E421360C9E066E4CD48AFA80C600C0AAB91FFD20B6BD6"
+    },
+    {
+      "path": "all-gear/verified-stock/trial-pistol_magnum-doublehold.jpg",
+      "bytes": 140066,
+      "sha256": "3777760FDF63A663733728D3F75F5093626ABCEE208D44C58AC3B6D909C81D66"
+    },
+    {
+      "path": "all-gear/verified-stock/trial-pistol_magnum-extend.jpg",
+      "bytes": 142610,
+      "sha256": "515357F88B6063AD0FC3F7EEC5F5F5AABDF2754DED936C1DCB41913391CCE361"
+    },
+    {
+      "path": "all-gear/verified-stock/trial-pistol_magnum-hold.jpg",
+      "bytes": 139462,
+      "sha256": "F4804C36DC5B480CE361281AEFACECEE02E1E955FFCA6C83B58C66D13591CC40"
+    },
+    {
+      "path": "all-gear/verified-stock/trial-pistol_magnum-loop.jpg",
+      "bytes": 144243,
+      "sha256": "35060BBCB5E5E0FAD123FBE1C92CB419FC4C6FA0355533E369FC6FC3E012536C"
+    },
+    {
+      "path": "all-gear/verified-stock/trial-pistol_magnum-middle.jpg",
+      "bytes": 144089,
+      "sha256": "E5E7DBD509935C75BB890C9EC452AB3F4410BF41A7ACB251281FB3EFD611171C"
+    },
+    {
+      "path": "all-gear/verified-stock/trial-pistol_magnum-move.jpg",
+      "bytes": 144279,
+      "sha256": "95EF5B3B844DF361096C02EECCB44A7159C674A27C68B18126B8C35EEE68E41A"
+    },
+    {
+      "path": "all-gear/verified-stock/trial-pistol_magnum-return.jpg",
+      "bytes": 134112,
+      "sha256": "E36EB5AD9789A86A1DDDA1CFB510A84923DFB087A0F8730A009234E182AE4271"
+    },
+    {
+      "path": "all-gear/verified-stock/trial-pistol_magnum-tap.jpg",
+      "bytes": 138989,
+      "sha256": "532EAA01BCA80CA58D881DDFD77941C32DBD58A97759C8D4EA27F05D8F23C2CD"
+    },
+    {
+      "path": "all-gear/verified-stock/trial-pistol_magnum-walkinspect.jpg",
+      "bytes": 140538,
+      "sha256": "E2FECE0DE963B32091594BDDDD7A62CBDD3399E58A07B71C8273640371CFD613"
+    },
+    {
+      "path": "all-gear/verified-stock/trial-pistol-extend.jpg",
+      "bytes": 142788,
+      "sha256": "88FE53CFE994C5E4C44A182230A76C1EE07A688AC2316ECFD26981E08AF36CBA"
+    },
+    {
+      "path": "all-gear/verified-stock/trial-pistol-hold.jpg",
+      "bytes": 137084,
+      "sha256": "7C7156344C3E2410475CC878A3A348A2CA6E52D9A11D475A0908A382BAF97CA6"
+    },
+    {
+      "path": "all-gear/verified-stock/trial-pistol-loop.jpg",
+      "bytes": 142509,
+      "sha256": "E541693F603CF9F69530C16C12C01C93391B0F630F150E69AA664B5803C9D711"
+    },
+    {
+      "path": "all-gear/verified-stock/trial-pistol-middle.jpg",
+      "bytes": 142935,
+      "sha256": "D876E08E4B1CAD6EE26FB32D6C0FA9CEED88D75A487D45BC7BB2536795DABBD7"
+    },
+    {
+      "path": "all-gear/verified-stock/trial-pistol-move.jpg",
+      "bytes": 134297,
+      "sha256": "997C7CBCC82F297B8F64434B3751CA75390ADDABBF4E4420FEFC92A39E5CA781"
+    },
+    {
+      "path": "all-gear/verified-stock/trial-pistol-return.jpg",
+      "bytes": 134489,
+      "sha256": "6F851E4E13D021B0C5CE2B588B5A8C9307ADF4533303CD44A6917585825FB09A"
+    },
+    {
+      "path": "all-gear/verified-stock/trial-pistol-walkinspect.jpg",
+      "bytes": 142042,
+      "sha256": "29EAE4A0248A99A9B63B965D632C34BB040BFC0BFB94D32BB540E877048A86D2"
+    },
+    {
+      "path": "all-gear/verified-stock/trial-pitchfork-extend.jpg",
+      "bytes": 148102,
+      "sha256": "619CC2C23AC85CA589D2D64505546C68C05DD6504294D27C855BFD4177DEDAF8"
+    },
+    {
+      "path": "all-gear/verified-stock/trial-pitchfork-hold.jpg",
+      "bytes": 148150,
+      "sha256": "FDBF9585E1BCE52CE6A4B9549DD1A8485D5B4A0109DA8E053C1E9ADB726874DC"
+    },
+    {
+      "path": "all-gear/verified-stock/trial-pitchfork-loop.jpg",
+      "bytes": 147994,
+      "sha256": "97DBCFDF96C0C5AEF5A3875EEF93E5F761E757DEF1CAE351B382A97057BA9B86"
+    },
+    {
+      "path": "all-gear/verified-stock/trial-pitchfork-middle.jpg",
+      "bytes": 148210,
+      "sha256": "7C5B7763F9A3F1D7F4484BC5A4C829FBAA0327ECCB3D2BA30C0AD01C17630933"
+    },
+    {
+      "path": "all-gear/verified-stock/trial-pitchfork-move.jpg",
+      "bytes": 139322,
+      "sha256": "A3D7459ADC33324A6829D650889E8FF3C80A7C241CACAEA6E8CA325BB60822C9"
+    },
+    {
+      "path": "all-gear/verified-stock/trial-pitchfork-return.jpg",
+      "bytes": 136803,
+      "sha256": "034505D570139E8B3DA8B0DA60A06B050CDE95FDA26E983CAD36C12DEF831D36"
+    },
+    {
+      "path": "all-gear/verified-stock/trial-pitchfork-walkinspect.jpg",
+      "bytes": 142837,
+      "sha256": "5054D3EF757AE7A5A9BFB9CDE1FFD75BA06F9B3BBEFEEBC2F72ADD1A3D8192D3"
+    },
+    {
+      "path": "all-gear/verified-stock/trial-propanetank-extend.jpg",
+      "bytes": 141524,
+      "sha256": "58432D86880482BFC4EA76567ADCD14AF229907F5D8F03AC502C6BBD48D0FB81"
+    },
+    {
+      "path": "all-gear/verified-stock/trial-propanetank-hold.jpg",
+      "bytes": 141537,
+      "sha256": "2FE79B60004445E42BB8CC2D2CF86FE12E289D7B48632005027A97FC193E63B3"
+    },
+    {
+      "path": "all-gear/verified-stock/trial-propanetank-loop.jpg",
+      "bytes": 141591,
+      "sha256": "CBB9A8F0800581FE18BBDD638FA1B0DF8A9257452C37A8984A8A492CC744FF15"
+    },
+    {
+      "path": "all-gear/verified-stock/trial-propanetank-middle.jpg",
+      "bytes": 141566,
+      "sha256": "6C5417FDCEDCE46ECDD2C4F0484A8E638858B2E7856494661878D8EEC0784D56"
+    },
+    {
+      "path": "all-gear/verified-stock/trial-propanetank-move.jpg",
+      "bytes": 131764,
+      "sha256": "E6EE88C083B4B06826F6EC0A2A7C740B20A10EA8752656DD55544A2E7B8414D2"
+    },
+    {
+      "path": "all-gear/verified-stock/trial-propanetank-return.jpg",
+      "bytes": 132767,
+      "sha256": "49FA43451F3945C0AE35E01EC7FF788F8AF0002572E7B16754507DE1CD9C99D2"
+    },
+    {
+      "path": "all-gear/verified-stock/trial-propanetank-walkinspect.jpg",
+      "bytes": 135004,
+      "sha256": "1035D00D7F2B10B9D51AC37438DC8C4FBAC895737E6913F6F9AA245B7684EFC9"
+    },
+    {
+      "path": "all-gear/verified-stock/trial-pumpshotgun-extend.jpg",
+      "bytes": 149284,
+      "sha256": "D3875A3792084C894E217BFA5910F1B7C87E45B9A5A07BC3B0211E8728D7F431"
+    },
+    {
+      "path": "all-gear/verified-stock/trial-pumpshotgun-hold.jpg",
+      "bytes": 149215,
+      "sha256": "9C0737707B54DB65730BEFBED0EE6D904F5C162471E1B1C2D69B06123FFD2F5F"
+    },
+    {
+      "path": "all-gear/verified-stock/trial-pumpshotgun-loop.jpg",
+      "bytes": 145616,
+      "sha256": "9DDE2BDCADACD85E451D314959A946EE203C3A5B457C472F70F5532D668C84BC"
+    },
+    {
+      "path": "all-gear/verified-stock/trial-pumpshotgun-middle.jpg",
+      "bytes": 145417,
+      "sha256": "89DEEB75E5294F2EC01A909C1109F92976811A6A20EDB415C1414FFAEDB3FFE5"
+    },
+    {
+      "path": "all-gear/verified-stock/trial-pumpshotgun-move.jpg",
+      "bytes": 146189,
+      "sha256": "40B18FB47BF603D1EC17553E2C5DDEE832DBF1905D202161F7B2D42F5ED968B0"
+    },
+    {
+      "path": "all-gear/verified-stock/trial-pumpshotgun-return.jpg",
+      "bytes": 143209,
+      "sha256": "E41C596A506B9CE5C9D0FA6AB53C6517971918EDBF6129BABBCAFF65D54778CE"
+    },
+    {
+      "path": "all-gear/verified-stock/trial-pumpshotgun-walkinspect.jpg",
+      "bytes": 141698,
+      "sha256": "B65FD4273097B6D83DC9ADBA52B02C723C9D4B1FA9999E1826E3B1BE69B37AA9"
+    },
+    {
+      "path": "all-gear/verified-stock/trial-rifle_ak47-extend.jpg",
+      "bytes": 146712,
+      "sha256": "0FE4A6CE7DFF3D2D3F369F478CEF9AB9CA961EAA451BCAC447143B9B201E1377"
+    },
+    {
+      "path": "all-gear/verified-stock/trial-rifle_ak47-hold.jpg",
+      "bytes": 146833,
+      "sha256": "6102184F18F4870E038A87FC2D89BFBBCF16AA59DEAF6840E6ACBF0F07D12AAB"
+    },
+    {
+      "path": "all-gear/verified-stock/trial-rifle_ak47-loop.jpg",
+      "bytes": 148700,
+      "sha256": "B57997C2E49EFD459185DECA26E331776F8B89B4305A288C9D39D7A5DFE63AA8"
+    },
+    {
+      "path": "all-gear/verified-stock/trial-rifle_ak47-middle.jpg",
+      "bytes": 147958,
+      "sha256": "3B9FC2F86B3D7CC0741FE11B863B8C7F93F905541B9DEE9466E5CA790C79EEC0"
+    },
+    {
+      "path": "all-gear/verified-stock/trial-rifle_ak47-move.jpg",
+      "bytes": 144991,
+      "sha256": "64F513FCEF6CA01EEB624B2A585EF378154455BA22229C389323997683976F00"
+    },
+    {
+      "path": "all-gear/verified-stock/trial-rifle_ak47-return.jpg",
+      "bytes": 142822,
+      "sha256": "6FFBF03D94A679056403713FDC175E1CD182AC76C4583B94ED763ECC1A43D3CB"
+    },
+    {
+      "path": "all-gear/verified-stock/trial-rifle_ak47-walkinspect.jpg",
+      "bytes": 141036,
+      "sha256": "792354C5482492D2BAA0AFC317B7442ECD9177E94F9AB27FE1C7AA1DE15EB683"
+    },
+    {
+      "path": "all-gear/verified-stock/trial-rifle_desert-extend.jpg",
+      "bytes": 152359,
+      "sha256": "2B0B4C9B8220B681E3A49211F92985AECEA9BD9C08F4869F13B058372A6E34D7"
+    },
+    {
+      "path": "all-gear/verified-stock/trial-rifle_desert-hold.jpg",
+      "bytes": 150104,
+      "sha256": "DE807B85B9955BF5A3E1E97980ABC0FF91B72FD1CF3E91B3EF488735E0BF9D8F"
+    },
+    {
+      "path": "all-gear/verified-stock/trial-rifle_desert-loop.jpg",
+      "bytes": 147668,
+      "sha256": "7BFEE407AD93E4CD0C8077E29A3B83BA57A02E7DD43DA2028548763278EA7257"
+    },
+    {
+      "path": "all-gear/verified-stock/trial-rifle_desert-middle.jpg",
+      "bytes": 147856,
+      "sha256": "7594153CD6F8DFB539D177FD06C8AAFCF56DBE4CE0A4717C34632EEF1A339720"
+    },
+    {
+      "path": "all-gear/verified-stock/trial-rifle_desert-move.jpg",
+      "bytes": 147459,
+      "sha256": "29B303509F66311D8744E7E51C239F9FCA26B6B6F39C17E40AF6C8AE6DA0539C"
+    },
+    {
+      "path": "all-gear/verified-stock/trial-rifle_desert-return.jpg",
+      "bytes": 144905,
+      "sha256": "DBD18E9D54F86D442C2F7733A0DFEFF252C79A5416403B178CC3D478C6C5B964"
+    },
+    {
+      "path": "all-gear/verified-stock/trial-rifle_desert-walkinspect.jpg",
+      "bytes": 145379,
+      "sha256": "52406150219A30AA9F2078BB2D30651030E00F2E71046044ED6D3D7D60DEF0FC"
+    },
+    {
+      "path": "all-gear/verified-stock/trial-rifle_m60-extend.jpg",
+      "bytes": 144371,
+      "sha256": "62DB4129F03446D4B1B5DF93E1F454B82CEB76B888BAACAC8D7787BA0B696377"
+    },
+    {
+      "path": "all-gear/verified-stock/trial-rifle_m60-hold.jpg",
+      "bytes": 144384,
+      "sha256": "193DDDDA50A1ADF3773C73D7E405692D22FBC033E208C49CFB4ADCB9F9AA9097"
+    },
+    {
+      "path": "all-gear/verified-stock/trial-rifle_m60-loop.jpg",
+      "bytes": 147159,
+      "sha256": "A18A231FFE84116AC489A3DBB8DF0C3DA2BFAF7EEF21D29E0AF4CD6EBE1AA5EC"
+    },
+    {
+      "path": "all-gear/verified-stock/trial-rifle_m60-middle.jpg",
+      "bytes": 147234,
+      "sha256": "DCBFCF9081CB4A8519B2E487CFB7ED83942DFCC6B617F17529F4B8E8D5CEF0A4"
+    },
+    {
+      "path": "all-gear/verified-stock/trial-rifle_m60-move.jpg",
+      "bytes": 138374,
+      "sha256": "4C00A1E77378E189A154CCD38EABBC994278F4C17E44032700B8B13EB8862463"
+    },
+    {
+      "path": "all-gear/verified-stock/trial-rifle_m60-return.jpg",
+      "bytes": 137214,
+      "sha256": "23CFD6AC9CF797419BA0A3FF5A21497FBF0B224FE418A93A3C53261DF469B003"
+    },
+    {
+      "path": "all-gear/verified-stock/trial-rifle_m60-walkinspect.jpg",
+      "bytes": 142908,
+      "sha256": "5F97A352A7DD5FEB6543B57A98CB48D79EB0458ECB8770780DDAD1A29FA3C62E"
+    },
+    {
+      "path": "all-gear/verified-stock/trial-rifle_sg552-extend.jpg",
+      "bytes": 153159,
+      "sha256": "D27B2CC739BBF2F3DC20C6BEE59870139F38D8C64154CD5B6A84C6FA61E4B07F"
+    },
+    {
+      "path": "all-gear/verified-stock/trial-rifle_sg552-hold.jpg",
+      "bytes": 148125,
+      "sha256": "8C9522309720C52AAD31572CC30573B82A015DE1C9BE90884D89328DC6D8C1EF"
+    },
+    {
+      "path": "all-gear/verified-stock/trial-rifle_sg552-loop.jpg",
+      "bytes": 155735,
+      "sha256": "2D63D900D658100A07AF922E00498ADCF2B28D006885714EA24981F58FF5F39B"
+    },
+    {
+      "path": "all-gear/verified-stock/trial-rifle_sg552-middle.jpg",
+      "bytes": 155652,
+      "sha256": "FF0EAD5CDC84D4D8B75477A8D2883584DC01C35E61F0F68AEC8659A1ECC74172"
+    },
+    {
+      "path": "all-gear/verified-stock/trial-rifle_sg552-move.jpg",
+      "bytes": 143680,
+      "sha256": "EA7B00C79B2262A31498FFD1535C4973589F623224506AA5A7BDD9B6365E7F5E"
+    },
+    {
+      "path": "all-gear/verified-stock/trial-rifle_sg552-return.jpg",
+      "bytes": 144062,
+      "sha256": "83B3F4AEE76F05443607FFED3606B08DEC6DFA4A652B62826EC80D7EA1B2C769"
+    },
+    {
+      "path": "all-gear/verified-stock/trial-rifle_sg552-walkinspect.jpg",
+      "bytes": 145768,
+      "sha256": "73AB194C2DD39EC6AC57B6BB919D8B1C5703871BCAF6AAE22707916820DDDA74"
+    },
+    {
+      "path": "all-gear/verified-stock/trial-rifle-double.jpg",
+      "bytes": 140420,
+      "sha256": "B08EB68FFFDD4F642B454FF2FDD9AFC3CCD23D2917052ED0437F9246A11A4AFB"
+    },
+    {
+      "path": "all-gear/verified-stock/trial-rifle-doublehold.jpg",
+      "bytes": 140328,
+      "sha256": "AE1F1AE2F87C0CE75B8A85ABF6AE3C995B8C538CE371A6202352D9907A765B22"
+    },
+    {
+      "path": "all-gear/verified-stock/trial-rifle-extend.jpg",
+      "bytes": 150255,
+      "sha256": "57C6DE37EE21E8325ABC7F6B6B175495D22470C5C0FB6DC2D12D545902B4EB88"
+    },
+    {
+      "path": "all-gear/verified-stock/trial-rifle-hold.jpg",
+      "bytes": 149644,
+      "sha256": "8AA24497DB6854081173D009A7371E612022A72118C03548C61AF1C7D9B434E9"
+    },
+    {
+      "path": "all-gear/verified-stock/trial-rifle-loop.jpg",
+      "bytes": 144623,
+      "sha256": "379BC190FE6FEB94672B30A697127BCF65B8E9BD2172D9F213A7A7D5A2A9A533"
+    },
+    {
+      "path": "all-gear/verified-stock/trial-rifle-middle.jpg",
+      "bytes": 144658,
+      "sha256": "B74412F809263F85C9BD3408162661B09FF5D76CD74C18C6133924FD17FC170A"
+    },
+    {
+      "path": "all-gear/verified-stock/trial-rifle-move.jpg",
+      "bytes": 142312,
+      "sha256": "D3D0D4700AA98AAA4DEB66B296C235F6015DB4A188B45BDAA38FC0F199D2D114"
+    },
+    {
+      "path": "all-gear/verified-stock/trial-rifle-return.jpg",
+      "bytes": 145336,
+      "sha256": "4A12A3F4F1AE2A7E05C910D0A1BDC9F3C9FA8C0B6F0E4DA81E4EACFB303302CB"
+    },
+    {
+      "path": "all-gear/verified-stock/trial-rifle-tap.jpg",
+      "bytes": 140949,
+      "sha256": "8266EFC9D0A9B1596B04DCB8576BC142B9176067692C14F02DDCBA56AB2E1E89"
+    },
+    {
+      "path": "all-gear/verified-stock/trial-rifle-walkinspect.jpg",
+      "bytes": 141038,
+      "sha256": "A5EFC9CCD38AC94840312CD584F877E64AC0818FF42DACE218C52ABA27AD2328"
+    },
+    {
+      "path": "all-gear/verified-stock/trial-shotgun_chrome-extend.jpg",
+      "bytes": 150168,
+      "sha256": "79E6A26B40E1441C32C31B10BCE4E07A7616852BD7CEDACE12FD2103AADFD812"
+    },
+    {
+      "path": "all-gear/verified-stock/trial-shotgun_chrome-hold.jpg",
+      "bytes": 150061,
+      "sha256": "2379F1C9D5ACDF1776F616129875E98CBEFB4ADE87BC104FB30E54C56309E96B"
+    },
+    {
+      "path": "all-gear/verified-stock/trial-shotgun_chrome-loop.jpg",
+      "bytes": 145977,
+      "sha256": "624DB589B0AB3582B52368EA6D2ADD725551844630AC740B3BA388B2CA8A7BD9"
+    },
+    {
+      "path": "all-gear/verified-stock/trial-shotgun_chrome-middle.jpg",
+      "bytes": 149234,
+      "sha256": "E74E2C3132B147E83EE550EFAAE84F38FD0EC9C89DEE1FCC86952F21E09D6CF4"
+    },
+    {
+      "path": "all-gear/verified-stock/trial-shotgun_chrome-move.jpg",
+      "bytes": 146854,
+      "sha256": "15020E39605D7D9B7038CCCF7E160F5432A804D6520027188D0A2840196D05FB"
+    },
+    {
+      "path": "all-gear/verified-stock/trial-shotgun_chrome-return.jpg",
+      "bytes": 143747,
+      "sha256": "969979B9F31D099E40D9EF6982CF0E9163B09097F96B1F403524FBB6EF3CA044"
+    },
+    {
+      "path": "all-gear/verified-stock/trial-shotgun_chrome-walkinspect.jpg",
+      "bytes": 146706,
+      "sha256": "D8DDC84A7E6E04AB2B35C47340FE06A0DB9A25CC53F0D513DEACB5D1763F8ABB"
+    },
+    {
+      "path": "all-gear/verified-stock/trial-shotgun_spas-extend.jpg",
+      "bytes": 145820,
+      "sha256": "C930DAA44EFF636C7900FFF9F31F26BE38F8553FF08ECCDCABF3A008EE6B1CE5"
+    },
+    {
+      "path": "all-gear/verified-stock/trial-shotgun_spas-hold.jpg",
+      "bytes": 143973,
+      "sha256": "C9A3718A04B1EFDA539C5B76C793DC43CD5ADC9E4819C957F2E3A46F6D222234"
+    },
+    {
+      "path": "all-gear/verified-stock/trial-shotgun_spas-loop.jpg",
+      "bytes": 142711,
+      "sha256": "D94DB28124048C4966B5DEDDDEE15CDEEBFF1A6F18DC16A03BB90A09061093B6"
+    },
+    {
+      "path": "all-gear/verified-stock/trial-shotgun_spas-middle.jpg",
+      "bytes": 142751,
+      "sha256": "4B6C0836655BF1B91B9FB65B9AFCE83E37BABAC832C17C33D98E43B84BC6600C"
+    },
+    {
+      "path": "all-gear/verified-stock/trial-shotgun_spas-move.jpg",
+      "bytes": 141181,
+      "sha256": "9E77C098F832AC17D4806A146EF8564AA39AB1D9B8739126BDBE9D712B5FEFE8"
+    },
+    {
+      "path": "all-gear/verified-stock/trial-shotgun_spas-return.jpg",
+      "bytes": 139861,
+      "sha256": "21A598890F0CFA2C75CD9E35F4CACA6F13FCE6C7E1C746D0A00BB93E726BDBBC"
+    },
+    {
+      "path": "all-gear/verified-stock/trial-shotgun_spas-walkinspect.jpg",
+      "bytes": 140394,
+      "sha256": "55C293D0EDB207C007A0C57C46CD94F1DDB2BF16C2EC43F2AA3660F169DEDF7A"
+    },
+    {
+      "path": "all-gear/verified-stock/trial-shovel-extend.jpg",
+      "bytes": 150493,
+      "sha256": "A91DC672D09A88CCF8C5CF94A3E356F9B46E77ACFBE3D51528DCD114D3AE000D"
+    },
+    {
+      "path": "all-gear/verified-stock/trial-shovel-hold.jpg",
+      "bytes": 150267,
+      "sha256": "8F957E7D0279DA2952ECB357E9F12816243E2E81B426754A6C763C7BFE1316F6"
+    },
+    {
+      "path": "all-gear/verified-stock/trial-shovel-loop.jpg",
+      "bytes": 150500,
+      "sha256": "93919B37EAEA35ADCA309521CB02C4F1E64100E54DD40707BBE73FC6AF8E7888"
+    },
+    {
+      "path": "all-gear/verified-stock/trial-shovel-middle.jpg",
+      "bytes": 150783,
+      "sha256": "91E420111B400E0DBB2D32A531222AA55C3FD0EF070FC0E8975ADBDE85289ED2"
+    },
+    {
+      "path": "all-gear/verified-stock/trial-shovel-move.jpg",
+      "bytes": 138828,
+      "sha256": "140A095E8CEC946944C392CBB0C5777F33B8A2AD778A9FAC18D1DA17323BCBB3"
+    },
+    {
+      "path": "all-gear/verified-stock/trial-shovel-return.jpg",
+      "bytes": 134459,
+      "sha256": "FCDE5EC9C5335AEF4F083618CC7FC90BA9FCCF02A5BE010ADF7F2EA8F7B8210B"
+    },
+    {
+      "path": "all-gear/verified-stock/trial-shovel-walkinspect.jpg",
+      "bytes": 142669,
+      "sha256": "AB552182BA5F622F4A390D7C852A40A13804BC742C47A62DCECA63C8C93EE659"
+    },
+    {
+      "path": "all-gear/verified-stock/trial-smg_mp5-extend.jpg",
+      "bytes": 141971,
+      "sha256": "5E3FE5D55E972364EAA2BE631084D26440EC9F1DDEEF3CDDA97B207B0775FD0E"
+    },
+    {
+      "path": "all-gear/verified-stock/trial-smg_mp5-hold.jpg",
+      "bytes": 142051,
+      "sha256": "5AC4DE161871A2E0CF9F2DCA7A8DAE12E2F6C09ACE02F792EC5E7D0A5D253B47"
+    },
+    {
+      "path": "all-gear/verified-stock/trial-smg_mp5-loop.jpg",
+      "bytes": 141973,
+      "sha256": "34E5C2DA5B8F021C80887E04E3E8B8E8A9F41218FEFE6C02F9E9DB10750F2027"
+    },
+    {
+      "path": "all-gear/verified-stock/trial-smg_mp5-middle.jpg",
+      "bytes": 141952,
+      "sha256": "94111AB3A8F6303E178912868ADE4CCC92C8763F2217E99132F9593C674F9318"
+    },
+    {
+      "path": "all-gear/verified-stock/trial-smg_mp5-move.jpg",
+      "bytes": 140093,
+      "sha256": "FEA928773673685EC8738E6AB1D78A52CB9FFDD52D3A4B500FEE82DA5FB52A8F"
+    },
+    {
+      "path": "all-gear/verified-stock/trial-smg_mp5-return.jpg",
+      "bytes": 138232,
+      "sha256": "25121A2E2F804B06AE4D79965C69FFC377BF2AF33DC47A135EEF9390DD1351D1"
+    },
+    {
+      "path": "all-gear/verified-stock/trial-smg_mp5-walkinspect.jpg",
+      "bytes": 138305,
+      "sha256": "4C781A959FA2AFC9698AE5200BE9AEEA62DBF3F3888E31BC173761537D08CFBA"
+    },
+    {
+      "path": "all-gear/verified-stock/trial-smg_silenced-extend.jpg",
+      "bytes": 140655,
+      "sha256": "CBA127BF0F9B4AF9F60DAEB9C44A57E436FC56C79CC97AAA0D341509ACED64CE"
+    },
+    {
+      "path": "all-gear/verified-stock/trial-smg_silenced-hold.jpg",
+      "bytes": 139039,
+      "sha256": "2511B388AA0559B87B33EFF99B69F591F4FD52E2EEAD86B7A933F8C9809B511B"
+    },
+    {
+      "path": "all-gear/verified-stock/trial-smg_silenced-loop.jpg",
+      "bytes": 144624,
+      "sha256": "DFC02B081100B27CBAE0E42772263E8549426FAA973B6BA13B28CEF445A50B88"
+    },
+    {
+      "path": "all-gear/verified-stock/trial-smg_silenced-middle.jpg",
+      "bytes": 138926,
+      "sha256": "5F07B94BFFEFBD772448989AA1AA9A5E713D82F3A1FA74A60444FE6AFDA5A190"
+    },
+    {
+      "path": "all-gear/verified-stock/trial-smg_silenced-move.jpg",
+      "bytes": 137374,
+      "sha256": "1017098D3883EA87664434279EE107080AFFAEC1EDAA91490D51E232E42F69FD"
+    },
+    {
+      "path": "all-gear/verified-stock/trial-smg_silenced-return.jpg",
+      "bytes": 135019,
+      "sha256": "7D35947D78A5741B5505C5274E7F405D8013DDA80CCA67282DA6A35C9507CE0D"
+    },
+    {
+      "path": "all-gear/verified-stock/trial-smg_silenced-walkinspect.jpg",
+      "bytes": 140631,
+      "sha256": "534B5C80965CEA4472766BBF1E3A411FA01CA56AFEBA9DE2D57A5F29307DD5FC"
+    },
+    {
+      "path": "all-gear/verified-stock/trial-smg-double.jpg",
+      "bytes": 142768,
+      "sha256": "41A431BB282CFFE869AB6A00AC7CD68419F7143034910FD80C4A48D8F92014CD"
+    },
+    {
+      "path": "all-gear/verified-stock/trial-smg-doublehold.jpg",
+      "bytes": 142761,
+      "sha256": "9929959A976466614A55233DFCE1295FD1C88E629B6523FF9921236C885C3041"
+    },
+    {
+      "path": "all-gear/verified-stock/trial-smg-extend.jpg",
+      "bytes": 144129,
+      "sha256": "5D7E064B2D174AF5F5E2A3BF23345996C090CAC4EB63097CEEF0B350667A1A20"
+    },
+    {
+      "path": "all-gear/verified-stock/trial-smg-hold.jpg",
+      "bytes": 142639,
+      "sha256": "7C5A0CE7B4918CC3B78F797B41294D31EEF02B5889D765D4D0E3065684F80699"
+    },
+    {
+      "path": "all-gear/verified-stock/trial-smg-loop.jpg",
+      "bytes": 144964,
+      "sha256": "CEF7E0AF32E6055330E112F33C1D6D570F52F4BF09F16178001ABEC67EBEB22D"
+    },
+    {
+      "path": "all-gear/verified-stock/trial-smg-middle.jpg",
+      "bytes": 145177,
+      "sha256": "DB9526D2231D0EBB677EB5F318762C28B928766CA5582330892CA2E403E9D655"
+    },
+    {
+      "path": "all-gear/verified-stock/trial-smg-move.jpg",
+      "bytes": 141333,
+      "sha256": "5DF70CD5677458E0B1B708F0430E0A0B2AC5150D85CAB46F81122ABCE11CE730"
+    },
+    {
+      "path": "all-gear/verified-stock/trial-smg-return.jpg",
+      "bytes": 139712,
+      "sha256": "199116F9CD052F5D6EBF5A73659F7E20A90B07678F2F1B48B5FEEE2059C7A0F6"
+    },
+    {
+      "path": "all-gear/verified-stock/trial-smg-tap.jpg",
+      "bytes": 142805,
+      "sha256": "65AAF717D9CEDBF32E96FBC0BBA57529A21504C0AA14A0557D650B08AC818939"
+    },
+    {
+      "path": "all-gear/verified-stock/trial-smg-walkinspect.jpg",
+      "bytes": 143002,
+      "sha256": "9551834D62CF83795E67F31CB2B96574DBCB56CE6EB57B7E1E8249B6BA8A1E26"
+    },
+    {
+      "path": "all-gear/verified-stock/trial-sniper_awp-extend.jpg",
+      "bytes": 145806,
+      "sha256": "A79F747C3A2D17BA944CEEBAF8C723684C356E51E3D29E85D7B499D063E175F0"
+    },
+    {
+      "path": "all-gear/verified-stock/trial-sniper_awp-hold.jpg",
+      "bytes": 145756,
+      "sha256": "61719EF2EC9415FE016C5A1BC7FB7A917D98C3CD2197BDC9F56F95FC4AB1D67D"
+    },
+    {
+      "path": "all-gear/verified-stock/trial-sniper_awp-loop.jpg",
+      "bytes": 145785,
+      "sha256": "0D0595303D32CB6F813D7FAEA5ACDF2242A82A988FC3A275F28D2846B08B0CD9"
+    },
+    {
+      "path": "all-gear/verified-stock/trial-sniper_awp-middle.jpg",
+      "bytes": 145795,
+      "sha256": "87D34E7EF2AB9F2789886385807E36DD7E636AB15371A753B76E4A9289B41324"
+    },
+    {
+      "path": "all-gear/verified-stock/trial-sniper_awp-move.jpg",
+      "bytes": 142457,
+      "sha256": "1F566640DDD2569162C3B5A5682046F594A9AF3913480191E7D65B1390441E36"
+    },
+    {
+      "path": "all-gear/verified-stock/trial-sniper_awp-return.jpg",
+      "bytes": 138384,
+      "sha256": "E34B67BC8AE2F3C6DCF25B483D024E4DC74481055FBA904F15CA8EAB6E2B8AA6"
+    },
+    {
+      "path": "all-gear/verified-stock/trial-sniper_awp-walkinspect.jpg",
+      "bytes": 140756,
+      "sha256": "FA76307921899E5C1F0345417F41F622AA9EE552F34C20D402548D35BF7651C6"
+    },
+    {
+      "path": "all-gear/verified-stock/trial-sniper_military-extend.jpg",
+      "bytes": 151256,
+      "sha256": "36E397C91119C57B10FE39607BDD310B77277E9FCAAA480907C3C143EC66A8E6"
+    },
+    {
+      "path": "all-gear/verified-stock/trial-sniper_military-hold.jpg",
+      "bytes": 150290,
+      "sha256": "868066D726A42B330FE7C04AACC4DAE58FAAD7CA66904F4E4B94039D6E0D7FE2"
+    },
+    {
+      "path": "all-gear/verified-stock/trial-sniper_military-loop.jpg",
+      "bytes": 146418,
+      "sha256": "49164B157D922FC873A143B332C9B8D0ECA34F2A8E6010251F1C4F5C6A432C8C"
+    },
+    {
+      "path": "all-gear/verified-stock/trial-sniper_military-middle.jpg",
+      "bytes": 146571,
+      "sha256": "E2E6E4AFEF2C62AF0C50694DDF258E2D877A8910F4587BC4DF9A47547DE63EBB"
+    },
+    {
+      "path": "all-gear/verified-stock/trial-sniper_military-move.jpg",
+      "bytes": 149095,
+      "sha256": "23E5CB47FBFECB1922DD119BC9DEE9BF87DCD4872ED775832018B31D7A30AFB6"
+    },
+    {
+      "path": "all-gear/verified-stock/trial-sniper_military-return.jpg",
+      "bytes": 142297,
+      "sha256": "B8976484A015644AEB2B82CB8C60E557A913966C5D462ED510699EF4B27E9934"
+    },
+    {
+      "path": "all-gear/verified-stock/trial-sniper_military-walkinspect.jpg",
+      "bytes": 147622,
+      "sha256": "E47AB8CB5D18D52EDB9D4377A0099911889EE3334865DBE24BB55F03FCA313A0"
+    },
+    {
+      "path": "all-gear/verified-stock/trial-sniper_scout-extend.jpg",
+      "bytes": 150715,
+      "sha256": "A9D5F0E033176ADEACC34C22753204BEE900DD796A2F5D3F0A3642DE8D619EDF"
+    },
+    {
+      "path": "all-gear/verified-stock/trial-sniper_scout-hold.jpg",
+      "bytes": 150774,
+      "sha256": "BEE5D846FD067BB990820E40051E4E423F064500782D99ECBBA64A941B1C58BF"
+    },
+    {
+      "path": "all-gear/verified-stock/trial-sniper_scout-loop.jpg",
+      "bytes": 150667,
+      "sha256": "5A4280F261E23F98B82EDF60693B5EED1082EEF5CC554F33370DCBED234E7107"
+    },
+    {
+      "path": "all-gear/verified-stock/trial-sniper_scout-middle.jpg",
+      "bytes": 150691,
+      "sha256": "FC4D9F7F6EFF62683B72BA77755DB6855812031D993373FE36BC26C498D739AE"
+    },
+    {
+      "path": "all-gear/verified-stock/trial-sniper_scout-move.jpg",
+      "bytes": 147846,
+      "sha256": "63DF9F01371E5F600C7986AC023F09EE1272D0F7BCB064BFC9508217C9244DEE"
+    },
+    {
+      "path": "all-gear/verified-stock/trial-sniper_scout-return.jpg",
+      "bytes": 143889,
+      "sha256": "BA366F9DE94BE07790452D10EE49C2124E0989A0BF3226DD3A8489FEDE5167F3"
+    },
+    {
+      "path": "all-gear/verified-stock/trial-sniper_scout-walkinspect.jpg",
+      "bytes": 146827,
+      "sha256": "08F2323C28C427FCDBC5337F8A1B79D246D8F73AA0E2C875FA15926AD4A81156"
+    },
+    {
+      "path": "all-gear/verified-stock/trial-tonfa-extend.jpg",
+      "bytes": 148438,
+      "sha256": "04404CDEA00983AB5AA9925F47787DACD3E577C90A69F97DA22EA78C9124D86B"
+    },
+    {
+      "path": "all-gear/verified-stock/trial-tonfa-hold.jpg",
+      "bytes": 148530,
+      "sha256": "FEAF35BCB415EC7D7381EB26E00254DF444CB04A5F850C1461684D92EEC731E0"
+    },
+    {
+      "path": "all-gear/verified-stock/trial-tonfa-loop.jpg",
+      "bytes": 148742,
+      "sha256": "28AE1185BAE12260216A5618F6C1202A15B3E485BC44112F6B00FD910CDD8426"
+    },
+    {
+      "path": "all-gear/verified-stock/trial-tonfa-middle.jpg",
+      "bytes": 148528,
+      "sha256": "41997C64CBBBFCA7CCB0D75D269DA1A9E0CF80A2E6F886E0113A1543DCB16964"
+    },
+    {
+      "path": "all-gear/verified-stock/trial-tonfa-move.jpg",
+      "bytes": 138759,
+      "sha256": "A0EE4D0F192B9C781D8F020EE24006A8BF36A0D7F1D78B567B3C7EAFD47047C9"
+    },
+    {
+      "path": "all-gear/verified-stock/trial-tonfa-return.jpg",
+      "bytes": 132068,
+      "sha256": "247942EDD0EE9DCE9D664EB3613FF61CE822347A04FC9F96C1C0772128684FBF"
+    },
+    {
+      "path": "all-gear/verified-stock/trial-tonfa-walkinspect.jpg",
+      "bytes": 140054,
+      "sha256": "4FF686BCB1D370A7A44FFDD656EED9F14E7CF0D8457ECD18915C9AC0064015C1"
+    },
+    {
+      "path": "all-gear/verified-stock/trial-upgradepack_explosive-extend.jpg",
+      "bytes": 150028,
+      "sha256": "BB74F527DDBA5687A44CB67C7A3A5229A08CFD7BB739CBFF17087619285E5C3A"
+    },
+    {
+      "path": "all-gear/verified-stock/trial-upgradepack_explosive-hold.jpg",
+      "bytes": 148706,
+      "sha256": "17E76BC968D0D549C39AAF647102A5B3C6CC2CA3B1BA306D701444153009C625"
+    },
+    {
+      "path": "all-gear/verified-stock/trial-upgradepack_explosive-loop.jpg",
+      "bytes": 149792,
+      "sha256": "76801C6CC11E2721D63A94864236867418B0D144609079A20708B7DCF2EEE588"
+    },
+    {
+      "path": "all-gear/verified-stock/trial-upgradepack_explosive-middle.jpg",
+      "bytes": 150578,
+      "sha256": "06FA566E3D71EA2DD35C8920A35600647E5537AD004421B9FCACA226CDA4FE67"
+    },
+    {
+      "path": "all-gear/verified-stock/trial-upgradepack_explosive-move.jpg",
+      "bytes": 143859,
+      "sha256": "50FC57EEFB1283DBA22CE35AEFDD04710D79D5DA231DD2339930D7EBCDDCFEF9"
+    },
+    {
+      "path": "all-gear/verified-stock/trial-upgradepack_explosive-return.jpg",
+      "bytes": 144708,
+      "sha256": "479EDE79E20BC092AA729621627D6A3F7CF4364ADD24831B9752D2790B1C008A"
+    },
+    {
+      "path": "all-gear/verified-stock/trial-upgradepack_explosive-walkinspect.jpg",
+      "bytes": 146073,
+      "sha256": "2438C8BD76A6688BF041F60D4A314BAC858CDBB8BE0B9E53CFEB5D11951A0D38"
+    },
+    {
+      "path": "all-gear/verified-stock/trial-upgradepack_incendiary-extend.jpg",
+      "bytes": 146049,
+      "sha256": "7B8B4158DD942ED798636BCADA454D845E6F39D5E0D563DC9338333CA022918F"
+    },
+    {
+      "path": "all-gear/verified-stock/trial-upgradepack_incendiary-hold.jpg",
+      "bytes": 143699,
+      "sha256": "AEC60106D5BA7B124AF6716BBD1EB3DF832CF8BCB02AC55BA4BE8A650FCE144C"
+    },
+    {
+      "path": "all-gear/verified-stock/trial-upgradepack_incendiary-loop.jpg",
+      "bytes": 150690,
+      "sha256": "3749D8D0D469DAB09587B505BB133267589884FF73DD84F190B9266BE1183C26"
+    },
+    {
+      "path": "all-gear/verified-stock/trial-upgradepack_incendiary-middle.jpg",
+      "bytes": 150596,
+      "sha256": "6F7C6C8E00A640B269A2FDDB8F50B9E6ED63EEBC30FFCD72FD91621F01AA2E1E"
+    },
+    {
+      "path": "all-gear/verified-stock/trial-upgradepack_incendiary-move.jpg",
+      "bytes": 137950,
+      "sha256": "796BB3B0A0A7B11AA6F3648A8F5DEFFE8BE520CBA07A1F9FDEA38C1BF0E57456"
+    },
+    {
+      "path": "all-gear/verified-stock/trial-upgradepack_incendiary-return.jpg",
+      "bytes": 144792,
+      "sha256": "94ECB9BA3B18C179059F0CAFA1C3345A00DF2E1EA377B42D42CF2A433B20AFF9"
+    },
+    {
+      "path": "all-gear/verified-stock/trial-upgradepack_incendiary-walkinspect.jpg",
+      "bytes": 147437,
+      "sha256": "F5D68C81F40D7D99BB61CB21EE43F087D84E680AFF7EDC607D28295125A1B1FA"
+    },
+    {
+      "path": "all-gear/verified-stock/trial-vomitjar-extend.jpg",
+      "bytes": 167663,
+      "sha256": "5B530A5103C3802F4C59EC6CB11E3EE51906A27100BAD3CF30C46BBFF53D1639"
+    },
+    {
+      "path": "all-gear/verified-stock/trial-vomitjar-hold.jpg",
+      "bytes": 156119,
+      "sha256": "863ACB3DE1260C8BCB95E4C5135D39C1BCB55C1AFD37DB076F843DBD247CD948"
+    },
+    {
+      "path": "all-gear/verified-stock/trial-vomitjar-loop.jpg",
+      "bytes": 155925,
+      "sha256": "FBBE087CFC3E46B7B96B93668A8232651CF3326A489175ABADA4B9729C9AF436"
+    },
+    {
+      "path": "all-gear/verified-stock/trial-vomitjar-middle.jpg",
+      "bytes": 167220,
+      "sha256": "C633008334E9CB00E99C32B53CE59AD2AE63538BF1C56F3F0E8B716F3AAE4CB5"
+    },
+    {
+      "path": "all-gear/verified-stock/trial-vomitjar-move.jpg",
+      "bytes": 141988,
+      "sha256": "3827C32B12393EC3364A2378A4CD823232E3DA93B95AFABAE606CAFA8F432C11"
+    },
+    {
+      "path": "all-gear/verified-stock/trial-vomitjar-return.jpg",
+      "bytes": 138601,
+      "sha256": "2249F98367A609CA8D6C458B695981267909A77FE49449A4DDD51759F51CA2E2"
+    },
+    {
+      "path": "all-gear/verified-stock/trial-vomitjar-walkinspect.jpg",
+      "bytes": 154952,
+      "sha256": "28FCFFF167617E410B62866FAD26A7108746C4B73F8F5B55CBA4FDDBF4177DE1"
+    },
+    {
+      "path": "before.log",
+      "bytes": 1877,
+      "sha256": "B5BB65613E4684770D820BBB56933A660C15AD64A7633D6E77C89EFDCFE15711"
+    },
+    {
+      "path": "build.log",
+      "bytes": 1568,
+      "sha256": "82D9D170CBB06591B11FC04B5D66F97554D349624AD1FDB9706E898D116DC4A7"
+    },
+    {
+      "path": "build.py",
+      "bytes": 2775,
+      "sha256": "D42A23FDE1343CA1C41540C3143DF4142518DFB18FF206E16F00BDB32A41F4BB"
+    },
+    {
+      "path": "Claude_Inspect.blend",
+      "bytes": 22006445,
+      "sha256": "E885E5A3F355FECC8B143F9AFB0B95311A037C2EBC841CFD2044D75ABF45B3F7"
+    },
+    {
+      "path": "Claude_Rochelle_Inspect.vpk",
+      "bytes": 95081335,
+      "sha256": "8F33D38CFD5BB0899181D4AAF377C3B28C9FE6764CEE7DC2125C695653B5FB37"
+    },
+    {
+      "path": "clips.npz",
+      "bytes": 5188715,
+      "sha256": "241C8D72099034B9D4B359970D4471370B8B6264A05DC5F8136305E9AC9778FB"
+    },
+    {
+      "path": "compile/claude_continuous.smd",
+      "bytes": 10572217,
+      "sha256": "FA58A0177E00F23B9F3CD86A7F418F4B6F329EF5A5A1341B85EAD5DE47844D5C"
+    },
+    {
+      "path": "compile/compile.log",
+      "bytes": 3262,
+      "sha256": "DB7CF6734AF89938363DEA30CDE41474A10154004A126A15F8F05A499B898779"
+    },
+    {
+      "path": "compile/v_arms_producer_new_anims/idle.smd",
+      "bytes": 6778,
+      "sha256": "C77ADF24854CCF4527B904428EB0CFC4F6336D5D03CBB5529D808173B2271861"
+    },
+    {
+      "path": "compile/v_arms_producer_new.qc",
+      "bytes": 3108,
+      "sha256": "57C24E86B5735901991C824CC6AB742F754E008E478C3FED1339004BB6D35FB4"
+    },
+    {
+      "path": "custom.jpg",
+      "bytes": 707752,
+      "sha256": "F5752DF776DD4684D645EAEB9FAD63E8EC6F058597B0D930FD77CE054EF36B8B"
+    },
+    {
+      "path": "fit.py",
+      "bytes": 3854,
+      "sha256": "6CD2772449E3B8418A04B5D90CE941775BD5462CA0152CEA65F455E70603C9FF"
+    },
+    {
+      "path": "Inspect_Motion_Review.blend",
+      "bytes": 24684592,
+      "sha256": "E11ED9AD4CD67EC396C13413DEEA1FAAFD3AA5DF50549BD33A463202214119C0"
+    },
+    {
+      "path": "Inspect_Test.html",
+      "bytes": 77511,
+      "sha256": "47F93324FA893CB5A7BFE1ED464BD6DDC753D5AA19B1F9D81FAFDF392C9909FF"
+    },
+    {
+      "path": "pos.npz",
+      "bytes": 1126797,
+      "sha256": "3868B3834267DCDA2B80E609852934231DCDD8BE9B823B065854000AF2CF901D"
+    },
+    {
+      "path": "report.py",
+      "bytes": 6804,
+      "sha256": "486BCA683DD40A82D9FB2C32AC56EB7EEFD58C868713644997DB5800E30058AB"
+    },
+    {
+      "path": "review.log",
+      "bytes": 350,
+      "sha256": "FBB74421294A309A7183EE6EABE93D2CAC11C1A3609C73D827F580BBEC386746"
+    },
+    {
+      "path": "review.py",
+      "bytes": 2492,
+      "sha256": "12D34A91E16D6F10481A8502C835290904D975485BB02CC41C29DF953071C307"
+    },
+    {
+      "path": "rochelle.log",
+      "bytes": 1794,
+      "sha256": "7181AFBF8C00D66A45C8256586D34574E5D53266B1BA003FC53A88DC8825E736"
+    },
+    {
+      "path": "sample.log",
+      "bytes": 25934,
+      "sha256": "C8360DFC3138A1B3D89DDBE7AC053A59A128F776A3EE98D442DF7E15B1D57960"
+    },
+    {
+      "path": "sample.py",
+      "bytes": 1705,
+      "sha256": "2A8C59A524504DE0B8A090D220C30654EEFD629FC6DF4DEE40FA0DEAAF108ACB"
+    },
+    {
+      "path": "stock.jpg",
+      "bytes": 659270,
+      "sha256": "3955E484015E2C3E5C78A0626124932B58F5060CAE03941D69EAB0A9F247C141"
+    },
+    {
+      "path": "test.ps1",
+      "bytes": 12933,
+      "sha256": "E5FBFA2359FBD7C7E4603FA6B890048E23A1A1C7A55CDC5392C94500B758C8B4"
+    },
+    {
+      "path": "validation.json",
+      "bytes": 1022,
+      "sha256": "1A2C1E7D06D81593DEE0B4CC0888A566ADB8CF57F442A4ACA0F6C432C658A3B8"
+    },
+    {
+      "path": "verified-custom.log",
+      "bytes": 17869,
+      "sha256": "C61C88E29D3407BCE84229D7823F221D81D817ABB7ECD2804871A408D3D4E0AC"
+    },
+    {
+      "path": "verified-stock.log",
+      "bytes": 17869,
+      "sha256": "450333220005286689D4987A60632361A868145772AB85B834405C3C2D8B73C0"
+    }
+  ]
+}
