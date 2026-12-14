@@ -1,0 +1,26 @@
+{
+  "snapshot": "snapshots/2026-12-14-hud-portrait",
+  "lobby_portrait_commit": "9db4581",
+  "base_vpk_sha256": "f16b8545489b99bf5c7740f53be933f75c95a9fa23c26230295be4097cd6bae5",
+  "texture": "materials/vgui/s_panel_producer.vtf",
+  "texture_dimensions": [
+    128,
+    128
+  ],
+  "source_crop_xywh": [
+    35,
+    0,
+    425,
+    425
+  ],
+  "acceptance": "Rochelle HUD and scoreboard portrait verified in local single-player c1m2_streets with VAC disabled; user requested archive",
+  "files_sha256": {
+    "Claude_Rochelle_HUD_Portrait.vpk": "3404fd8608669651bcd739cce5e099e58ebf41f6fc02ae91fd701d75eed3c075",
+    "Claude_HUD_Preview.png": "46b63cdf97a2da453130c1461d7137aebf163cc891646d798a9a0f87eaca77f8",
+    "Claude_HUD_Provided.png": "82aca4b496594114244f118badd12efe52b3a8e1f54bbcc9a95f5b242a26a80b",
+    "s_panel_producer.vtf": "fa0714ccf88c24018e7d5efdd6f9844799b07af1e293f8a5091d3f64fbfd2c8d",
+    "hud-streets.log": "d64e44b6ba9386ab9cf3225d8dbd2d944c538933a01e77586b6901b764e82467",
+    "trial-rochelle-hud.jpg": "133a59248d606c9a40a08099564128ccb8450fe0520c2b131fd8cb7cdfc49102",
+    "trial-scoreboard.jpg": "e9b96b31f787d25d21c2e5ab08719ea6888b98d5e5e57893ba0d4887f2704d18"
+  }
+}
