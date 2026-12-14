@@ -1,0 +1,23 @@
+{
+  "snapshot": "snapshots/2026-12-14-motion-fit",
+  "parent_release": "164b7ab",
+  "approved_by_user": "2026-12-14",
+  "gear_per_test_profile": {
+    "firearms": 20,
+    "melee": 14,
+    "items": 9,
+    "carryables": 6,
+    "hand_inspector": 1
+  },
+  "files_sha256": {
+    "Claude_Motion_Test.html": "d00a2fcf53025fc3c7c89658f6e005e6bcfef32ad56a6e49d1ff787ebedc2160",
+    "Claude_Rochelle_Motion_Fit.blend": "31e8947ba3bd81a7c060d4e0616fe0c73aad1aa46b70e655f12398f77ff4bb63",
+    "Claude_Rochelle_Motion_Fit.vpk": "20990e3b158e584ea7af93bacb0145018246ef007bf92297b52c4751f1ada2c6",
+    "motion-fit-strain.json": "a7e78749a3c09f2919772e05dc94da16d529267fbab512ddfade25d47e6a8a3d",
+    "source/arms/claude_continuous.smd": "cbd11942245677787a89c9a31e1c56895545a51ddf3e7e5bdebb5195b6593d3b",
+    "source/arms/v_arms_producer_new_anims/idle.smd": "c77adf24854ccf4527b904428eb0cfc4f6336d5d03cbb5529d808173b2271861",
+    "verified-custom.log": "f9de0522e27e6104b7051bb270ccae0cd647d927880edf2efbae383307b6798d",
+    "verified-stock.log": "5e3e023396fab4debcecaeb44f0f4e22a9c9ea0a65828d321040b0b11896f82c"
+  },
+  "qc_sha256": "57c24e86b5735901991c824cc6ab742f754e008e478c3fed1339004bb6d35fb4"
+}
