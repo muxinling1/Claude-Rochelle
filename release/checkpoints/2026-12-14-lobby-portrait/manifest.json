@@ -1,0 +1,24 @@
+{
+  "snapshot": "snapshots/2026-12-14-lobby-portrait",
+  "hand_rig_commit": "975199e",
+  "base_vpk_sha256": "20990e3b158e584ea7af93bacb0145018246ef007bf92297b52c4751f1ada2c6",
+  "texture": "materials/vgui/s_panel_lobby_producer.vtf",
+  "texture_dimensions": [
+    256,
+    256
+  ],
+  "source_crop_xywh": [
+    104,
+    2,
+    365,
+    365
+  ],
+  "acceptance": "User confirmed Claude portrait visible for Rochelle in the single-player character menu",
+  "files_sha256": {
+    "Claude_Rochelle_Lobby_Portrait.vpk": "f16b8545489b99bf5c7740f53be933f75c95a9fa23c26230295be4097cd6bae5",
+    "Claude_Provided.png": "93899e1d8a32fefd43e9712d6b646c66483740f84f9c9e41d09e15ba5dbbdae6",
+    "Claude_Lobby_Preview.png": "8a1ae21ba17bb8132074267f522ef13b6d87566a78726074b9bea56c3cf78965",
+    "Claude_Lobby_InGame.png": "bf1ed8da4ea439f9135b81db0de812a9a35a3764c799b67408fec80f68042254",
+    "s_panel_lobby_producer.vtf": "9d27a269e9250eb74d8491e3002c7739126dd7fcf6e0f4a382095b95225f2161"
+  }
+}
