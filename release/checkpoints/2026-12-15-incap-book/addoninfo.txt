@@ -1,0 +1,8 @@
+"AddonInfo"
+{
+ "addonSteamAppID" "550"
+ "addontitle" "Claude - Rochelle Incap Portrait (Book)"
+ "addonversion" "1.0"
+ "addonDescription" "Rochelle incapacitated teammate portrait. Compatible with Claude Rochelle v2.0. Uses the default teammate panel layout."
+ "addonContent_Survivor" "1"
+}

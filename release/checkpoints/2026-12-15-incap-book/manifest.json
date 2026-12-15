@@ -1,0 +1,16 @@
+{
+  "sha256": "16e640dbdf6b4cba05e6cc30675e1a2fdc934270e5f0a932c57fcd9167690653",
+  "entries": {
+    "addoninfo.txt": 291,
+    "materials/vgui/s_panel_producer_incap.vtf": 131152
+  },
+  "canvas": [
+    256,
+    128
+  ],
+  "occupied_rows": [
+    4,
+    59
+  ],
+  "health_top": 64
+}
