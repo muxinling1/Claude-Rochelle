@@ -1,0 +1,15 @@
+{
+  "version": "2.0.1",
+  "package": "Claude_Rochelle_v2.0.1.vpk",
+  "sha256": "bd684a18788c9bfc6df40f8014156394aab8e983ca5cf3e52657705f38448b96",
+  "base": "a1f1edb6f59e997153fd274c9b05ef1a173f531883f0d750c0e024d0ed3686b8",
+  "portrait": "16e640dbdf6b4cba05e6cc30675e1a2fdc934270e5f0a932c57fcd9167690653",
+  "entries": 47,
+  "added": [
+    "materials/vgui/s_panel_producer_incap.vtf"
+  ],
+  "metadata": [
+    "addoninfo.txt",
+    "credits.txt"
+  ]
+}

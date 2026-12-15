@@ -1,0 +1,9 @@
+"AddonInfo"
+{
+    "addonTitle" "Claude replaces Rochelle v2.0.1"
+    "addonVersion" "2.0.1"
+    "addonSteamAppID" "550"
+    "addonAuthor" "ZipZipPipe, SheepyLord and contributors"
+    "addonDescription" "Claude replaces Rochelle with outlined first-person arms and lobby, HUD and incapacitated portraits. Non-commercial use only."
+    "addonContent_Survivor" "1"
+}
