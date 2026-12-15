@@ -1,0 +1,89 @@
+{
+  "checkpoint": "2026-12-15-palm-blend",
+  "package": "Claude_Rochelle_Rose_Pearl_Blend.vpk",
+  "metadata": {
+    "base": "146d9122348188fe461340d8e454d269eaa331f392bc28d3a4c5db1d66df72dc",
+    "sha256": "d3b97c0842bf7103922aa6af3da8845ac8a311e15bb80fa0cf714a8d1dd67846",
+    "changed": [
+      "materials/models/claude_rochelle/view_hands.vtf"
+    ],
+    "entries": 42,
+    "before": {
+      "mean": 4.645464070383682,
+      "p95": 17.122819590568543,
+      "samples": 5124
+    },
+    "after": {
+      "mean": 0.6252389125935742,
+      "p95": 2.8132009942250686,
+      "samples": 5124
+    }
+  },
+  "files": [
+    {
+      "path": "after-side.png",
+      "bytes": 592573,
+      "sha256": "EF4BC7B7189347E51216A5D4DD8A3C8DF7888788230C638F70697230D442BC29"
+    },
+    {
+      "path": "after-thumb.png",
+      "bytes": 575239,
+      "sha256": "06ECFD421CC1535AF3EB3A749020EB23AFC1B9923704C71BE3C04FF65A036CA1"
+    },
+    {
+      "path": "after-web.png",
+      "bytes": 584109,
+      "sha256": "09C17FCC4FA4EA8B02A899B3A7C374570A5EA81E77702BF6F5E897CB4AA2E50A"
+    },
+    {
+      "path": "before-side.png",
+      "bytes": 592468,
+      "sha256": "43A0E76E4B278E04CE278C9DACC128E216F386E40DCE0951AF8EF31B009ABB2C"
+    },
+    {
+      "path": "before-thumb.png",
+      "bytes": 576130,
+      "sha256": "226B8398FC37345459926F8790FA7AAE917DAF2468465BB1954D6B8512E52FEA"
+    },
+    {
+      "path": "before-web.png",
+      "bytes": 585680,
+      "sha256": "1F3EC88A4C6F87EBF64B8287E302C3F4588398FC05B85126C7E6022D707B200F"
+    },
+    {
+      "path": "blend_seams.log",
+      "bytes": 7893,
+      "sha256": "B4F1C6D932401EF2CE595D2B813CDA119019AA1BC0D5F70B9591CF0FF64B0FC1"
+    },
+    {
+      "path": "blend_seams.py",
+      "bytes": 3144,
+      "sha256": "A24C1356D3D41BBCFE5B5EE6EE27018FA219EAE2A27D42D5B0FC250B9F5B20B3"
+    },
+    {
+      "path": "Claude_Rochelle_Rose_Pearl_Blend.vpk",
+      "bytes": 95602431,
+      "sha256": "D3B97C0842BF7103922AA6AF3DA8845AC8A311E15BB80FA0CF714A8D1DD67846"
+    },
+    {
+      "path": "paired.py",
+      "bytes": 1235,
+      "sha256": "6AF291564150C482AE43D4B91F3228FCB9CC4CC7D32F573EFDB8FD6892200C43"
+    },
+    {
+      "path": "preview.log",
+      "bytes": 8826,
+      "sha256": "FCC1C1FD16BD7CF9CAF07095FB63C5A181178AAC6ED47B23600C138A38FCFFD3"
+    },
+    {
+      "path": "preview.py",
+      "bytes": 2808,
+      "sha256": "A4A00F91928231FDC5A4E2817DA17A0CF5C07B60A381C10507BA0EF5F3F31A6A"
+    },
+    {
+      "path": "validation.json",
+      "bytes": 470,
+      "sha256": "B2A7634F361C4392C8B746705E5865759996DEE742B2ABD69F9DB7614ADB10BF"
+    }
+  ]
+}
