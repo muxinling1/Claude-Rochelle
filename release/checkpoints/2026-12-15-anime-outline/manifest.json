@@ -1,0 +1,154 @@
+{
+  "checkpoint": "2026-12-15-anime-outline",
+  "package": "Claude_Rochelle_Anime_Outline.vpk",
+  "metadata": {
+    "base": "d3b97c0842bf7103922aa6af3da8845ac8a311e15bb80fa0cf714a8d1dd67846",
+    "sha256": "a1f1edb6f59e997153fd274c9b05ef1a173f531883f0d750c0e024d0ed3686b8",
+    "changed": [
+      "models/weapons/arms/v_arms_producer_new.dx90.vtx",
+      "models/weapons/arms/v_arms_producer_new.mdl",
+      "models/weapons/arms/v_arms_producer_new.vvd"
+    ],
+    "added": [
+      "materials/models/claude_rochelle/ink_rose.vtf",
+      "materials/models/claude_rochelle/ink_rose.vmt",
+      "materials/models/claude_rochelle/ink_plum.vtf",
+      "materials/models/claude_rochelle/ink_plum.vmt"
+    ],
+    "entries": 46,
+    "colors": {
+      "ink_rose": [
+        102,
+        57,
+        65
+      ],
+      "ink_plum": [
+        62,
+        52,
+        71
+      ]
+    }
+  },
+  "files": [
+    {
+      "path": "after-detail.png",
+      "bytes": 1026599,
+      "sha256": "53873DD9B2A4CF103AE6F5761938BCB567DCA8EEE3AE46923313FB6BACA22CC0"
+    },
+    {
+      "path": "after-fingers.png",
+      "bytes": 1004404,
+      "sha256": "0DCF53AE92E6FA0690550A3FFA3A31070AB99B129733E2EB6F4EAFF8149D7B6C"
+    },
+    {
+      "path": "after-full.png",
+      "bytes": 1118997,
+      "sha256": "9822C1E65787426CB2D4736AE7AED4BCCA929537EB4BF093DD1B3ABF46BCA23D"
+    },
+    {
+      "path": "after-hand.png",
+      "bytes": 1159896,
+      "sha256": "9BC8735BC1ADA89684164BDC3F9B1EB49BDAD556289CDB80030A9582098BD26B"
+    },
+    {
+      "path": "before-detail.png",
+      "bytes": 1000748,
+      "sha256": "B354D03DCCC0211AD74C3C2EAA0245616C7DE9A8AA33238D56EF899B81734B86"
+    },
+    {
+      "path": "before-fingers.png",
+      "bytes": 956299,
+      "sha256": "85AF30224939F1855840F08667A74D38D88EA319AA00A8DECF1B0CFAE558EB28"
+    },
+    {
+      "path": "before-full.png",
+      "bytes": 1072574,
+      "sha256": "16C8EBDB0427DC3A227F6701A4AF598D615C28083B5C4490817331B3CCDAC920"
+    },
+    {
+      "path": "before-hand.png",
+      "bytes": 1121700,
+      "sha256": "13226714EB578961DB43C65D7F54A2565B564C7D49637E98E0DF6087F33CAECD"
+    },
+    {
+      "path": "build.log",
+      "bytes": 8388,
+      "sha256": "39D663F280436B1AA47862C4CEF3448234372C79A9AEF8B5C7056FD161E7FDF1"
+    },
+    {
+      "path": "build.py",
+      "bytes": 5434,
+      "sha256": "8E5B7E728B863FCB60EB9D35801D39AD998C2E693B007EF9B697BEAC3EB53310"
+    },
+    {
+      "path": "Claude_Anime_Outline.blend",
+      "bytes": 23912567,
+      "sha256": "6AA0256A446A832352DB6B9AD97BAA0AF562EAFCF2D68FE0E69498017C478684"
+    },
+    {
+      "path": "Claude_Rochelle_Anime_Outline.vpk",
+      "bytes": 97542612,
+      "sha256": "A1F1EDB6F59E997153FD274C9B05EF1A173F531883F0D750C0E024D0ED3686B8"
+    },
+    {
+      "path": "ink_plum.vmt",
+      "bytes": 133,
+      "sha256": "DEFEA949C7C1DE27EB88A53CB59BB2EB71C7B71ED64017C3A342CDE4D71DF6A4"
+    },
+    {
+      "path": "ink_rose.vmt",
+      "bytes": 133,
+      "sha256": "B1FD9FBAF323BEA104721B012843F1AAAFB83848E42B69EAFADCC38760079E8F"
+    },
+    {
+      "path": "light_preview.log",
+      "bytes": 9407,
+      "sha256": "9543CB978AA71F70566479D68CCFDC08C201D51CA15222D9215D97034EAA888F"
+    },
+    {
+      "path": "light_preview.py",
+      "bytes": 4106,
+      "sha256": "B500D2452E8CCDEEE3154D5C8262981202AB6E708795CBD4E4A2AE57F0D5A5EA"
+    },
+    {
+      "path": "preview.log",
+      "bytes": 9375,
+      "sha256": "00FCCA05B78DF9587CD843B6166BFB4B673464789345A133A48794F62FD5C1A7"
+    },
+    {
+      "path": "preview.py",
+      "bytes": 3798,
+      "sha256": "DD9193533F23289F5F7F03A3CD8E9A814601928DFFD680C8894EAA7275E1E109"
+    },
+    {
+      "path": "validation.json",
+      "bytes": 737,
+      "sha256": "92907D1F68928A3259DA6EC6320F58915FDAE866C02A0EE5667CABF886A2E9E1"
+    },
+    {
+      "path": "compile/claude_continuous.smd",
+      "bytes": 14591832,
+      "sha256": "8CD9884D45D371D7E2BC4B7BA65CFCCB78900EC61A901E2173920504D3B1321D"
+    },
+    {
+      "path": "compile/claude_ink.smd",
+      "bytes": 14585740,
+      "sha256": "7B62F1D8A5BE8C42E145FCE2004A4A1CC4AC6C0768FFB81DE9F7D50E55AAE617"
+    },
+    {
+      "path": "compile/compile.log",
+      "bytes": 3528,
+      "sha256": "82E79E9240110A94E5B19D4B565DDFE47E421C1474BAA1A5614C716F4090CDAB"
+    },
+    {
+      "path": "compile/v_arms_producer_new.qc",
+      "bytes": 3147,
+      "sha256": "9DC719432D7DBA139AF412AC264DD23E7B637C50EDA94B930DA5E3D62F975657"
+    },
+    {
+      "path": "compile/v_arms_producer_new_anims/idle.smd",
+      "bytes": 6778,
+      "sha256": "C77ADF24854CCF4527B904428EB0CFC4F6336D5D03CBB5529D808173B2271861"
+    }
+  ]
+}

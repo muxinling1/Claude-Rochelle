@@ -1,0 +1,7 @@
+"UnlitGeneric"
+{
+    "$basetexture" "models/claude_rochelle/ink_plum"
+    "$model" "1"
+    "$nodecal" "1"
+    "$nocull" "0"
+}
