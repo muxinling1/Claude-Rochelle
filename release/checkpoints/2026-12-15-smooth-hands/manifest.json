@@ -1,0 +1,31 @@
+{
+  "checkpoint": "2026-12-15-smooth-hands",
+  "package": "Claude_Rochelle_Rose_Pearl_Smooth.vpk",
+  "base": "4b65c3867bf1a1a9d10678d9d5ac545831cf72af224995e9c5279e97d05d84b4",
+  "changed": [
+    "materials/models/claude_rochelle/view_hands.vtf",
+    "materials/models/claude_rochelle/view_hands_normal.vtf"
+  ],
+  "files": [
+    {
+      "path": "build.log",
+      "bytes": 7785,
+      "sha256": "9E91C7EAD939CC14DFAED47828BA8B8D034AAC86660AE3A3CE32D426E858D3AF"
+    },
+    {
+      "path": "build.py",
+      "bytes": 7457,
+      "sha256": "98AAC2FB11C7E16002A3182CD058024AC3A691287A5F7266BDA40712675712EB"
+    },
+    {
+      "path": "Claude_Rochelle_Rose_Pearl_Smooth.vpk",
+      "bytes": 95602431,
+      "sha256": "146D9122348188FE461340D8E454D269EAA331F392BC28D3A4C5DB1D66DF72DC"
+    },
+    {
+      "path": "validation.json",
+      "bytes": 321,
+      "sha256": "624EABAAF2792B82BD57B1E1A0C6862DCAA007D74960CDC3EF4A8F374B507DBE"
+    }
+  ]
+}
