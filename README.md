@@ -1,38 +1,29 @@
 # Claude 替换 Rochelle
 
-当前正式版为 **v1.0.0 HUD 头像版**（验收存档 `9e68ae7`）。它包含 Claude 的第三人称角色、第一人称手模、选人头像和游戏内 HUD／计分板头像。倒地时显示 Rochelle 原版图像。素材署名见 [CREDITS.md](CREDITS.md)。
+[下载 v2.0 完整版 VPK](https://github.com/muxinling1/Claude-Rochelle/releases/download/v2.0/Claude_Rochelle_Anime_Outline.vpk) · [版本说明](https://github.com/muxinling1/Claude-Rochelle/releases/tag/v2.0) · [SHA-256 校验文件](https://github.com/muxinling1/Claude-Rochelle/releases/download/v2.0/SHA256SUMS.txt)
 
-## 安装与卸载
+《求生之路 2》人物替换模组。Claude 替换二代求生者 Rochelle 的第三人称模型、第一人称双手和衣袖，以及选人、HUD 和计分板头像。保留 Rochelle 的名字、语音、动作和角色机制，倒地时使用原版头像。
 
-1. 退出游戏。使用验收存档中的 [GitHub Release 中的 Claude_Rochelle_HUD_Portrait.vpk](https://github.com/muxinling1/Claude-Rochelle/releases/download/v1.0.0/Claude_Rochelle_HUD_Portrait.vpk)。
-2. 手动安装时，把 VPK 放进游戏目录的 `left4dead2/addons`。使用 FireAxe 管理时，导入这个 VPK 并启用 HUD 头像版。
-3. 在「附加内容」或 FireAxe 中只启用一个 Rochelle 替换包。若此前装了 `Claude_Rochelle_Incap_Portrait.vpk`，请先停用它，再启用 HUD 头像版。
-4. 在本地单人模式选择 Rochelle，确认选人和 HUD 头像。卸载时先退出游戏，再停用或移走该 VPK。
+## v2.0 更新内容
 
-[HUD 验收清单](release/checkpoints/2026-12-14-hud-portrait/manifest.json) · [v1.0.0 发布说明与校验文件](https://github.com/muxinling1/Claude-Rochelle/releases/tag/v1.0.0)
+- **第一人称描边**　手部使用暖棕色细线，衣袖使用灰紫色轮廓，指尖和褶边处收细。
+- **手指与袖口**　细化指节、甲面和双层袖口。调整手指弯曲权重，让前臂辅助骨分担袖管旋转。
+- **皮肤与指甲**　柔化掌心与手背的颜色过渡，去除掌纹和指节细纹。指甲采用裸粉渐变、乳白甲尖与淡紫珠光。
 
-## 许可
+## 安装与升级
 
-项目原创代码和文档采用 [MIT](LICENSE)。VPK 中的角色原案、模型、贴图和头像插图按各自权利人的条款使用，详见 [素材署名](CREDITS.md)。正式 VPK 供非商业用途。
+1. 退出游戏，下载上方的 `Claude_Rochelle_Anime_Outline.vpk`。v2.0 已包含完整人物和头像，无需安装 v1.0.0。
+2. 停用旧版及其他替换 Rochelle 的模组，包括重复订阅的创意工坊版本。
+3. 选择一种安装方式。手动安装时，把 VPK 放入 `Left 4 Dead 2/left4dead2/addons/`，启动后在「附加内容」中启用。使用 FireAxe 时，将 VPK 导入人物模组并启用即可。
 
-## 历史存档与重建
+卸载时退出游戏，移走手动安装的 VPK，或在 FireAxe 中停用该模组。需要回退时，可下载 [v1.0.0 HUD 头像版](https://github.com/muxinling1/Claude-Rochelle/releases/tag/v1.0.0)。
 
-- `final/` 保留已实机验收的 VPK、第一人称 Blender 工程、编译用网格与 VTF，以及验收记录。
-- `release/` 保存最终 QC、VRD、VMT、插件说明和 SHA-256 清单。
-- `final/清理清单.md` 和 `final/清理清单.csv` 记录本次盘点中可手动清理的项目文件和游戏截图。
+## 项目文件
 
-若本地已有早期握姿校准版的完整归档，可在项目根目录运行下面的命令，核验对应 VPK、Blender 工程和构建输入。
+[描边版存档清单](release/checkpoints/2026-12-15-anime-outline/manifest.json) 记录了 VPK 哈希和资源变化。[制作流程](第一人称手模制作与修复流程.md) 介绍早期手模的制作方法。仓库只保留代码、配置、说明和清单，模型、贴图和 Blender 工程保存在本地。GitHub 自动生成的源码压缩包不包含可安装的 VPK。
 
-```powershell
-python tools/rebuild_final.py
-```
+## 署名与许可
 
-需要重编译时，使用 Blender 调用系统中已安装的 Left 4 Dead 2 Authoring Tools。修改两条安装路径可在其他机器上使用。编译后的包输出到新位置。
+Claude 角色原案由 ZipZipPipe 创作，采用 [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/)。模型及贴图由 SheepyLord 提供，采用 [CC BY-NC 4.0](https://creativecommons.org/licenses/by-nc/4.0/)。头像插图权利归各自权利人所有。VPK 供非商业用途。
 
-```powershell
-$blender = 'D:\steam\steamapps\common\Blender\blender.exe'
-$game = 'D:\steam\steamapps\common\Left 4 Dead 2'
-& $blender --background --factory-startup --python-exit-code 1 --python 'tools/rebuild_final.py' -- --game $game --output 'dist/Claude_Rochelle_rebuilt.vpk'
-```
-
-制作过程记录见 [第一人称手模制作与修复流程.md](第一人称手模制作与修复流程.md)。该命令只重建早期握姿校准版。
+项目原创代码与文档采用 [MIT](LICENSE)。第三方素材及改作条款详见 [CREDITS.md](CREDITS.md)。
